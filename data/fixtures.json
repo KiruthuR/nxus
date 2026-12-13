@@ -1,0 +1,102 @@
+{
+  "scenario_id": "cotton_cooperative_v1",
+  "synthetic": true,
+  "solved": {
+    "activities": {
+      "conventional_cotton": 457.1428571428571,
+      "regenerative_cotton": 542.8571428571428,
+      "solar_lease": 0.0,
+      "restoration": 0.0
+    },
+    "value": 834857.1428571427,
+    "basis": [
+      "bound:conventional_cotton",
+      "bound:regenerative_cotton",
+      "bound:restoration",
+      "bound:solar_lease",
+      "conventional_cotton",
+      "regenerative_cotton",
+      "slack:capital",
+      "slack:water"
+    ]
+  },
+  "constraints": [
+    {
+      "id": "land",
+      "label": "Land",
+      "limit": 1000,
+      "unit": "ha",
+      "used": 999.9999999999999,
+      "slack": 0.0,
+      "binding": true,
+      "shadow_price": 817.714285714319
+    },
+    {
+      "id": "water",
+      "label": "Water",
+      "limit": 6500000,
+      "unit": "m3",
+      "used": 6022857.142857142,
+      "slack": 477142.8571428582,
+      "binding": false,
+      "shadow_price": 0.0
+    },
+    {
+      "id": "carbon",
+      "label": "Net emissions",
+      "limit": 500,
+      "unit": "tCO2e",
+      "used": 500.0,
+      "slack": 0.0,
+      "binding": true,
+      "shadow_price": 34.285714286379516
+    },
+    {
+      "id": "capital",
+      "label": "Working capital",
+      "limit": 900000,
+      "unit": "USD",
+      "used": 663428.5714285714,
+      "slack": 236571.42857142864,
+      "binding": false,
+      "shadow_price": 0.0
+    }
+  ],
+  "claim": {
+    "contribution_id": "conv_to_regen_40ha",
+    "gross_delta": 140,
+    "additionality": 0.8,
+    "permanence": 0.8,
+    "leakage": 0.1,
+    "quantity": 80.64,
+    "shadow_price": 34.285714286379516,
+    "value": 2764.8,
+    "conversion_limit": 0.2,
+    "convertible_quantity": 16.128000000000004,
+    "convertible_value": 552.960000010729,
+    "provenance_hash": "415eb0d33059299ed9194c2ee3f5aa597cc8baed02a940c5ed7843e1df0a3db2"
+  },
+  "clearing": {
+    "participants": [
+      "buyer",
+      "cooperative",
+      "input_supplier",
+      "lender"
+    ],
+    "gross": 2400.0,
+    "net_positions": {
+      "buyer": 50.0,
+      "cooperative": -400.0,
+      "input_supplier": 300.0,
+      "lender": 50.0
+    },
+    "settlement_value": 400.0,
+    "abs_net": 800.0,
+    "settlement_efficiency": 0.8333,
+    "exposure_reduction": 0.6667
+  },
+  "checks": {
+    "expected_value": 834857.0,
+    "value_matches": true
+  }
+}

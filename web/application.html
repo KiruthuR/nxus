@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>First application: the cotton farmer — nxus</title>
+  <meta name="description" content="The first application nxus is designed for: the cotton farmer. What the prototype makes visible from plot records to a priced claim, the outcomes it is meant to make possible as hypotheses, and what it does not yet show.">
+  <meta name="theme-color" content="#f7f5f0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='6'%20fill='%231b5e4f'/%3E%3Ctext%20x='16'%20y='23'%20font-family='Georgia,serif'%20font-size='21'%20font-weight='600'%20fill='%23f7f5f0'%20text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="nxus">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="First application: the cotton farmer — nxus">
+  <meta property="og:description" content="What the prototype makes visible for a cotton farmer, the outcomes it is meant to make possible as hypotheses, and what it does not yet show.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="First application: the cotton farmer — nxus">
+  <meta name="twitter:description" content="What the prototype makes visible for a cotton farmer, the outcomes it is meant to make possible as hypotheses, and what it does not yet show.">
+  <link rel="stylesheet" href="assets/tokens.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="method.html">Method</a>
+        <a href="application.html" aria-current="page">Application</a>
+        <a href="about.html">About</a>
+        <a class="btn btn--ghost btn--small" href="app/">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <div class="wrap page-head">
+      <p class="eyebrow">First application</p>
+      <h1>First application: the cotton farmer.</h1>
+      <p class="lede">The farmer is the first person nxus is built for. This page sets out the position the prototype is meant to address, what it makes visible, and what it has not yet shown. Every number on it is synthetic.</p>
+    </div>
+
+    <div class="wrap doc">
+      <nav class="doc-toc" aria-labelledby="toc-title">
+        <h2 class="doc-toc__title" id="toc-title">On this page</h2>
+        <ol>
+          <li><a href="#position">The position today</a></li>
+          <li><a href="#visible">What the prototype makes visible</a></li>
+          <li><a href="#hypotheses">What it could make possible</a></li>
+          <li><a href="#gaps">What it does not show</a></li>
+          <li><a href="#who-pays">Who pays</a></li>
+          <li><a href="#next">Where this goes</a></li>
+        </ol>
+      </nav>
+
+      <div class="doc-body">
+
+        <!-- Position today -->
+        <section class="method-section" id="position" aria-labelledby="position-heading">
+          <h2 id="position-heading">The position today</h2>
+          <p>A cotton farmer harvests a hundred tonnes. The market sees the harvest and sets a price for it. It does not see the soil carbon the field lost, the water the season drew down, or the thinner yield that may follow. The price is not wrong about the cotton. It is silent about the field.</p>
+          <p>For the farmer, the field is the asset. Keeping it productive is a cost carried now and recovered later, and it rarely appears in a contract, a loan application or a price. The records that would show it are either not kept, not trusted by the other party, or kept in a form that no buyer or lender can check.</p>
+          <blockquote class="callout">
+            <span class="callout__label">The first application</span>
+            The harvest is priced. The resource base that produced it is not.
+          </blockquote>
+        </section>
+
+        <!-- What the prototype makes visible -->
+        <section class="method-section" id="visible" aria-labelledby="visible-heading">
+          <h2 id="visible-heading">What the prototype makes visible</h2>
+          <p>The intended chain runs from a farmer&rsquo;s plot records to a claim that someone else can check. Five steps:</p>
+
+          <ol class="limits">
+            <li>
+              <h3>Plot records</h3>
+              <p>What was planted, which practices were used, what the season applied and what it produced. In the prototype these records are synthetic.</p>
+            </li>
+            <li>
+              <h3>The resource account</h3>
+              <p>The same season expressed as water used, soil carbon built or lost, and working capital spent — the money needed to run the season before anything is sold — the quantities the model treats as limits.</p>
+            </li>
+            <li>
+              <h3>A verified contribution</h3>
+              <p>A measured change against a baseline — the same fields without the change — discounted by additionality (the share that would not have happened anyway), permanence (the share expected to last) and leakage (the risk that the improvement moves emissions elsewhere).</p>
+            </li>
+            <li>
+              <h3>A priced claim</h3>
+              <p>The claim quantity multiplied by the model&rsquo;s shadow price for the limit it relaxes. A <strong>shadow price</strong> is what one more unit of a limit would be worth at the margin: a model output under stated assumptions, not a market price.</p>
+            </li>
+            <li>
+              <h3>Conversion</h3>
+              <p>The share of the claim that can be used now, set by a <strong>conversion limit</strong>. The rest is not convertible yet.</p>
+            </li>
+          </ol>
+
+          <h3>With the synthetic numbers</h3>
+          <p>Forty hectares (ha) switch from conventional to regenerative cotton. Conventional cotton emits 2.4 tonnes of carbon dioxide equivalent (tCO2e) per hectare; regenerative cotton sequesters 1.1 tCO2e per hectare. The arithmetic on the invented scenario is:</p>
+
+          <dl class="figures">
+            <div class="figure-block">
+              <dt>Gross change</dt>
+              <dd>140 tCO2e <small>40 ha × (2.4 + 1.1) tCO2e/ha against the conventional baseline</small></dd>
+            </div>
+            <div class="figure-block">
+              <dt>Claim quantity</dt>
+              <dd>80.64 tCO2e <small>after additionality 0.8, permanence 0.8 and leakage 0.1</small></dd>
+            </div>
+            <div class="figure-block">
+              <dt>Claim value</dt>
+              <dd>≈2,764.80 USD <small>at a carbon shadow price of 34.2857 USD/tCO2e</small></dd>
+            </div>
+            <div class="figure-block">
+              <dt>Convertible now (20%)</dt>
+              <dd>≈552.96 USD <small>16.128 tCO2e at the same shadow price</small></dd>
+            </div>
+          </dl>
+
+          <p class="note"><strong>Synthetic, and illustrative.</strong> This is arithmetic on an invented scenario in illustrative US dollars (USD), labelled synthetic wherever it appears. It is not a measurement, a forecast or an offer. No buyer, lender or payment scheme is involved, and no farmer received this money.</p>
+        </section>
+
+        <!-- Hypotheses -->
+        <section class="method-section" id="hypotheses" aria-labelledby="hypotheses-heading">
+          <h2 id="hypotheses-heading">What it could make possible</h2>
+          <p>These are potential outcomes — hypotheses to investigate and validate, not results. None has been achieved, and none is promised.</p>
+
+          <ul class="limits">
+            <li>
+              <h3>Production and resource records that are more credible</h3>
+              <p>If a season can be recorded in a form another party can check, the farmer&rsquo;s account of what happened on the land stops being only their word.</p>
+            </li>
+            <li>
+              <h3>Better-informed negotiation</h3>
+              <p>If the resource account is visible, a farmer can discuss price with evidence about what the season cost the land, not only what it yielded.</p>
+            </li>
+            <li>
+              <h3>Sustainability-linked payments, where a legitimate mechanism exists</h3>
+              <p>If a buyer or funder accepts the claim, a verified improvement could be recognised in a payment. &ldquo;Where a legitimate mechanism exists&rdquo; is doing real work: the project asserts no market, no scheme and no buyer.</p>
+            </li>
+            <li>
+              <h3>Better information for financing and insurance</h3>
+              <p>A lender or insurer could assess a season with the resource account in view. Whether that changes a decision is untested.</p>
+            </li>
+            <li>
+              <h3>Portability across value chains</h3>
+              <p>A claim that can be checked against its source could travel between buyers and sectors. Whether a claim issued in one chain is accepted in another is unknown.</p>
+            </li>
+            <li>
+              <h3>Participation in the value generated</h3>
+              <p>The point of a claim is that the people who create the improvement can hold a claim on it. Whether that works for a smallholder in practice is the central thing a pilot would have to test.</p>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Gaps -->
+        <section class="method-section" id="gaps" aria-labelledby="gaps-heading">
+          <h2 id="gaps-heading">What the prototype does not show</h2>
+          <p>The gap between this arithmetic and a working tool for a farmer is the work.</p>
+          <ul class="limits">
+            <li>
+              <h3>No farm profile joined to the ledger</h3>
+              <p>The synthetic plot records and the claim arithmetic exist as separate illustrations. Nothing yet takes a farmer&rsquo;s records and carries them through to the claim ledger (the record of what the land used and what was claimed).</p>
+            </li>
+            <li>
+              <h3>No plan comparison in the interface</h3>
+              <p>The dashboard lets a reader change limits and read the prices. It does not show a farmer their own plans side by side for their fields.</p>
+            </li>
+            <li>
+              <h3>No counterparty</h3>
+              <p>No buyer, lender, insurer or standards body has agreed to recognise a claim. There is no one on the other side of it.</p>
+            </li>
+            <li>
+              <h3>No pilot</h3>
+              <p>There is no farmer, no cooperative, no field data and no season behind these numbers.</p>
+            </li>
+          </ul>
+        </section>
+
+        <!-- Who pays -->
+        <section class="method-section" id="who-pays" aria-labelledby="who-pays-heading">
+          <h2 id="who-pays-heading">Who pays</h2>
+          <p>The farmer is primary, but the payer is probably not the farmer. A producer should not have to pay to see their own data, and a smallholder is the least able to carry the cost of record-keeping before any value arrives.</p>
+          <p>The evidence is valuable to the parties who have to trust it: a buyer defending a claim to an auditor, a lender assessing a season, an insurer pricing risk, a scheme verifying an improvement. Any working model would need those parties to fund the cost of producing the evidence, while the farmer keeps access to it and control over it. That is a design assumption to test, not a business model that exists.</p>
+        </section>
+
+        <!-- Next -->
+        <section class="method-section" id="next" aria-labelledby="next-heading">
+          <h2 id="next-heading">Where this goes</h2>
+          <p>The twelve-month plan puts the first pilot in the third quarter (Q3), after the model is frozen, the method and data dictionary (the description of every field the model expects) are published, and the dashboard is auditable. One cooperative, buyer or lender, one claim type, one season.</p>
+          <p>Until then, the honest description of this page is a worked example with a named next step — not a product, a pilot or a promise.</p>
+          <ul>
+            <li><a href="method.html">Read the method</a> — the model, the scenario and its limitations.</li>
+            <li><a href="app/">Open the dashboard</a> — change the limits and read the shadow prices.</li>
+            <li><a href="about.html">About the builder</a> — who is making this, and why.</li>
+            <li><a href="index.html">Back to the overview</a>.</li>
+          </ul>
+        </section>
+
+      </div>
+    </div>
+
+    <div class="wrap">
+      <section class="cta" aria-labelledby="cta-heading">
+        <p class="eyebrow">The next step</p>
+        <h2 id="cta-heading">The next step is a first season.</h2>
+        <p>The arithmetic is in the open. What is missing is one real season, one claim type and one counterparty willing to test it. If that could be you, the next step is a conversation.</p>
+        <div class="cta__actions">
+          <a class="btn" href="method.html">Read the method</a>
+          <a class="btn btn--ghost" href="app/">Open the dashboard</a>
+          <a class="btn btn--ghost" href="mailto:mrkiruthu@gmail.com">Email Ryan</a>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus</a>
+          <p>An open engine for making ecological limits legible as prices. Concept stage, with a working reference implementation in the open.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Overview</a></li>
+            <li><a href="method.html">Method</a></li>
+            <li><a href="application.html">Application</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="app/">Dashboard</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Project</h2>
+          <ul>
+            <li><a href="https://github.com/KiruthuR/nxus" target="_blank" rel="noopener noreferrer">Repository<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            <li><a href="mailto:mrkiruthu@gmail.com">mrkiruthu@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/ryan-kiruthu/" target="_blank" rel="noopener noreferrer">LinkedIn<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Licence</h2>
+          <ul>
+            <li>Code: MIT</li>
+            <li>Documentation and data: CC BY 4.0</li>
+            <li>Scenario numbers: synthetic</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>nxus, Nairobi. This site fetches no external fonts, trackers or third-party scripts.</p>
+        <p>All scenario numbers are synthetic and labelled as such.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

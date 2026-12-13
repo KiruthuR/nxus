@@ -1,0 +1,137 @@
+{
+  "scenario_id": "cotton_cooperative_v1",
+  "synthetic": true,
+  "note": "Illustrative data. Every number below is invented to exercise the engine. Model outputs, not measurements; there is no pilot, no cooperative, no field data and no customer.",
+  "title": "Cotton cooperative, one season",
+  "currency": "USD",
+  "currency_note": "illustrative USD",
+  "period": "one season",
+  "basis": "per hectare per season",
+  "activity_unit": "ha",
+  "activities": [
+    {
+      "id": "conventional_cotton",
+      "label": "Conventional cotton",
+      "benefit": 900,
+      "resource_use": {
+        "land": 1,
+        "water": 7000,
+        "carbon": 2.4,
+        "capital": 620
+      },
+      "upper_bound": 700
+    },
+    {
+      "id": "regenerative_cotton",
+      "label": "Regenerative cotton",
+      "benefit": 780,
+      "resource_use": {
+        "land": 1,
+        "water": 5200,
+        "carbon": -1.1,
+        "capital": 700
+      },
+      "upper_bound": 800
+    },
+    {
+      "id": "solar_lease",
+      "label": "Solar lease",
+      "benefit": 540,
+      "resource_use": {
+        "land": 1,
+        "water": 120,
+        "carbon": 0,
+        "capital": 40
+      },
+      "upper_bound": 250
+    },
+    {
+      "id": "restoration",
+      "label": "Revegetation",
+      "benefit": 90,
+      "resource_use": {
+        "land": 1,
+        "water": 300,
+        "carbon": -3.2,
+        "capital": 260
+      },
+      "upper_bound": 200
+    }
+  ],
+  "constraints": [
+    {
+      "id": "land",
+      "label": "Land",
+      "limit": 1000,
+      "unit": "ha"
+    },
+    {
+      "id": "water",
+      "label": "Water",
+      "limit": 6500000,
+      "unit": "m3"
+    },
+    {
+      "id": "carbon",
+      "label": "Net emissions",
+      "limit": 500,
+      "unit": "tCO2e"
+    },
+    {
+      "id": "capital",
+      "label": "Working capital",
+      "limit": 900000,
+      "unit": "USD"
+    }
+  ],
+  "claim": {
+    "contribution": {
+      "id": "conv_to_regen_40ha",
+      "label": "40 ha switched from conventional to regenerative cotton",
+      "delta": 140,
+      "additionality": 0.8,
+      "permanence": 0.8,
+      "leakage": 0.1,
+      "unit": "tCO2e",
+      "state_variable_id": "soil_carbon"
+    },
+    "backing_constraint": "carbon",
+    "conversion_limit": 0.2,
+    "issuer_id": "cooperative",
+    "validator_id": "soil_lab"
+  },
+  "clearing": {
+    "settlement_unit": "USD",
+    "obligations": [
+      {
+        "from": "cooperative",
+        "to": "buyer",
+        "value": 800,
+        "label": "advance repayment"
+      },
+      {
+        "from": "buyer",
+        "to": "input_supplier",
+        "value": 750,
+        "label": "input purchase"
+      },
+      {
+        "from": "input_supplier",
+        "to": "lender",
+        "value": 450,
+        "label": "credit facility"
+      },
+      {
+        "from": "lender",
+        "to": "cooperative",
+        "value": 400,
+        "label": "patronage refund"
+      }
+    ]
+  },
+  "checks": {
+    "expected_value": 834857,
+    "tolerance": 1.0,
+    "note": "expected_value is the brief's hand estimate; the solver is the authority"
+  }
+}

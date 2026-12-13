@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The method — nxus</title>
+  <meta name="description" content="The nxus model in plain language: activities, limits, the constrained optimisation, the shadow-price formula and its finite difference, the synthetic cotton scenario, and an honest list of limitations.">
+  <meta name="theme-color" content="#f7f5f0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='6'%20fill='%231b5e4f'/%3E%3Ctext%20x='16'%20y='23'%20font-family='Georgia,serif'%20font-size='21'%20font-weight='600'%20fill='%23f7f5f0'%20text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="nxus">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="The method — nxus">
+  <meta property="og:description" content="Activities, limits, the constrained optimisation, the shadow-price formula and its finite difference, the synthetic cotton scenario, and an honest list of limitations.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="The method — nxus">
+  <meta name="twitter:description" content="Activities, limits, the constrained optimisation, the shadow-price formula and its finite difference, the synthetic cotton scenario, and an honest list of limitations.">
+  <link rel="stylesheet" href="assets/tokens.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a href="method.html" aria-current="page">Method</a>
+        <a href="application.html">Application</a>
+        <a href="about.html">About</a>
+        <a class="btn btn--ghost btn--small" href="app/">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <div class="wrap page-head">
+      <p class="eyebrow">The method</p>
+      <h1>The model, in plain language.</h1>
+      <p class="lede">nxus is a small linear program — an optimisation model in which every activity’s effect is proportional to how much of it you choose — with a claim layer on top. This page sets out what goes in, what comes out, and what the model cannot tell you. Every scenario number on it is synthetic, not a measurement.</p>
+    </div>
+
+    <div class="wrap doc">
+      <nav class="doc-toc" aria-labelledby="toc-title">
+        <h2 class="doc-toc__title" id="toc-title">On this page</h2>
+        <ol>
+          <li><a href="#activities">Activities</a></li>
+          <li><a href="#limits">Limits</a></li>
+          <li><a href="#model">The optimisation</a></li>
+          <li><a href="#shadow-prices">Shadow prices</a></li>
+          <li><a href="#finite-difference">Finite differences</a></li>
+          <li><a href="#scenario">The cotton scenario</a></li>
+          <li><a href="#claims">Claims</a></li>
+          <li><a href="#clearing">Clearing</a></li>
+          <li><a href="#limitations">Limitations</a></li>
+          <li><a href="#next">Where to look next</a></li>
+        </ol>
+      </nav>
+
+      <div class="doc-body">
+
+        <!-- Activities -->
+        <section class="method-section" id="activities" aria-labelledby="activities-heading">
+          <h2 id="activities-heading">Activities: what the land can do</h2>
+          <p>An <strong>activity</strong> is one thing the land can be used for in one season. In the cotton scenario there are four: conventional cotton, regenerative cotton, a solar lease and revegetation. Regenerative cotton is the same crop grown in a way that builds soil carbon and uses less water. Each activity is described by three things: the <strong>benefit</strong> it earns per hectare — its net margin, meaning what is left of revenue after the costs of that hectare — the resources it uses per hectare, and an optional upper bound on how many hectares of it can be used.</p>
+          <p>Upper bounds keep the model honest. A cooperative cannot plant more hectares (ha) than it holds, and cannot sell more solar leases than a developer will take. In the scenario the bounds are 700 hectares of conventional cotton, 800 of regenerative cotton, 250 of solar and 200 of revegetation.</p>
+          <p>The activities are listed below with their coefficients: the benefit and the resource use per hectare. The scenario is synthetic; see <a href="#scenario">the scenario section</a> for what that means.</p>
+
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Cotton scenario activities per hectare">
+            <table>
+              <caption><span class="tag">Synthetic</span> Activities, per hectare. Benefit is net margin in illustrative US dollars. Soil carbon is positive for emissions and negative for sequestration.</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Activity</th>
+                  <th scope="col" class="num">Benefit<br>(USD/ha)</th>
+                  <th scope="col" class="num">Water<br>(m³/ha)</th>
+                  <th scope="col" class="num">Soil carbon<br>(tCO2e/ha)</th>
+                  <th scope="col" class="num">Land<br>(ha/ha)</th>
+                  <th scope="col" class="num">Capital<br>(USD/ha)</th>
+                  <th scope="col" class="num">Upper bound<br>(ha)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Conventional cotton <span class="cell-id">conventional_cotton</span></th>
+                  <td class="num">900</td>
+                  <td class="num">7,000</td>
+                  <td class="num">+2.4</td>
+                  <td class="num">1</td>
+                  <td class="num">620</td>
+                  <td class="num">700</td>
+                </tr>
+                <tr>
+                  <th scope="row">Regenerative cotton <span class="cell-id">regenerative_cotton</span></th>
+                  <td class="num">780</td>
+                  <td class="num">5,200</td>
+                  <td class="num">−1.1</td>
+                  <td class="num">1</td>
+                  <td class="num">700</td>
+                  <td class="num">800</td>
+                </tr>
+                <tr>
+                  <th scope="row">Solar lease <span class="cell-id">solar_lease</span></th>
+                  <td class="num">540</td>
+                  <td class="num">120</td>
+                  <td class="num">0</td>
+                  <td class="num">1</td>
+                  <td class="num">40</td>
+                  <td class="num">250</td>
+                </tr>
+                <tr>
+                  <th scope="row">Revegetation <span class="cell-id">restoration</span></th>
+                  <td class="num">90</td>
+                  <td class="num">300</td>
+                  <td class="num">−3.2</td>
+                  <td class="num">1</td>
+                  <td class="num">260</td>
+                  <td class="num">200</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note">Every activity uses one hectare of land for every hectare planted, which is why the land coefficient is 1 throughout. Carbon is measured in tonnes of carbon dioxide equivalent (tCO2e): a common unit that lets different greenhouse gases be added together.</p>
+        </section>
+
+        <!-- Limits -->
+        <section class="method-section" id="limits" aria-labelledby="limits-heading">
+          <h2 id="limits-heading">Limits: what the season cannot exceed</h2>
+          <p>A <strong>limit</strong> — a <strong>constraint</strong>, in the language of linear programming — is a quantity the season cannot exceed. The cotton scenario has four: land, water, net emissions and working capital. Net emissions means emissions minus any carbon the practices remove. Working capital is the money needed to run the season before anything is sold. Water is measured in cubic metres (m³).</p>
+          <p>A coefficient may be negative. Regenerative cotton and revegetation remove carbon from the atmosphere, so their carbon coefficients are negative: growing them relaxes the carbon limit instead of using it up. That is not a trick of notation. It is how the model represents a practice that sequesters.</p>
+
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Cotton scenario limits">
+            <table>
+              <caption><span class="tag">Synthetic</span> Limits for one cooperative, one season, in illustrative units.</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Limit</th>
+                  <th scope="col" class="num">Value</th>
+                  <th scope="col">Unit</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Land <span class="cell-id">land</span></th>
+                  <td class="num">1,000</td>
+                  <td>ha</td>
+                </tr>
+                <tr>
+                  <th scope="row">Water <span class="cell-id">water</span></th>
+                  <td class="num">6,500,000</td>
+                  <td>m³</td>
+                </tr>
+                <tr>
+                  <th scope="row">Net emissions <span class="cell-id">carbon</span></th>
+                  <td class="num">500</td>
+                  <td>tCO2e</td>
+                </tr>
+                <tr>
+                  <th scope="row">Working capital <span class="cell-id">capital</span></th>
+                  <td class="num">900,000</td>
+                  <td>USD</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Optimisation -->
+        <section class="method-section" id="model" aria-labelledby="model-heading">
+          <h2 id="model-heading">The optimisation: choosing the mix</h2>
+          <p>The model chooses how many hectares of each activity to run. Write <var>x<sub>i</sub></var> for the hectares of activity <var>i</var>, <var>v<sub>i</sub></var> for its benefit per hectare, <var>a<sub>ri</sub></var> for the amount of resource <var>r</var> it uses per hectare, <var>b<sub>r</sub></var> for the limit on resource <var>r</var>, and <var>u<sub>i</sub></var> for its upper bound. Then:</p>
+
+          <div class="equation" aria-label="The constrained optimisation">
+            <span class="kw">maximise</span>
+            <span class="eq">Σ<sub>i</sub> v<sub>i</sub> x<sub>i</sub></span>
+            <span class="kw">subject to</span>
+            <span class="eq">Σ<sub>i</sub> a<sub>ri</sub> x<sub>i</sub> ≤ b<sub>r</sub> <span class="eq-note">for every limit r</span></span>
+            <span class="kw"></span>
+            <span class="eq">0 ≤ x<sub>i</sub> ≤ u<sub>i</sub> <span class="eq-note">where an upper bound exists</span></span>
+          </div>
+
+          <dl class="symbols">
+            <dt>x<sub>i</sub></dt>
+            <dd>hectares of activity i to run</dd>
+            <dt>v<sub>i</sub></dt>
+            <dd>benefit per hectare of activity i, in currency</dd>
+            <dt>a<sub>ri</sub></dt>
+            <dd>amount of resource r used per hectare of activity i; negative where the activity restores that resource</dd>
+            <dt>b<sub>r</sub></dt>
+            <dd>the limit on resource r</dd>
+            <dt>u<sub>i</sub></dt>
+            <dd>upper bound on activity i, where one exists</dd>
+          </dl>
+
+          <p>In plain words: choose a mix of activities that earns as much as possible without breaching any limit. The quantity being maximised — here, total benefit — is called the <strong>objective</strong>. The result is a set of hectares, a mix. <strong>Optimal</strong> means the best mix the model can find under its assumptions. It does not mean the best use of the land in any larger sense.</p>
+          <p>Why a linear program? Because each activity is treated as having a proportional effect: double the hectares, double the water, the benefit and the cost. That keeps the arithmetic checkable, and it is also a limitation — the model represents one season, with benefit per hectare fixed in advance. The reference implementation allows fractional hectares, so a result can say 457.1 hectares rather than 457.</p>
+        </section>
+
+        <!-- Shadow prices -->
+        <section class="method-section" id="shadow-prices" aria-labelledby="shadow-heading">
+          <h2 id="shadow-heading">Shadow prices: the value of one more unit</h2>
+          <p>For each limit, nxus asks a narrow question: what would the best possible total benefit become if this limit were slightly larger? The change in the optimal objective, divided by the size of the increase, is the <strong>shadow price</strong>. It is the value of one more unit of the limit at the margin.</p>
+
+          <div class="equation" aria-label="The shadow-price formula">
+            <span class="kw">shadow price</span>
+            <span class="eq">λ<sub>r</sub> = ( V(b + ε e<sub>r</sub>) − V(b) ) / ε</span>
+          </div>
+
+          <dl class="symbols">
+            <dt>λ<sub>r</sub></dt>
+            <dd>shadow price of limit r, in currency per unit of that limit</dd>
+            <dt>V(b)</dt>
+            <dd>the optimal objective when the limits are b</dd>
+            <dt>e<sub>r</sub></dt>
+            <dd>the unit vector that selects limit r and no other</dd>
+            <dt>ε</dt>
+            <dd>one ten-thousandth of the limit, or 0.0001 in absolute terms if the limit is zero</dd>
+          </dl>
+
+          <p>The model is solved once, then solved again with one limit raised by the small amount ε, and the two optimal objectives are compared. If a limit has slack, raising it changes nothing, so its shadow price is zero: a limit that does not bind costs nothing at the margin. In this model a shadow price is never negative.</p>
+          <p>What the number means matters. It is not <q>the price of water</q>, and it is not a market price. It is the marginal value of relaxing that one limit, at the current solution, under the current assumptions. If one more cubic metre of water would earn the cooperative 12 cents, then the shadow price of water is 12 cents — in that model, with those numbers, and for one more cubic metre.</p>
+        </section>
+
+        <!-- Finite difference -->
+        <section class="method-section" id="finite-difference" aria-labelledby="fd-heading">
+          <h2 id="fd-heading">Finite differences: why re-solve, and what it promises</h2>
+          <p>The formula above is a <strong>right-hand finite difference</strong>: it measures the slope of the optimal value as a limit increases, by comparing the value before and after a small increase. It is computed by re-solving rather than by differentiating a closed formula, because the price of a limit changes when a different limit starts to bind.</p>
+          <p>The optimal value of a linear program is <strong>piecewise linear</strong> in its limits: it follows a straight line until a different limit starts to bind, then turns onto another straight line. Between breakpoints the relationship is a straight line, so a small enough step reproduces the exact right-hand slope of the piece you are standing on. That makes the result a local number. It describes what one more unit is worth now, at this solution. It is not the average value of the resource, and it is not a forecast of what would happen if the limit doubled. Change a limit far enough and another limit takes over; the price changes with it. The water slider in the cotton scenario exists to show exactly that.</p>
+          <p>The optimiser is a dense simplex tableau (the table the solver pivots on) with Bland&rsquo;s rule — the smallest-index entering variable, and a smallest-index tie-break in the ratio test — so it cannot cycle. When several limits meet at the same point (a degenerate model), more than one optimal basis — more than one set of activities and limits that pins down the same mix — can describe the solution; in that case the finite difference reports one valid marginal value, not a unique truth. The documentation says so rather than rounding the ambiguity away.</p>
+          <p>The step ε is one ten-thousandth of the limit. It is stated here so that anyone can repeat the check and get the same answer.</p>
+        </section>
+
+        <!-- Scenario -->
+        <section class="method-section" id="scenario" aria-labelledby="scenario-heading">
+          <h2 id="scenario-heading">The cotton scenario: synthetic, and labelled</h2>
+          <p>The scenario is invented to exercise the model and the dashboard. It is not a prediction, a recommendation or a measurement. It is built so that land and carbon bind while water and working capital have headroom, which is why the model must produce both a positive shadow price and a zero one — and show why.</p>
+          <p>One cooperative, 1,000 hectares, one season. Currency: illustrative US dollars. The four activities and four limits are in the tables above. What the baseline solve reports:</p>
+
+          <dl class="figures">
+            <div class="figure-block">
+              <dt>Optimal objective</dt>
+              <dd>≈834,857 <small>illustrative USD for the season</small></dd>
+            </div>
+            <div class="figure-block">
+              <dt>Optimal mix</dt>
+              <dd>≈457.1 ha + ≈542.9 ha <small>conventional cotton plus regenerative cotton; solar and revegetation are zero</small></dd>
+            </div>
+          </dl>
+
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Baseline results for the synthetic cotton scenario">
+            <table>
+              <caption><span class="tag">Synthetic</span> Limits and what the baseline solve reports. Shadow prices are model outputs, not measurements.</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Limit</th>
+                  <th scope="col" class="num">Value</th>
+                  <th scope="col">Unit</th>
+                  <th scope="col">At baseline</th>
+                  <th scope="col" class="num">Shadow price</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Land</th>
+                  <td class="num">1,000</td>
+                  <td>ha</td>
+                  <td><span class="tag">Binding</span></td>
+                  <td class="num">≈817.7 USD/ha</td>
+                </tr>
+                <tr>
+                  <th scope="row">Water</th>
+                  <td class="num">6,500,000</td>
+                  <td>m³</td>
+                  <td><span class="tag tag--quiet">Slack</span></td>
+                  <td class="num">0 USD/m³</td>
+                </tr>
+                <tr>
+                  <th scope="row">Net emissions</th>
+                  <td class="num">500</td>
+                  <td>tCO2e</td>
+                  <td><span class="tag">Binding</span></td>
+                  <td class="num">≈34.29 USD/tCO2e</td>
+                </tr>
+                <tr>
+                  <th scope="row">Working capital</th>
+                  <td class="num">900,000</td>
+                  <td>USD</td>
+                  <td><span class="tag tag--quiet">Slack</span></td>
+                  <td class="num">0 USD</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Move one limit and the prices move</h3>
+          <p>In the scenario, water has headroom at the baseline: its shadow price is zero. Lower the water limit and water begins to bind below about 6,022,857 m³. Just below that point, land, water and net emissions all bind at once: water is worth about 0.0492 USD/m³ and carbon about 8.99 USD/tCO2e. The carbon price falls to zero only once the solar lease reaches its 250-hectare cap, near 4,611,429 m³. Below that, only land and water bind, and water is worth about 0.0667 USD/m³. At very low water limits the mix shifts towards the solar lease, because a solar lease earns 540 USD/ha on only 120 m³ of water per hectare.</p>
+          <p>This is the interaction the dashboard is built to show. It is also a reminder about what a shadow price is: a statement about the model at one set of limits, not a property of water or carbon in the world.</p>
+        </section>
+
+        <!-- Claims -->
+        <section class="method-section" id="claims" aria-labelledby="claims-heading">
+          <h2 id="claims-heading">Claims: from an improvement to a record</h2>
+          <p>A <strong>claim</strong> is a record that a verified improvement happened, with the evidence attached. The claim layer is separate from the model: the model prices limits, and a claim turns a measured improvement into a quantity, a value and a limit on how much of that value can be used now. The terms below are the ones the reference implementation uses.</p>
+
+          <dl class="defs">
+            <dt>Additionality</dt>
+            <dd>The share of the improvement that would not have happened without the project.</dd>
+            <dt>Permanence</dt>
+            <dd>The share of the improvement expected to last.</dd>
+            <dt>Leakage</dt>
+            <dd>The risk that the improvement moves emissions somewhere else, which is deducted from the quantity.</dd>
+            <dt>Conversion limit</dt>
+            <dd>The share of the claim’s quantity that can be converted now; the rest is not convertible yet.</dd>
+            <dt>Provenance hash</dt>
+            <dd>A short fingerprint computed from the underlying data, so a claim can be checked against the evidence it came from. It does not prove the evidence is true; it proves the record has not been quietly changed.</dd>
+          </dl>
+
+          <p>The worked example is illustrative: 40 hectares switch from conventional to regenerative cotton. Conventional cotton emits 2.4 tCO2e per hectare; regenerative cotton sequesters 1.1 tCO2e per hectare, which is why its coefficient is negative. The gross change against the conventional baseline is 40 × (2.4 + 1.1) = 140 tCO2e. Then:</p>
+
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Worked example of claim arithmetic">
+            <table>
+              <caption><span class="tag">Synthetic</span> Claim arithmetic for 40 hectares switched from conventional to regenerative cotton.</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Step</th>
+                  <th scope="col">Calculation</th>
+                  <th scope="col" class="num">Result</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Gross change</th>
+                  <td>40 ha × (2.4 + 1.1) tCO2e/ha</td>
+                  <td class="num">140 tCO2e</td>
+                </tr>
+                <tr>
+                  <th scope="row">With additionality</th>
+                  <td>140 × 0.8</td>
+                  <td class="num">112 tCO2e</td>
+                </tr>
+                <tr>
+                  <th scope="row">With permanence</th>
+                  <td>112 × 0.8</td>
+                  <td class="num">89.6 tCO2e</td>
+                </tr>
+                <tr>
+                  <th scope="row">With leakage deducted</th>
+                  <td>89.6 × (1 − 0.1)</td>
+                  <td class="num">80.64 tCO2e</td>
+                </tr>
+                <tr>
+                  <th scope="row">Claim value</th>
+                  <td>80.64 × 34.2857 USD/tCO2e</td>
+                  <td class="num">≈2,764.80 USD</td>
+                </tr>
+                <tr>
+                  <th scope="row">Convertible now</th>
+                  <td>80.64 × 0.20, at the same shadow price</td>
+                  <td class="num">16.128 tCO2e ≈552.96 USD</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note">The claim value uses the model&rsquo;s carbon shadow price. It is not a market price, and no market, buyer or settlement is asserted.</p>
+        </section>
+
+        <!-- Clearing -->
+        <section class="method-section" id="clearing" aria-labelledby="clearing-heading">
+          <h2 id="clearing-heading">Clearing: net first, settle second</h2>
+          <p><strong>Clearing</strong> is the step that works out who owes whom. Obligations between participants are <strong>netted</strong> first: if a cooperative owes a buyer 600 and the buyer owes the cooperative 200, the settlement is 400, not 800. Settlement is the final movement of value; clearing is the arithmetic that decides how much moves and between whom. Netting is multilateral — all obligations are considered together, not one pair at a time.</p>
+          <p>In the illustrative clearing panel, four obligations between the cooperative, a buyer, an input supplier and a lender add up to 2,400 USD gross. After netting, 400 USD settles. The difference is not a discount; it is the same set of debts, counted once.</p>
+
+          <dl class="figures">
+            <div class="figure-block">
+              <dt>Gross obligations</dt>
+              <dd>2,400 USD <small>four obligations, illustrative</small></dd>
+            </div>
+            <div class="figure-block">
+              <dt>After netting</dt>
+              <dd>400 USD <small>the amount that settles</small></dd>
+            </div>
+          </dl>
+
+          <p>The reference implementation records the settlement; it does not move money. There is no token, no stablecoin and no live settlement in this project.</p>
+        </section>
+
+        <!-- Limitations -->
+        <section class="method-section" id="limitations" aria-labelledby="limitations-heading">
+          <h2 id="limitations-heading">Limitations: what this page cannot tell you</h2>
+          <p>These are not caveats at the bottom of the page. They decide what the output can honestly be used for.</p>
+          <ul class="limits">
+            <li>
+              <h3>Model outputs, not measurements</h3>
+              <p>A shadow price is a property of the model and its assumptions. Change the benefit of an activity or the size of a limit and the price changes. It is not a fact about soil, water or carbon, and it is not a market price.</p>
+            </li>
+            <li>
+              <h3>The scenario is synthetic</h3>
+              <p>Every number in the cotton scenario is invented to illustrate the arithmetic. There is no field data, no cooperative and no site behind it.</p>
+            </li>
+            <li>
+              <h3>One season, linear and static</h3>
+              <p>The model represents one season, with benefit per hectare fixed in advance. It does not model risk, weather, changing output prices, time or transaction costs. Fractional hectares are allowed, so a result can say 457.1 hectares.</p>
+            </li>
+            <li>
+              <h3>One valid marginal value, not a unique truth</h3>
+              <p>Degenerate models can have more than one optimal basis. The finite difference then reports one valid marginal value. The documentation states this; the code does not hide it.</p>
+            </li>
+            <li>
+              <h3>A local slope, not a forecast</h3>
+              <p>The shadow price describes one more unit at the current limits. It does not say what happens if a limit doubles, or what a resource is worth in another season or another place.</p>
+            </li>
+            <li>
+              <h3>No legal opinion</h3>
+              <p>No legal opinion has been obtained on the character of a claim — whether it is property, a contractual right or anything else. The project takes no position on that question and gives no legal advice.</p>
+            </li>
+            <li>
+              <h3>Not a product</h3>
+              <p>There is no pilot, no user, no partner and no customer. The code is an early reference implementation of the pricing model, at concept stage.</p>
+            </li>
+            <li>
+              <h3>No token, no stablecoin, no live settlement</h3>
+              <p>Value is recorded, not moved. Nothing on this site should be read as an offer of a financial instrument.</p>
+            </li>
+          </ul>
+          <p>The rule the project holds itself to: a number nobody can audit is a number nobody should lend against. That is why the method is published, the scenario is labelled synthetic, and the limitations are on the same page as the arithmetic.</p>
+        </section>
+
+        <!-- Next -->
+        <section class="method-section" id="next" aria-labelledby="next-heading">
+          <h2 id="next-heading">Where to look next</h2>
+          <p>The model is implemented in the open repository. The dashboard runs the same model in a browser, so the baseline numbers on this page can be checked there.</p>
+          <ul>
+            <li><a href="app/">Open the dashboard</a> — change the limits and watch the shadow prices move.</li>
+            <li><a href="https://github.com/KiruthuR/nxus" target="_blank" rel="noopener noreferrer">Read the code<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a> — the value model, claims, clearing and the tests.</li>
+            <li><a href="about.html">About the builder</a> — who is making this, and why.</li>
+            <li><a href="index.html">Back to the overview</a>.</li>
+          </ul>
+        </section>
+
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus</a>
+          <p>An open engine for making ecological limits legible as prices. Concept stage, with a working reference implementation in the open.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Overview</a></li>
+            <li><a href="method.html">Method</a></li>
+            <li><a href="application.html">Application</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="app/">Dashboard</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Project</h2>
+          <ul>
+            <li><a href="https://github.com/KiruthuR/nxus" target="_blank" rel="noopener noreferrer">Repository<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            <li><a href="mailto:mrkiruthu@gmail.com">mrkiruthu@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/ryan-kiruthu/" target="_blank" rel="noopener noreferrer">LinkedIn<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Licence</h2>
+          <ul>
+            <li>Code: MIT</li>
+            <li>Documentation and data: CC BY 4.0</li>
+            <li>Scenario numbers: synthetic</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>nxus, Nairobi. This site fetches no external fonts, trackers or third-party scripts.</p>
+        <p>All scenario numbers are synthetic and labelled as such.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

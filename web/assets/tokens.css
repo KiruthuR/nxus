@@ -1,0 +1,68 @@
+/* nxus design tokens — the only file both the site and the dashboard import.
+   Owned by the Lead. Do not edit from other workstreams; append overrides in
+   your own stylesheet instead. */
+
+:root {
+  /* paper + ink */
+  --paper: #f7f5f0;
+  --paper-raised: #fffdf8;
+  --ink: #14110f;
+  --ink-soft: #4a443c;
+  --ink-muted: #6f675b;
+  --rule: #d9d2c5;
+  --rule-strong: #b9b0a0;
+
+  /* accent: a deep, slightly desaturated green — ecological, not corporate */
+  --accent: #1b5e4f;
+  --accent-hover: #14493d;
+  --accent-soft: #e4ede9;
+
+  /* signal colours, used only for model state */
+  --binding: #a8432b;      /* a constraint that is binding */
+  --binding-soft: #f3e2dc;
+  --slack: #7a7366;        /* a constraint with headroom */
+  --positive: #1b5e4f;
+  --negative: #a8432b;
+
+  /* type scale (fluid, no external fonts — offline-safe) */
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+
+  --step--1: clamp(0.82rem, 0.80rem + 0.10vw, 0.88rem);
+  --step-0: clamp(0.98rem, 0.95rem + 0.15vw, 1.06rem);
+  --step-1: clamp(1.15rem, 1.10rem + 0.30vw, 1.32rem);
+  --step-2: clamp(1.40rem, 1.30rem + 0.55vw, 1.75rem);
+  --step-3: clamp(1.75rem, 1.55rem + 1.00vw, 2.40rem);
+  --step-4: clamp(2.20rem, 1.80rem + 2.00vw, 3.60rem);
+
+  /* space */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 7rem;
+
+  /* layout */
+  --measure: 68ch;
+  --measure-tight: 54ch;
+  --wide: 1180px;
+  --radius: 3px;
+  --radius-lg: 6px;
+
+  --shadow-1: 0 1px 2px rgba(20, 17, 15, 0.05), 0 4px 14px rgba(20, 17, 15, 0.05);
+  --shadow-2: 0 2px 6px rgba(20, 17, 15, 0.07), 0 12px 34px rgba(20, 17, 15, 0.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

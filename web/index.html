@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>nxus — the price of cotton does not include the price of the soil</title>
+  <meta name="description" content="nxus is an open engine that turns ecological limits into transparent shadow prices, so the value communities create, and the resources they depend on, can be seen, priced and exchanged.">
+  <meta name="theme-color" content="#f7f5f0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='6'%20fill='%231b5e4f'/%3E%3Ctext%20x='16'%20y='23'%20font-family='Georgia,serif'%20font-size='21'%20font-weight='600'%20fill='%23f7f5f0'%20text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="nxus">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="nxus — the price of cotton does not include the price of the soil">
+  <meta property="og:description" content="nxus is an open engine that turns ecological limits into transparent shadow prices, so the value communities create, and the resources they depend on, can be seen, priced and exchanged.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="nxus — the price of cotton does not include the price of the soil">
+  <meta name="twitter:description" content="nxus is an open engine that turns ecological limits into transparent shadow prices, so the value communities create, and the resources they depend on, can be seen, priced and exchanged.">
+  <link rel="stylesheet" href="assets/tokens.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Overview</a>
+        <a href="method.html">Method</a>
+        <a href="application.html">Application</a>
+        <a href="about.html">About</a>
+        <a class="btn btn--ghost btn--small" href="app/">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Open reference implementation · concept stage</p>
+        <h1>The price of cotton does not include the price of the soil.</h1>
+        <p class="lede">nxus is an open engine that turns ecological limits into transparent shadow prices — so the value communities create, and the resources they depend on, can be seen, priced and exchanged.</p>
+        <div class="hero__actions">
+          <a class="btn" href="method.html">Read the method</a>
+          <a class="btn btn--ghost" href="app/">Open the dashboard</a>
+        </div>
+        <p class="status-note">
+          <span>Working code in the open repository</span>
+          <span>Synthetic scenario</span>
+          <span>No pilot yet</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- The chain -->
+    <section class="section" aria-labelledby="chain-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">The chain</p>
+          <h2 id="chain-heading">What nxus does, end to end.</h2>
+          <p class="lede">Five steps. A shadow price is what one more unit of a limit would be worth at the margin; the <a href="method.html">method page</a> sets out the arithmetic behind every one of them.</p>
+        </div>
+
+        <figure class="chain-panel">
+          <svg class="chain-svg" viewBox="0 0 800 230" role="img" aria-labelledby="chain-title chain-desc">
+            <title id="chain-title">The nxus chain in five steps</title>
+            <desc id="chain-desc">A chain of five numbered stops, read left to right. One, activities: the things a cooperative can do with its land. Two, limits: the resources that cannot be exceeded. Three, shadow prices: what one more unit of each limit would be worth at the margin. Four, claims: a verified improvement with a quantity, a provenance hash and a conversion limit. Five, clearing: obligations netted before anything settles.</desc>
+
+            <line class="rail" x1="30" y1="92" x2="770" y2="92"></line>
+            <polygon class="chev" points="770,84 784,92 770,100"></polygon>
+            <polygon class="chev" points="154,85 166,92 154,99"></polygon>
+            <polygon class="chev" points="314,85 326,92 314,99"></polygon>
+            <polygon class="chev" points="474,85 486,92 474,99"></polygon>
+            <polygon class="chev" points="634,85 646,92 634,99"></polygon>
+
+            <g>
+              <circle class="step-disc" cx="80" cy="92" r="38"></circle>
+              <text class="step-num" x="80" y="101" text-anchor="middle">01</text>
+              <text class="step-label" x="80" y="176" text-anchor="middle">Activities</text>
+            </g>
+            <g>
+              <circle class="step-disc" cx="240" cy="92" r="38"></circle>
+              <text class="step-num" x="240" y="101" text-anchor="middle">02</text>
+              <text class="step-label" x="240" y="176" text-anchor="middle">Limits</text>
+            </g>
+            <g class="step-key">
+              <circle class="step-disc" cx="400" cy="92" r="38"></circle>
+              <text class="step-num" x="400" y="101" text-anchor="middle">03</text>
+              <text class="step-label" x="400" y="176" text-anchor="middle">Shadow</text>
+              <text class="step-label" x="400" y="206" text-anchor="middle">prices</text>
+            </g>
+            <g>
+              <circle class="step-disc" cx="560" cy="92" r="38"></circle>
+              <text class="step-num" x="560" y="101" text-anchor="middle">04</text>
+              <text class="step-label" x="560" y="176" text-anchor="middle">Claims</text>
+            </g>
+            <g>
+              <circle class="step-disc" cx="720" cy="92" r="38"></circle>
+              <text class="step-num" x="720" y="101" text-anchor="middle">05</text>
+              <text class="step-label" x="720" y="176" text-anchor="middle">Clearing</text>
+            </g>
+          </svg>
+          <figcaption class="chain-caption">Activities and limits go into the model; the model produces shadow prices; verified improvements become claims; obligations are netted before settlement.</figcaption>
+        </figure>
+
+        <ol class="chain-legend">
+          <li>
+            <span class="n">01</span>
+            <strong>Activities</strong>
+            <p>The things a cooperative can do with its land: grow conventional cotton, grow regenerative cotton (a practice that builds soil carbon), lease land for solar, restore a field.</p>
+          </li>
+          <li>
+            <span class="n">02</span>
+            <strong>Limits</strong>
+            <p>The quantities the season cannot exceed: land, water, soil carbon, working capital. A limit is binding when the season uses all of it, and slack when it has headroom.</p>
+          </li>
+          <li>
+            <span class="n">03</span>
+            <strong>Shadow prices</strong>
+            <p>What one more unit of each limit would be worth at the margin. A model output under stated assumptions, not a market price.</p>
+          </li>
+          <li>
+            <span class="n">04</span>
+            <strong>Claims</strong>
+            <p>A verified improvement becomes a claim with a quantity, a provenance hash (a fingerprint of the evidence) and a conversion limit (the share that can be used now).</p>
+          </li>
+          <li>
+            <span class="n">05</span>
+            <strong>Clearing</strong>
+            <p>Obligations are netted before anything settles: opposing debts cancel and only the difference moves.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- The problem -->
+    <section class="section" aria-labelledby="problem-heading">
+      <div class="wrap section-grid">
+        <div class="section-grid__aside section-head">
+          <p class="eyebrow">The problem</p>
+          <h2 id="problem-heading">The market prices the harvest, not the field.</h2>
+        </div>
+        <div class="prose">
+          <p>A field can produce a hundred tonnes of cotton this season and be worth less next season. The price of cotton does not know that. It knows how much was harvested, not how much the land can keep producing.</p>
+          <p>The same silence runs through the whole chain. A buyer cannot see the water a supplier used. A lender cannot see the soil a borrower is spending. A community cannot see what its land is giving up. The cost arrives later — as a failed season, a dry borehole, a loan that cannot be repaid — and by then it is somebody else&rsquo;s problem.</p>
+          <p>nxus treats that silence as a data problem and a pricing problem, and tries to solve both.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- The proposition -->
+    <section class="section" aria-labelledby="proposition-heading">
+      <div class="wrap section-grid">
+        <div class="section-grid__aside section-head">
+          <p class="eyebrow">The proposition</p>
+          <h2 id="proposition-heading">Give the limit a price, and show the working.</h2>
+        </div>
+        <div class="prose">
+          <p>Every production decision is a choice inside limits: hectares, water, soil carbon, capital. The value model asks what mix of activities earns the most without breaching those limits. The shadow price of a limit is what one more unit of it would be worth at the margin.</p>
+          <blockquote class="callout">
+            <span class="callout__label">For example</span>
+            If one more cubic metre of water would earn the cooperative 12 cents, the water&rsquo;s shadow price is 12 cents.
+          </blockquote>
+          <p>That number is not a fact about nature. It is a statement about a model, under assumptions that are visible, changeable and contestable. nxus shows the assumptions, the arithmetic and the re-solve that produced every price, because a number nobody can audit is a number nobody should lend against.</p>
+          <p><a class="link-arrow" href="method.html#shadow-prices">See how a shadow price is computed</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three parts -->
+    <section class="section" aria-labelledby="parts-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">What we are building</p>
+          <h2 id="parts-heading">Three parts, one chain.</h2>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <p class="card__num">01</p>
+            <h3>The value model</h3>
+            <p>A constrained optimisation over activities and limits: take the things the land can do, the resources they need and the limits on those resources, then find the mix that earns the most without breaching them.</p>
+            <a class="link-arrow" href="method.html#model">Read the model</a>
+          </article>
+          <article class="card">
+            <p class="card__num">02</p>
+            <h3>The dashboard</h3>
+            <p>Edit the limits, watch the prices move, read the arithmetic. The dashboard runs the model in a browser and recomputes every shadow price as you change an assumption.</p>
+            <a class="link-arrow" href="app/">Open the dashboard</a>
+          </article>
+          <article class="card">
+            <p class="card__num">03</p>
+            <h3>Claims and clearing</h3>
+            <p>Turn a verified improvement into a claim with a conversion limit — the share that can be used now, with the rest held back — then net obligations before settling them.</p>
+            <a class="link-arrow" href="method.html#claims">Read the claim rules</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- What exists today -->
+    <section class="section" aria-labelledby="exists-heading">
+      <div class="wrap section-grid">
+        <div class="section-grid__aside section-head">
+          <p class="eyebrow">What exists today</p>
+          <h2 id="exists-heading">A working reference implementation, not a product.</h2>
+        </div>
+        <div>
+          <div class="prose">
+            <p>The model, the claim arithmetic, the clearing logic and the tests are in the open repository. The dashboard runs in a browser and recomputes the shadow prices as you move the sliders. The cotton scenario is synthetic, and labelled as synthetic everywhere it appears. There is no pilot, no field data and no customer yet. That is what the next twelve months are for.</p>
+          </div>
+
+          <div class="status-board">
+            <div class="status status--real">
+              <h3 class="status__title">In the repository today</h3>
+              <ul>
+                <li>The value model and the shadow-price computation: a small linear program, with every price checked by re-solving at a slightly raised limit.</li>
+                <li>Claim arithmetic: additionality, permanence and leakage, defined on the <a href="method.html#claims">method page</a>, plus the conversion limit and a provenance hash.</li>
+                <li>Clearing between several participants at once, with obligations netted before settlement.</li>
+                <li>A test suite, including a brute-force check of the solver against small random models.</li>
+                <li>An interactive browser dashboard that recomputes the model live.</li>
+              </ul>
+            </div>
+            <div class="status">
+              <h3 class="status__title">Not real yet</h3>
+              <ul>
+                <li>A pilot, a cooperative, a buyer, a site or any real field data. There is none.</li>
+                <li>A legal opinion on the character of a claim — whether a claim is property, a contract right or something else. None has been obtained.</li>
+                <li>A token, a stablecoin or live settlement. None exists.</li>
+                <li>Facts about the world: every shadow price is a model output under stated assumptions, not a measurement of soil, water or carbon.</li>
+              </ul>
+            </div>
+          </div>
+
+          <p class="note"><strong>Project stage: concept or wireframe.</strong> The code is an early reference implementation of the pricing model, not a product. Every number in the cotton scenario is invented, and is labelled synthetic wherever it appears.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Twelve months -->
+    <section class="section" aria-labelledby="year-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">The next twelve months</p>
+          <h2 id="year-heading">What a year buys.</h2>
+        </div>
+        <ol class="timeline">
+          <li>
+            <span class="q">Q1</span>
+            <p>Freeze the model; publish the method and the data dictionary (the description of every field the model expects); pick the pilot domain (the setting for the first real test).</p>
+          </li>
+          <li>
+            <span class="q">Q2</span>
+            <p>Shadow-price engine v1 and the auditable dashboard; one season&rsquo;s worth of synthetic and historical data.</p>
+          </li>
+          <li>
+            <span class="q">Q3</span>
+            <p>One real pilot: a cooperative, a buyer or a lender, one claim type, one season.</p>
+          </li>
+          <li>
+            <span class="q">Q4</span>
+            <p>Open release: methodology, dataset, API (a documented interface other software can call), documentation, and a public workshop.</p>
+          </li>
+        </ol>
+        <p class="timeline__note">This is a plan, not a report. Nothing in it has happened yet.</p>
+      </div>
+    </section>
+
+    <!-- Who it is for -->
+    <section class="section" aria-labelledby="audience-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Who it is for</p>
+          <h2 id="audience-heading">Built for the people who have to make the decision.</h2>
+        </div>
+        <dl class="audience">
+          <div class="audience__item">
+            <dt>Cooperatives and producer organisations</dt>
+            <dd>Deciding what to plant.</dd>
+          </div>
+          <div class="audience__item">
+            <dt>Buyers and lenders</dt>
+            <dd>Who need evidence they can defend to an auditor.</dd>
+          </div>
+          <div class="audience__item">
+            <dt>Regulators and standards bodies</dt>
+            <dd>Who will eventually have to accept the claim.</dd>
+          </div>
+        </dl>
+        <div class="audience__secondary">
+          <h3>Secondary: other builders</h3>
+          <p>They get an open method to fork rather than a black box to rent.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <div class="wrap">
+      <section class="cta" aria-labelledby="cta-heading">
+        <p class="eyebrow">The next step</p>
+        <h2 id="cta-heading">The working is open. Check it.</h2>
+        <p>The method is published, the repository is open, and the dashboard runs in a browser with no install. If you are a cooperative, a buyer, a lender or a funder who wants to test this against a real season, the next step is a conversation.</p>
+        <div class="cta__actions">
+          <a class="btn" href="app/">Open the dashboard</a>
+          <a class="btn btn--ghost" href="method.html">Read the method</a>
+          <a class="btn btn--ghost" href="https://github.com/KiruthuR/nxus" target="_blank" rel="noopener noreferrer">Repository<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
+          <a class="btn btn--ghost" href="mailto:mrkiruthu@gmail.com">Email Ryan</a>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus</a>
+          <p>An open engine for making ecological limits legible as prices. Concept stage, with a working reference implementation in the open.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Overview</a></li>
+            <li><a href="method.html">Method</a></li>
+            <li><a href="application.html">Application</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="app/">Dashboard</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Project</h2>
+          <ul>
+            <li><a href="https://github.com/KiruthuR/nxus" target="_blank" rel="noopener noreferrer">Repository<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            <li><a href="mailto:mrkiruthu@gmail.com">mrkiruthu@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/ryan-kiruthu/" target="_blank" rel="noopener noreferrer">LinkedIn<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Licence</h2>
+          <ul>
+            <li>Code: MIT</li>
+            <li>Documentation and data: CC BY 4.0</li>
+            <li>Scenario numbers: synthetic</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>nxus, Nairobi. This site fetches no external fonts, trackers or third-party scripts.</p>
+        <p>All scenario numbers are synthetic and labelled as such.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
