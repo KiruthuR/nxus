@@ -113,7 +113,7 @@ main[id] {
   width: 100%;
   max-width: var(--wide);
   margin-inline: auto;
-  padding-inline: clamp(1.25rem, 4vw, 2.75rem);
+  padding-inline: var(--page-gutter);
 }
 
 .section {
@@ -364,6 +364,10 @@ main[id] {
   align-items: center;
   gap: var(--space-3);
   margin-top: var(--space-6);
+}
+
+.hero__actions .btn:first-child {
+  min-width: 10.5rem;
 }
 
 .status-note {
@@ -1058,6 +1062,15 @@ main[id] {
 
 .page-head .lede {
   margin-top: var(--space-5);
+}
+
+.method-summary {
+  max-width: var(--measure);
+  margin-top: var(--space-5);
+  padding: var(--space-4) var(--space-5);
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  line-height: 1.55;
 }
 
 .doc {

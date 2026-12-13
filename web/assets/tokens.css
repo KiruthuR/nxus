@@ -48,6 +48,7 @@
   --space-9: 7rem;
 
   /* layout */
+  --page-gutter: clamp(0.75rem, 3vw, 1.5rem);
   --measure: 68ch;
   --measure-tight: 54ch;
   --wide: 1180px;

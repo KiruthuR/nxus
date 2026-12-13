@@ -166,7 +166,7 @@ summary:focus-visible {
   width: 100%;
   max-width: var(--wide);
   margin: 0 auto;
-  padding: 0 var(--space-5);
+  padding: 0 var(--page-gutter);
 }
 
 .site-head {
@@ -847,7 +847,7 @@ h4 {
 
 @media (max-width: 720px) {
   .wrap {
-    padding: 0 var(--space-4);
+    padding: 0 var(--page-gutter);
   }
 
   .banner-inner {
@@ -968,7 +968,7 @@ h4 {
 
 @media (max-width: 460px) {
   .wrap {
-    padding: 0 var(--space-3);
+    padding: 0 var(--page-gutter);
   }
 
   .panel {
@@ -1001,6 +1001,60 @@ h4 {
 
   .control-output {
     white-space: normal;
+  }
+}
+
+@media print {
+  :root {
+    --paper: #ffffff;
+    --paper-raised: #ffffff;
+    --ink: #000000;
+    --ink-soft: #222222;
+    --ink-muted: #444444;
+    --rule: #bbbbbb;
+  }
+
+  .banner,
+  .site-head,
+  .controls,
+  .controls-actions,
+  .skip-link,
+  .site-foot {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff;
+    color: #000000;
+    font-size: 10pt;
+  }
+
+  main {
+    padding: 0;
+  }
+
+  .wrap {
+    max-width: none;
+    padding: 0;
+  }
+
+  .panel {
+    break-inside: avoid;
+    margin-bottom: 0.5rem;
+    padding: 0.5rem;
+    border: 1px solid #000000;
+    box-shadow: none;
+  }
+
+  .panel-assumptions,
+  .result-grid,
+  .calc-grid,
+  .metrics {
+    break-inside: avoid;
+  }
+
+  a {
+    color: #000000;
   }
 }
 
