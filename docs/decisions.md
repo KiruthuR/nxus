@@ -103,3 +103,90 @@ modelled, and labelled as such.
 A permanent banner reads "Illustrative data. Model outputs, not measurements." Assumptions and
 limitations sit at the foot of the dashboard, not in a separate policy page. *Why:* the interface
 is where a number gets used; if the caveat is not there, it will not travel with the number.
+
+---
+
+## Direction used for public proof
+
+D-13 through D-18 record the scope used for the public-proof package. The later founder clarifications
+in D-19 and D-20 supersede that earlier commercial framing where it conflicts with the current
+resource-aware Nxus concept. D-15 through D-18 still describe the public simulator and its evidence
+boundaries. None of these decisions validates market demand, public benefit, fairness or impact.
+
+**D-13 · Nxus proposition is governed conversion of existing value.** · 13 Dec 2026 · Revisitable
+Nxus helps operators of closed value systems make fragmented claims usable across systems by
+making evidence, conversion rules and limits auditable, so participants can use value they already
+hold without another currency. *Why:* it connects the project's prior currency, loyalty,
+contribution and recognition work without claiming a stablecoin or verified claim exists.
+*Boundary:* this is a chosen proposition, not a validated market or proven differentiation.
+
+**D-14 · Loyalty conversion is the first commercial hypothesis.** · 13 Dec 2026 · Revisitable
+Test a closed-loop conversion-rule and clearing sandbox for existing loyalty units before building
+a new currency or ecological verification product. *Why:* existing schemes already define units
+and issuers, making the candidate bounded enough to investigate. *Boundary:* no product-market
+fit, operator, live exchange or paid-pilot evidence exists.
+
+**D-15 · The public-interest MVP is an open resource-and-allocation simulator.** · 13 Dec 2026 ·
+Revisitable
+Use one synthetic, single-period digital-service scenario with constrained optimization, visible
+assumptions and two modeled allocation rules. *Why:* it lets public users inspect reproducibility
+and distribution choices without treating the farmer as the general Nxus user. *Boundary:* the
+reference simulator now exists; it is not predictive AI, live data, a DAO, real ownership,
+currency, exchange or settlement.
+
+**D-16 · Keep the agricultural reference video-only.** · 13 Dec 2026 · Revisitable
+Retain the synthetic agricultural code and calculation for a focused demonstration video; do not
+use it as the default website, dashboard or pitch-deck story. *Why:* it is an inspectable example,
+but there is no real producer, dataset, validator, buyer or payment. *Boundary:* video labels must
+state that all inputs are synthetic and no real producer or payment is represented.
+
+**D-17 · Keep authority and contestability visible as metadata and questions.** · 13 Dec 2026 ·
+Revisitable
+Record rule authority, version, modeled roles, limitations and a contest question; compare only
+two simple allocation rules in the public simulator. *Why:* this makes the relationship between
+recognition and distribution visible. *Boundary:* metadata and rules are not a governance
+institution, legal right, ownership mechanism or proof of fairness.
+
+**D-18 · Separate commercial and public success criteria.** · 13 Dec 2026 · Revisitable
+Measure the commercial experiment by operator evidence and a credible paid-pilot path; measure
+the public demonstrator by reproducibility, public usability and critical review. *Why:* revenue
+validation and public benefit answer different questions and need different users and evidence.
+*Boundary:* neither track currently has a partner, customer, pilot or measured outcome.
+
+**D-19 · Current Nxus centres resource-aware economic decisions and benefit distribution.** ·
+13 Dec 2026 · Founder clarification
+The current Nxus thesis asks how ecological conditions behind production can become visible in
+economic decisions, and how resulting modeled benefits could be shared. The earlier Nexus
+aggregate-currency idea, sponsor-funded rewards, currency exchange, and the Ark participation/
+ownership question are related origins or adjacent mechanisms, not one product. Loyalty conversion
+is not the default Nxus proposition or an approved commercial MVP. *Why:* the founder clarified
+that the current version is about limited resources, production and the economic model around the
+planet—not a median or universal currency. *Boundary:* this does not select a payer, prove demand,
+create ownership or validate an ecological claim. The transcript's “Art”/“Ark” reference remains
+ambiguous.
+
+**D-20 · Explain Nxus through decisions and outcomes, not technical layers.** ·
+13 Dec 2026 · Founder direction
+Public explanations should show what resource or participation is considered, what modeled result
+changes, who receives the modeled benefit, and what remains unproven. Avoid making chains, layers
+or implementation vocabulary the lead story. *Why:* the founder wants the concept to be
+understandable to customers and buyers. *Boundary:* technical documentation may still explain
+implementation when the audience needs it; this direction does not remove technical accuracy.
+
+**D-21 · The stablecoin and resource-aware valuation are one Nxus vision.** ·
+13 Dec 2026 · Founder correction · Supersedes D-19 where they conflict
+Nxus's destination is a resource-aware monetary and market system that enables lower-friction
+exchange of products and services across systems. Ecological carrying capacity and shadow-price
+signals belong inside that monetary vision; the resource model is not a separate product. The
+current simulator is an early synthetic proof of a valuation mechanism, while the next proposed
+stage connects a stated resource adjustment to a Nxus reference value and simulated exchange.
+*Why:* the founder clarified that the stablecoin, resource-aware version and goal of reaching
+cross-product/service exchange are the same continuous idea. *Boundary:* no live stablecoin,
+issuance, redemption, settlement, price peg, universal convertibility or reduced FX cost is
+implemented or demonstrated.
+
+**D-22 · Use synthetic data only.** · 13 Dec 2026 · Founder direction
+All current examples, indices, reference baskets and exchange calculations use synthetic inputs.
+Do not introduce real customer, financial, loyalty, field or ecological records into the project.
+*Why:* the founder explicitly limited project data to synthetic data. *Boundary:* synthetic outputs
+must not be described as measured market prices, ecological impact, customer evidence or validation.

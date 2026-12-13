@@ -2,15 +2,18 @@
 
 **Illustrative data. Model outputs, not measurements.**
 
-Everything in this folder is synthetic. It does not come from a farm, a
-cooperative, a buyer, a lender or a field trial. There is no pilot, no field
-data and no customer. Every number was invented on 13 December 2026 to
-exercise the reference implementation.
+Everything in this folder is synthetic. There is no real provider, user,
+community, field data, pilot or customer. The public browser simulator uses
+`public-scenario.json`, a synthetic digital-service example. The older
+agricultural files below are separate and reserved for a focused demonstration
+video; they are not loaded by the public simulator or used as Nxus's general
+user story.
 
 ## What is here
 
 | Path | What it is | How it is produced |
 |---|---|---|
+| [`data/public-scenario.json`](public-scenario.json) | canonical inputs, assumptions and baseline expectations for the public resource-and-allocation simulator | hand-authored, synthetic fixture; mirrored by `web/app/scenario-data.json` and `web/app/public-scenario.js` |
 | [`data/scenario.json`](scenario.json) | stylised per-hectare coefficients and limits for the value model (the cotton scenario) | hand-authored input |
 | [`data/fixtures.json`](fixtures.json) | the solved value model, claim and clearing fixtures the dashboard cross-checks | `python engine/run_demo.py` |
 | [`data/synthetic/cotton_farm_data.csv`](synthetic/cotton_farm_data.csv) | 10 plots x 100 ha, one season, plot-level bookkeeping | `python data/synthetic/build_cotton_farm_data.py` |
@@ -19,10 +22,17 @@ exercise the reference implementation.
 Totals for the CSV: 10 plots, 1,000 ha, season 2026, five conventional plots
 and five regenerative plots.
 
-## Two separate illustrations
+## Separate illustrations
+
+`public-scenario.json` is the current website and dashboard example. It is a
+one-period digital-service scenario, with modeled value units (MVU), energy
+and water limits, and two allocation rules. The browser tests check its
+baseline and exact parity with the hosted and embedded copies. MVU is not
+currency, revenue, social value or a market price.
 
 `data/scenario.json` and `data/synthetic/cotton_farm_data.csv` are **two
-different synthetic constructions**, not one dataset in two shapes:
+different synthetic constructions** for the separate demonstration-video
+example, not one dataset in two shapes:
 
 - `scenario.json` holds the stylised per-hectare coefficients the optimiser
   uses: benefit per hectare and resource use per hectare for each activity.
@@ -91,7 +101,7 @@ the CS50 notes referenced elsewhere in the project history) is included here
 or published by this repository.
 
 Licence: data and documentation are released under CC BY 4.0; code is released
-under Apache-2.0. See the repository `LICENSE`.
+under MIT. See the repository `LICENSE`.
 
-If you reuse this data, label it synthetic. It is a worked illustration, not
-evidence about any real farm, cooperative or ecological outcome.
+If you reuse any of these files, label the inputs synthetic. They are worked
+illustrations, not evidence about any real system or outcome.

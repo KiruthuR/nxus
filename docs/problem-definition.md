@@ -1,93 +1,64 @@
 # Problem definition
 
-## The observation
+**A hypothesis about resource-aware economic decisions and benefit distribution**
 
-A cotton field can produce a hundred tonnes in a season and be worth less at the end of it. The
-harvest is measured; the water table, the soil carbon and the structure of the soil are not. The
-price of cotton is a statement about a quantity sold, not about the conditions that made the
-quantity possible.
+## The observation to test
 
-This is not a story about a careless farmer. It is a story about what the surrounding system
-records.
+Production depends on ecological conditions such as water, soil, land and energy, as well as the
+people who sustain them. A decision may account for saleable output while leaving those conditions
+outside its calculation.
+
+Nxus asks what changes when resource limits and their assumptions become visible in economic
+decisions, and when the rules for sharing resulting modeled benefits can be inspected and
+challenged. This is a framing hypothesis, not a validated market finding. The project has not
+established which users experience the problem most acutely, how often it occurs, what it costs or
+whether a shared service would help.
 
 ## Two dimensions
 
-### Dimension 1 — information
+### Resource-aware decisions
 
-The information used in commercial and financial decisions does not adequately represent the
-ecological conditions and resources underpinning productive activity.
+A model can show how a stated objective changes under resource constraints. Its result remains
+conditional on the chosen objective, units, activity coefficients, limits and omitted factors.
+Making a number reproducible does not make its assumptions true or its result a market price.
 
-- **Yield is recorded; the resource base is not.** Output is transacted, so it is measured. Water
-  withdrawal, soil condition, nutrient balance and the direction of soil carbon are not
-  transacted, so they are recorded irregularly, if at all.
-- **Measurement is not commensurable across institutions.** A soil laboratory, a remote-sensing
-  provider, a certification body and a lender each define their own units, methods and confidence.
-  Two records of the same field may not be comparable, and neither travels.
-- **The absence is invisible at the point of decision.** A buyer buying cotton does not see a gap;
-  they see a complete record of the thing they are buying. The missing information is not flagged
-  as missing.
+### Benefit distribution
 
-**Consequence:** a decision that depends on the resource base is made as if the resource base were
-unlimited or irrelevant.
+A modeled outcome does not determine who should receive its benefits. An allocation rule is an
+institutional choice. It should be visible and open to challenge, not presented as neutral because
+the arithmetic is reproducible.
 
-### Dimension 2 — value distribution
+## Nxus's current response
 
-Even when ecological and productive value is recognised, producers may not participate
-proportionately in the additional economic value generated.
+The public simulator makes one small synthetic case inspectable: choose activity levels within
+energy and water limits, calculate the resulting modeled objective, estimate marginal values by
+re-solving after a small relaxation, and compare two allocation rules applied to the same
+objective. The interface exposes its data, assumptions and limitations.
 
-- A sustainability premium may be captured by the buyer or the brand that markets the final
-  product.
-- Better risk information may accrue to the lender as a lower loss rate, without changing the
-  producer's terms.
-- Evidence generated on a producer's land can be sold more than once — to a carbon project
-  developer, a certification body, an insurer — while the producer holds nothing.
-- The producer often cannot prove the improvement in the first place, which makes the loss of
-  value indistinguishable from an absence of value.
+The simulator is a public-interest reference implementation. It does not establish that the
+example reflects real production, that its allocation is fair, or that a commercial product is
+needed.
 
-**Consequence:** recognition without a claim is a transfer of information away from the person who
-generated it.
+## Two different questions
 
-## Why existing systems do not close the gap
+1. **Commercial discovery:** Which resource-aware decision matters to affected participants, who
+   could fund a useful change, and what permitted evidence would support it? No user, payer or
+   product has been selected. Loyalty conversion is a separate candidate from earlier exploration,
+   not the default Nxus wedge.
+2. **Public-interest evaluation:** Can people reproduce the simulator, understand its assumptions
+   and identify what it excludes? This can test usability and reproducibility, not fairness,
+   legitimacy, real-world impact or commercial demand.
 
-| Existing approach | What it achieves | Where it stops |
-|---|---|---|
-| Environmental-economic accounting (e.g. SEEA) | Organises environmental and economic information together; permits physical measurement without monetary valuation | A statistical framework, not a mechanism a cooperative, buyer or lender can use in a decision |
-| ESG and sustainability reporting | Creates demand for evidence and standardised disclosure | Often produces a rating or certificate whose derivation cannot be checked by its reader |
-| Carbon and ecosystem-service markets | Puts a price on some ecological changes | Narrow coverage, high transaction costs, intermediary capture, methodological contestation |
-| Remote sensing and precision agriculture | Generates more data at lower cost | Data without a price changes no decision; data held by the provider does not travel with the producer |
-| Payment and data interoperability | Moves information between systems | Typically bilateral integration driven by the strongest party; the producer's economic identity remains an artefact of whichever institution holds it |
+## What would disprove or change the framing
 
-nxus does not claim these approaches are worthless, and it does not claim novelty for any one of
-them. The claim is narrower: the **connection** between ecological measurement, marginal pricing,
-producer-level claims and clearing is under-built, and it can be built transparently enough that a
-third party can audit the result.
+- Affected participants do not recognize a consequential resource-aware decision.
+- No credible payer or institution can support a useful and permitted test.
+- Independent readers cannot reproduce the public simulator or find its assumptions useful.
+- Reviewers reject the modeled roles, units, authority assumptions or allocation comparison.
+- Existing processes address the problem with equal or better accountability.
+- The approach hides power or creates privacy or distribution harms.
 
-## Who bears the cost today
+Publish negative findings and revise or stop rather than add features to protect the proposition.
 
-The producer bears the resource depletion and does not receive the recognition. The buyer bears a
-risk they cannot see. The lender misprices ecological exposure in both directions — over-lending
-to degrading operations, under-lending to regenerative ones. The public bears the aggregate
-consequence, which arrives later and elsewhere.
-
-## What success would look like
-
-Not "a better ESG dashboard". Success, at the scale of this stage, would be:
-
-1. A producer's record that can be verified by someone else without re-doing the measurement.
-2. A price for a binding ecological limit whose derivation a sceptical reader can reproduce.
-3. A claim that a buyer or lender would act on, with liability attached to it.
-4. A published method that another project can fork, challenge or improve.
-
-At the scale of the project, success would be that the cost of making ecological condition legible
-falls far enough that it becomes ordinary to include it in a decision.
-
-## What this project does not claim
-
-- That shadow prices are the correct way to value nature. They are one method for one purpose:
-  deciding what to do under a constraint.
-- That measuring something creates a market for it.
-- That a producer will automatically be paid more because an improvement was verified. That
-  depends on a buyer, a contract and a legal instrument that do not yet exist.
-- That technology alone can resolve a distributional problem.
-
-See `limitations.md` for the full list.
+The separate agricultural reference remains a synthetic video-only example, not the general Nxus
+problem statement.

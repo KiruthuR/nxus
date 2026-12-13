@@ -1,31 +1,31 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>nxus dashboard — what the limits are worth</title>
-  <meta name="description" content="An interactive reference dashboard for the nxus value model: move the limits, watch the optimal mix and the shadow prices recompute in the browser, and read the arithmetic. Synthetic data, model outputs.">
   <meta name="color-scheme" content="light">
-  <!-- Inline SVG favicon: no network request, so file:// opens cleanly. -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314110f'/%3E%3Ctext x='6' y='23' font-family='Georgia,serif' font-size='18' fill='%23f7f5f0'%3Enx%3C/text%3E%3C/svg%3E">
+  <title>Public resource simulator — nxus</title>
+  <meta name="description" content="An open, synthetic resource-and-allocation simulator for researchers, developers, educators and public-interest technologists. Inspect limits, marginal values and alternative allocation rules.">
+  <meta name="theme-color" content="#f7f5f0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231b5e4f'/%3E%3Ctext x='7' y='23' font-family='Georgia,serif' font-size='18' fill='%23f7f5f0'%3Enx%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="../assets/tokens.css">
   <link rel="stylesheet" href="app.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to the dashboard</a>
+  <a class="skip-link" href="#main">Skip to the simulator</a>
 
-  <div class="banner" role="note" aria-label="Data warning">
+  <div class="banner" role="note" aria-label="Scenario status">
     <p class="banner-inner">
-      <span class="banner-tag">Synthetic</span>
-      <strong>Illustrative data. Model outputs, not measurements.</strong>
-      <span class="banner-detail">The cotton cooperative, its activities and its obligations are invented. There is no pilot, no field data and no customer.</span>
+      <span class="banner-tag">Synthetic scenario</span>
+      <strong>Model outputs, not measurements.</strong>
+      <span class="banner-detail">No real service, user, community, resource use or allocation is represented.</span>
     </p>
   </div>
 
   <header class="site-head">
     <div class="wrap head-row">
-      <p class="wordmark"><a href="../index.html">nxus</a><span class="wordmark-suffix">dashboard</span></p>
-      <nav class="site-nav" aria-label="Site">
+      <p class="wordmark"><a href="../index.html">nxus</a><span class="wordmark-suffix">public simulator</span></p>
+      <nav class="site-nav" aria-label="Project">
         <a href="../index.html">Project</a>
         <a href="../method.html">Method</a>
         <a href="https://github.com/KiruthuR/nxus">Repository</a>
@@ -35,367 +35,167 @@
 
   <main id="main" class="wrap">
     <header class="intro">
-      <h1>What the limits are worth, and how the price is calculated.</h1>
-      <p class="standfirst">
-        Change a limit and the dashboard finds the best mix again. It then raises each limit
-        slightly and solves once more, showing how much one additional unit could be worth.
-        The calculations run in this browser. Nothing is fetched or measured, and every number
-        comes from the synthetic scenario in <code>scenario.js</code>.
-      </p>
+      <p class="eyebrow">Open resource-and-allocation experiment · version 0.1</p>
+      <h1>See how a model turns limits into value—and choices into distributions.</h1>
+      <p class="standfirst">A small, reproducible scenario for people who inspect public-interest models. Change the resource limits, follow the marginal-value arithmetic, then compare two explicit ways to allocate the same modeled outcome.</p>
+      <p class="audience-note"><strong>Intended audience:</strong> researchers, developers, educators, public-interest technologists, community organisations and people affected by allocation rules.</p>
     </header>
 
     <noscript>
-      <p class="note note-warn">
-        This dashboard is computed by JavaScript in your browser. With JavaScript turned off,
-        the controls and the numbers below will not appear. The method is written out in the
-        <a href="../method.html">method page</a>, and the same arithmetic is implemented in the
-        repository's Python engine.
-      </p>
+      <p class="note note-warn">This simulator needs JavaScript to calculate results. The method and synthetic input data remain available in the <a href="../method.html">method documentation</a> and <a href="scenario-data.json">scenario data file</a>.</p>
     </noscript>
+    <p class="note note-warn" id="simulator-error" role="alert" hidden>The simulator could not load its local model code. The published data and method remain available from this page.</p>
 
-    <!-- ============================================================ -->
-    <!-- Panel 1: what the limits are worth                           -->
-    <!-- ============================================================ -->
-    <section class="panel" id="panel-value" aria-labelledby="h-value">
+    <section class="panel" aria-labelledby="scenario-heading">
       <div class="panel-head">
         <p class="panel-number" aria-hidden="true">01</p>
-        <h2 id="h-value">What the limits are worth.</h2>
+        <h2 id="scenario-heading">The scenario, in the open.</h2>
       </div>
-      <p class="panel-intro">
-        The cooperative chooses hectares. Each activity earns a margin and uses land, water,
-        soil carbon and working capital. The model finds the mix worth most without breaching
-        any limit. The limits start at the scenario's baseline; the page recomputes on every
-        input.
-      </p>
+      <p class="panel-intro">One invented digital-service system has two activity options and two hard resource limits. MVU means “modeled value unit”; it is not money, revenue, social value or a market price.</p>
 
-      <form id="controls-form" class="controls" aria-labelledby="controls-legend">
+      <div class="scenario-meta">
+        <p><span class="meta-label">Scenario</span><strong>Digital service under resource limits</strong></p>
+        <p><span class="meta-label">Period</span><strong>One modeled period</strong></p>
+        <p><span class="meta-label">Data status</span><strong>Synthetic worked example</strong></p>
+        <p><span class="meta-label">Rule authority</span><strong>Scenario author · version 1</strong></p>
+      </div>
+
+      <div class="result-head">
+        <p class="result-label">Modeled objective at the current limits</p>
+        <p class="result-value" id="objective-value">—</p>
+        <p class="status-line" id="control-state" role="status" aria-live="polite">Calculating the synthetic baseline…</p>
+      </div>
+
+      <form class="controls" aria-labelledby="controls-heading">
         <fieldset>
-          <legend id="controls-legend">Edit the limits and the activity margin</legend>
-          <div class="controls-grid" id="controls-grid">
-            <!-- Sliders are generated from scenario.js so the ranges cannot drift
-                 from the embedded scenario. -->
-          </div>
+          <legend id="controls-heading">Change a hard resource limit</legend>
+          <div class="controls-grid" id="limit-controls"></div>
           <div class="controls-actions">
-            <button type="button" class="button" id="reset-controls">Reset to the baseline</button>
-            <p class="controls-note">
-              A control is a hypothetical assumption, not a measurement. The shadow prices are
-              recomputed from scratch after each change; results are not carried over.
-            </p>
+            <button type="button" class="button" id="reset-controls">Reset to the published baseline</button>
+            <p class="controls-note">The controls change only synthetic assumptions. Each update resolves the model from scratch.</p>
           </div>
         </fieldset>
       </form>
 
-      <div class="result-head">
-        <p class="result-label">Maximum value at these limits <span class="muted">(illustrative USD)</span></p>
-        <p class="result-value"><span id="total-value">—</span> <span class="result-unit">USD</span></p>
-        <p class="status-line" id="status-line" role="status" aria-live="polite">Recalculating…</p>
-      </div>
-
       <div class="result-grid">
         <div class="table-block">
-          <h3>Activity mix</h3>
+          <h3>Modeled activity mix</h3>
           <table class="data-table">
-            <caption class="visually-hidden">Hectares per activity at the current limits, the upper bound, the margin per hectare and the value contributed</caption>
+            <caption class="visually-hidden">Activity levels and modeled benefit coefficients at the current limits</caption>
             <thead>
-              <tr>
-                <th scope="col">Activity</th>
-                <th scope="col" class="numeric">Hectares</th>
-                <th scope="col" class="numeric">Upper bound</th>
-                <th scope="col" class="numeric">Benefit</th>
-                <th scope="col" class="numeric">Value</th>
-              </tr>
+              <tr><th scope="col">Activity</th><th scope="col" class="numeric">Level</th><th scope="col" class="numeric">Maximum</th><th scope="col" class="numeric">Modeled benefit</th></tr>
             </thead>
-            <tbody id="mix-body"></tbody>
+            <tbody id="activity-results"></tbody>
           </table>
-          <p class="table-note">
-            Activities at zero hectares stay in the table so their absence is visible. Benefit
-            is USD per hectare before limits; value is hectares × benefit. All money is
-            illustrative USD.
-          </p>
+          <p class="table-note">Levels are continuous in this simplified model. The coefficients are invented assumptions, not service measurements.</p>
         </div>
-
         <div class="table-block">
-          <h3>Constraints</h3>
+          <h3>Resource limits and marginal values</h3>
           <table class="data-table">
-            <caption class="visually-hidden">Each limit, how much the optimal mix uses, the remaining slack, whether the limit binds, and its shadow price</caption>
+            <caption class="visually-hidden">Resource use, limit, headroom, binding state and finite-difference shadow price</caption>
             <thead>
-              <tr>
-                <th scope="col">Constraint</th>
-                <th scope="col" class="numeric">Limit</th>
-                <th scope="col" class="numeric">Used</th>
-                <th scope="col" class="numeric">Slack / headroom</th>
-                <th scope="col">State</th>
-                <th scope="col" class="numeric">Shadow price</th>
-              </tr>
+              <tr><th scope="col">Resource</th><th scope="col" class="numeric">Limit</th><th scope="col" class="numeric">Used</th><th scope="col" class="numeric">Headroom</th><th scope="col">State</th><th scope="col" class="numeric">Shadow price</th></tr>
             </thead>
-            <tbody id="constraint-body"></tbody>
+            <tbody id="resource-results"></tbody>
           </table>
-          <p class="table-note">
-            <strong>Binding</strong> means the limit is fully used: relaxing it would raise the
-            optimum. <strong>Headroom</strong> means the limit is not fully used: relaxing it
-            would change nothing, so its marginal value is zero. The working-capital price is
-            USD of value per USD of capital, so its unit is a ratio. The state is written as
-            text as well as coloured, because colour alone is not information.
-          </p>
+          <p class="table-note">A shadow price is the model’s marginal value of a small relaxation, not a market price or intrinsic value of a resource.</p>
         </div>
       </div>
     </section>
 
-    <!-- ============================================================ -->
-    <!-- Panel 2: how the price is calculated                         -->
-    <!-- ============================================================ -->
-    <section class="panel" id="panel-price" aria-labelledby="h-price">
+    <section class="panel" aria-labelledby="allocation-heading">
       <div class="panel-head">
         <p class="panel-number" aria-hidden="true">02</p>
-        <h2 id="h-price">How the price is calculated.</h2>
+        <h2 id="allocation-heading">Compare two allocation rules.</h2>
       </div>
-      <p class="panel-intro">
-        A shadow price is the marginal value of one more unit of a limit: what the optimum
-        would gain if the limit were slightly relaxed. It is computed by finite difference, not
-        read off a market. For each constraint the page solves the model at the current limit,
-        <span class="mono">V(b)</span>, then again at <span class="mono">b&nbsp;+&nbsp;ε</span>, and divides
-        the change in value by <span class="mono">ε = 0.0001 × limit</span>. The arithmetic below
-        is live: the numbers come from the solves that produced the table above.
-      </p>
-
-      <div class="calc-grid" id="arithmetic">
-        <!-- One card per constraint, generated by app.js. -->
+      <p class="panel-intro">The optimizer first calculates the same activity mix and total modeled value. These explicit rules then distribute that total between two scenario roles. Only the split changes; neither rule represents a real payment, ownership right, or fairness finding.</p>
+      <div class="table-block">
+        <table class="data-table">
+          <caption class="visually-hidden">The modeled outcome distributed under two illustrative allocation rules</caption>
+          <thead>
+            <tr><th scope="col">Rule</th><th scope="col">Operator share</th><th scope="col" class="numeric">Operator</th><th scope="col">Contributor share</th><th scope="col" class="numeric">Contributors</th></tr>
+          </thead>
+          <tbody id="allocation-results"></tbody>
+        </table>
       </div>
-
-      <div class="basis-block">
-        <h3>The activities in the optimal basis</h3>
-        <div id="basis-list">
-          <!-- Generated by app.js. -->
-        </div>
-      </div>
-
-      <div class="note note-caveat">
-        <h3>What this number is, and what it is not</h3>
-        <p>
-          Each value above is a marginal value under the model's assumptions, not a market
-          price. It says what one more unit of a limit would be worth to this model, at this
-          point, with these coefficients. It is not a measurement of water, carbon or land in
-          the world, and it is not a recommendation to trade at that price.
-        </p>
-        <p>
-          A model like this one can be degenerate: more than one basis can describe the same
-          optimum at some limits, and a degenerate model may have more than one optimal basis.
-          The finite difference therefore reports one valid marginal value, not the only one. A
-          different solver could return a different basis with the same objective and a
-          different split of the same marginal value between constraints.
-        </p>
+      <div class="allocation-note">
+        <p><strong>Rule authority:</strong> Scenario author · rule version 1. These shares are authored assumptions, not inferred values.</p>
+        <p><strong>Contest question:</strong> Who should set and challenge the allocation rule, and what evidence should inform that decision?</p>
       </div>
     </section>
 
-    <!-- ============================================================ -->
-    <!-- Panel 3: contribution to claim, obligations to settlement    -->
-    <!-- ============================================================ -->
-    <section class="panel" id="panel-claim" aria-labelledby="h-claim">
+    <section class="panel" aria-labelledby="inputs-heading">
       <div class="panel-head">
         <p class="panel-number" aria-hidden="true">03</p>
-        <h2 id="h-claim">From a contribution to a claim, and from obligations to settlement.</h2>
+        <h2 id="inputs-heading">Inputs and formulas.</h2>
       </div>
-      <p class="panel-intro">
-        A physical improvement becomes a claim only after stated discounts; a set of bilateral
-        obligations becomes a settlement only after netting. Both are arithmetic on
-        assumptions. Neither is evidence about a field, and neither is a legal settlement.
-      </p>
-
-      <div class="claim-block">
-        <h3>The 40-hectare switch: from tonnes to a claim</h3>
-        <p class="block-intro">
-          Forty hectares move from conventional to regenerative cotton against a conventional
-          baseline. The gross change combines avoided emissions with sequestration. The claim
-          applies additionality, permanence and leakage, then values the result at the live
-          carbon shadow price and applies the conversion limit.
-        </p>
-        <table class="data-table claim-table">
-          <caption class="visually-hidden">Steps from a 40-hectare contribution to the convertible quantity and value, with the live shadow price</caption>
+      <p class="panel-intro">The table is the complete synthetic activity data used by the calculation. Resource use is specified per service unit; each activity has a stated upper bound.</p>
+      <div class="table-block">
+        <table class="data-table">
+          <caption><span class="tag">Synthetic inputs · baseline scenario</span> Activity coefficients and caps.</caption>
           <thead>
-            <tr>
-              <th scope="col">Step</th>
-              <th scope="col" class="numeric">Value</th>
-              <th scope="col">Working</th>
-            </tr>
+            <tr><th scope="col">Activity</th><th scope="col" class="numeric">Benefit</th><th scope="col" class="numeric">Energy</th><th scope="col" class="numeric">Water</th><th scope="col" class="numeric">Upper bound</th></tr>
           </thead>
-          <tbody id="claim-body"></tbody>
+          <tbody>
+            <tr><th scope="row">Basic service</th><td class="numeric">10 MVU / unit</td><td class="numeric">2 kWh / unit</td><td class="numeric">1 L / unit</td><td class="numeric">100 units</td></tr>
+            <tr><th scope="row">High-compute service</th><td class="numeric">18 MVU / unit</td><td class="numeric">5 kWh / unit</td><td class="numeric">3 L / unit</td><td class="numeric">100 units</td></tr>
+          </tbody>
         </table>
-        <p class="note" id="claim-note"></p>
       </div>
-
-      <div class="clearing-block">
-        <h3>Four obligations, netted before settlement</h3>
-        <p class="block-intro">
-          The cooperative, the buyer, the input supplier and the lender owe each other money.
-          Multilateral netting replaces every bilateral payment with one net position per
-          participant. The two efficiency measures below are different questions asked of the
-          same netting: how much value has to change hands, and how much absolute exposure
-          remains with the parties.
-        </p>
-
-        <div class="table-block">
-          <h4>Gross obligations</h4>
-          <table class="data-table">
-            <caption class="visually-hidden">Bilateral obligations between the four participants before netting</caption>
-            <thead>
-              <tr>
-                <th scope="col">Payer</th>
-                <th scope="col">Payee</th>
-                <th scope="col">Purpose</th>
-                <th scope="col" class="numeric">Amount</th>
-              </tr>
-            </thead>
-            <tbody id="obligations-body"></tbody>
-          </table>
-        </div>
-
-        <div class="table-block">
-          <h4>Net positions</h4>
-          <table class="data-table">
-            <caption class="visually-hidden">Each participant's gross payments, gross receipts and net position after netting</caption>
-            <thead>
-              <tr>
-                <th scope="col">Participant</th>
-                <th scope="col" class="numeric">Pays</th>
-                <th scope="col" class="numeric">Receives</th>
-                <th scope="col" class="numeric">Net position</th>
-              </tr>
-            </thead>
-            <tbody id="nets-body"></tbody>
-          </table>
-        </div>
-
-        <dl class="metrics" id="clearing-metrics">
-          <div class="metric">
-            <dt>Gross obligations</dt>
-            <dd id="clear-gross">—</dd>
-          </div>
-          <div class="metric">
-            <dt>Net value settled</dt>
-            <dd id="clear-settled">—</dd>
-          </div>
-          <div class="metric">
-            <dt>Absolute net exposure</dt>
-            <dd id="clear-absnet">—</dd>
-          </div>
-          <div class="metric">
-            <dt>Settlement efficiency</dt>
-            <dd id="clear-efficiency">—</dd>
-          </div>
-          <div class="metric">
-            <dt>Exposure reduction</dt>
-            <dd id="clear-exposure">—</dd>
-          </div>
-        </dl>
-
-        <div class="note">
-          <h4>How the two measures are defined</h4>
-          <ul class="definition-list">
-            <li>
-              <strong>Settlement efficiency</strong> = 1 − (net value settled ÷ gross
-              obligations). It is the share of gross obligations discharged without any money
-              moving.
-            </li>
-            <li>
-              <strong>Absolute net exposure</strong> = the sum of the absolute net positions of
-              all four participants.
-            </li>
-            <li>
-              <strong>Exposure reduction</strong> = 1 − (absolute net exposure ÷ gross
-              obligations). It is a stricter measure than settlement efficiency: every
-              participant's remaining position counts, in both directions, not only the value
-              that finally changes hands.
-            </li>
-          </ul>
-          <p>
-            Netting is arithmetic, not payment. This page does not move money: it shows what a
-            settlement would need to move. There is no token, no stablecoin and no live
-            settlement in nxus.
-          </p>
-        </div>
+      <div class="formula-grid">
+        <article>
+          <h3>Choose an activity mix</h3>
+          <p>Maximize <code>10 × basic + 18 × high-compute</code>, subject to <code>2 × basic + 5 × high-compute ≤ energy limit</code>, <code>basic + 3 × high-compute ≤ water limit</code>, and each activity between zero and 100 units.</p>
+        </article>
+        <article>
+          <h3>Estimate a marginal value</h3>
+          <p>For each limit, solve again after adding <code>ε = 0.0001 × limit</code>. Report <code>(value after − value before) ÷ ε</code>. The one-sided result depends on the current scenario and can change when the active limits change.</p>
+        </article>
+        <article>
+          <h3>Apply an allocation rule</h3>
+          <p>For each role, calculate <code>modeled objective × declared share</code>. The shares add to 100%. The model does not decide who deserves what.</p>
+        </article>
       </div>
+      <p class="note">Published baseline: 100 basic-service units and 20 high-compute units; 1,360 MVU modeled objective; energy uses 300 of 300 kWh; water uses 160 of 180 L. Energy is binding at 3.6 MVU/kWh; water has 20 L headroom and a zero shadow price.</p>
     </section>
 
-    <!-- ============================================================ -->
-    <!-- Assumptions and limitations                                  -->
-    <!-- ============================================================ -->
-    <section class="panel panel-assumptions" id="assumptions" aria-labelledby="h-assumptions">
+    <section class="panel panel-assumptions" aria-labelledby="assumptions-heading">
       <div class="panel-head">
-        <h2 id="h-assumptions">Assumptions and limitations</h2>
+        <p class="panel-number" aria-hidden="true">04</p>
+        <h2 id="assumptions-heading">Assumptions, limits and reproduction.</h2>
       </div>
       <ul class="assumption-list">
-        <li>
-          <strong>The scenario is synthetic.</strong> The cooperative, the activities, the
-          margins and the obligations are invented for illustration. There is no pilot, no
-          farmer, no buyer, no lender and no field data behind them. All money is labelled
-          illustrative USD.
-        </li>
-        <li>
-          <strong>The model is linear, static and certain.</strong> Coefficients are fixed per
-          hectare for one season. There is no risk, no weather, no price uncertainty, no
-          indivisibility of hectares and no interaction between seasons. Land is treated as
-          continuous, so a fraction of a hectare is allowed.
-        </li>
-        <li>
-          <strong>Shadow prices are marginal values under those assumptions.</strong> Each is a
-          right-hand finite difference with a step of 10<sup>−4</sup> of the limit. It is not a
-          market price, not a measurement and not a fact about ecology. In a degenerate case the
-          model may have more than one optimal basis, so this is one valid marginal value rather
-          than the only one.
-        </li>
-        <li>
-          <strong>Claim arithmetic is bookkeeping on stated discounts.</strong> Additionality
-          (0.8), permanence (0.8), leakage (0.1) and the conversion limit (20%) are illustrative
-          assumptions. They are not accredited under any carbon standard, and there is no legal
-          opinion on the character of a claim.
-        </li>
-        <li>
-          <strong>Clearing is arithmetic netting.</strong> The efficiency measures describe what
-          a settlement would need to move if the obligations were legally owed. No money moves
-          here, and no netting agreement exists.
-        </li>
-        <li>
-          <strong>Nothing leaves the page.</strong> The scenario is embedded in
-          <code>scenario.js</code>; the optimiser is in <code>lp.js</code>; calculations run in
-          your browser from local files. There are no network requests, no analytics and no
-          storage. The page works from <code>file://</code> and from a static host.
-        </li>
-        <li>
-          <strong>This is a reference implementation, not a product.</strong> It exists to make
-          the model inspectable. That is the whole claim.
-        </li>
+        <li><strong>All inputs are invented.</strong> No provider, user, community, data centre or real resource use is represented.</li>
+        <li><strong>One period, linear and static.</strong> Benefits and resource coefficients stay fixed; activity levels may be fractional; there is no uncertainty, time, or interaction between periods.</li>
+        <li><strong>Modeled value is not money.</strong> MVU is an arbitrary unit for comparing this example’s objective. It is not revenue, social value, a market price, or a forecast.</li>
+        <li><strong>Allocation is not fairness.</strong> The 80/20 and 50/50 rules are declared assumptions. The simulator does not establish ownership, consent, legitimacy, or entitlement.</li>
+        <li><strong>Authority is only metadata here.</strong> “Scenario author” does not represent a legitimate institution; affected users have not reviewed or validated these rules.</li>
+        <li><strong>No real-world action follows.</strong> There is no account, registry, transfer, token, vote, payment, or settlement.</li>
       </ul>
+      <div class="export-row">
+        <div>
+          <h3>Take the example with you</h3>
+          <p>Download the current inputs and calculation record as JSON, or inspect the published synthetic scenario file.</p>
+        </div>
+        <div class="export-actions">
+          <button type="button" class="button" id="download-run">Download this run</button>
+          <a class="button button-secondary" href="scenario-data.json" download>Download scenario data</a>
+        </div>
+      </div>
+      <p class="note">The downloaded run records its scenario version, current limits, coefficients, allocation rules, outputs and finite-difference arithmetic. It excludes personal data and does not claim independent verification.</p>
+      <p class="foot-links"><a href="../method.html">Read the full method</a> · <a href="https://github.com/KiruthuR/nxus">Inspect the source repository</a></p>
     </section>
   </main>
 
   <footer class="site-foot">
     <div class="wrap foot-inner">
-      <p>
-        <strong>nxus</strong> — an open engine for turning ecological limits into transparent
-        shadow prices. This dashboard is a reference implementation, not a product.
-      </p>
-      <p class="foot-links">
-        <a href="../index.html">Project page</a>
-        <span aria-hidden="true">·</span>
-        <a href="../method.html">Method</a>
-        <span aria-hidden="true">·</span>
-        <a href="https://github.com/KiruthuR/nxus">Repository</a>
-        <span aria-hidden="true">·</span>
-        <a href="mailto:mrkiruthu@gmail.com">mrkiruthu@gmail.com</a>
-      </p>
-      <p class="foot-licence">
-        Code MIT; documentation and data CC BY 4.0. All scenario data is synthetic and
-        illustrative. No measurements, no pilot, no customers.
-      </p>
+      <p><strong>nxus</strong> — evidence, rules and limits made inspectable. Open simulator, concept stage, synthetic data.</p>
+      <p class="foot-licence">Code MIT; documentation and data CC BY 4.0. No measurements, pilot, customers or validated allocation outcome.</p>
     </div>
   </footer>
 
-  <!-- Classic scripts only: no modules, no build step, no CDN, no fetch.
-       This is what keeps the page working when opened by double-click from
-       file://, where Chrome blocks ES modules and treats fetch as a cross-
-       origin request. -->
-  <script src="scenario.js"></script>
+  <script src="public-scenario.js"></script>
   <script src="lp.js"></script>
-  <script src="app.js"></script>
+  <script src="simulator.js"></script>
 </body>
 </html>

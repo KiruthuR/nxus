@@ -1,5 +1,27 @@
 # Technical architecture
 
+> **Scope note:** this document's original resource-accounting, claim and clearing layers describe
+> the retained synthetic agricultural reference, which is reserved for a focused demonstration
+> video. The current public website and `/app/` use a separate synthetic digital-service
+> resource-and-allocation simulator. No commercial product or payer has been selected.
+
+## Current public simulator
+
+The public page loads `web/app/public-scenario.js`, `web/app/lp.js` and
+`web/app/simulator.js`. It does not load the retained `app.js` / `scenario.js` agricultural
+implementation. The canonical public input is `data/public-scenario.json`; the static copy is
+`web/app/scenario-data.json`. `web/app/tests/public-simulator.test.js` checks that both copies
+match the embedded browser data and verifies the 1,360 MVU baseline, marginal values, two
+allocation rules and a changed-limit result.
+
+The simulator solves one synthetic, single-period linear program in the browser. It then applies
+two scenario-authored allocation rules to the same objective value. Inputs, units, rule
+authority, assumptions and limitations appear on the page and in the downloaded run record.
+Nothing is fetched, stored or sent to a server.
+
+The remaining sections below document the retained agricultural reference and its Python models.
+Do not treat those files as the public simulator's data pipeline or as the general Nxus user story.
+
 ## Principles
 
 1. **The arithmetic must be inspectable.** Every price displayed can be traced to a displayed

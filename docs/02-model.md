@@ -1,6 +1,11 @@
-# The nxus value model
+# Retained agricultural reference model
 
-Reference implementation notes · version 0.2 · 13 December 2026 · Ryan Kiruthu
+Synthetic video example · reference implementation notes · version 0.2 · 13 December 2026
+
+> **Scope:** this is a synthetic agricultural example retained for its focused demonstration
+> video and supporting repository documentation. It is not the public simulator's scenario, the
+> website's general Nxus story or evidence about a real producer, field or outcome. See
+> [`worked-calculation.md`](worked-calculation.md) for the current digital-service simulator.
 
 This document describes the model in [`engine/`](../engine/shadow_price.py): a linear program,
 a finite-difference shadow-price routine, a claim function and a netting

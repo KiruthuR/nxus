@@ -1,60 +1,59 @@
 # Project overview
 
-nxus develops interoperable economic infrastructure connecting ecological value, productive
-activity and financial exchange. This stage concerns one agricultural case, one model and one
-public demonstration.
+**Nxus vision · resource-aware money and global exchange · synthetic prototype**
 
-## The proposition in one paragraph
+## Current concept
 
-Production depends on ecological conditions — water, soil, land, climate — that economic decisions
-rarely price. As a result, a producer can deplete the resource base of their own business without
-any signal reaching the buyer, the lender or the price. nxus makes those conditions legible as
-*marginal values under stated assumptions* (shadow prices), shows the arithmetic behind every
-number, and connects verified improvements to claims that can be recognised and eventually
-exchanged. The first case is cotton; the long-term question is what economic infrastructure would
-look like if ecological limits were a first-class input to price, credit and trade.
+Nxus aims to enable exchange of products and services across systems with less dependence on costly
+currency conversion, while making ecological carrying capacity part of how value is formed. The
+stablecoin and resource-aware pricing ideas are one continuous vision.
 
-## Why this stage is deliberately small
-
-The project has a large thesis and a small implementation, on purpose. The thesis — a different
-architecture for valuing plural contributions — cannot be validated in a year or by one person.
-The implementation can be: one scenario, one model, one claim type, one chain of arithmetic,
-published openly and tested.
-
-The test of this stage is not whether the model is impressive. It is whether a reader can open the
-repository, run one command, and understand exactly what was assumed, what was computed, and what
-remains unknown.
+The current simulator is a synthetic proof of one resource-valuation mechanism in that vision. It
+is not yet a Nxus unit of account, stablecoin, exchange or settlement system.
 
 ## What exists today
 
-| Layer | Artefact | State |
-|---|---|---|
-| Accounting | `models/resource_accounting.py`, `data/synthetic/cotton_farm_data.csv` | Working |
-| Value model | `engine/lp.py`, `engine/shadow_price.py`, `data/scenario.json` | Working, tested |
-| Claims | `engine/claim.py` | Working, tested |
-| Clearing | `engine/claim.py`, `data/fixtures.json` | Working, tested |
-| Interfaces | `web/app/` (dashboard), `web/` (site) | Working, static |
-| Documentation | `README.md`, `docs/` | Written |
+- A static project website and an interactive browser simulator at `web/app/`.
+- One synthetic, single-period digital-service scenario with two activity options, energy and water
+  limits, a constrained optimizer and two allocation rules.
+- Browser controls that recalculate activity levels, resource use, marginal values and the
+  distribution of the same modeled objective.
+- A local run-record download, published scenario data, method, assumptions, limitations and tests.
+- A separate synthetic agricultural reference implementation reserved for a focused demonstration
+  video.
+
+The browser simulator demonstrates a resource-constrained decision, conditional shadow prices and
+a comparison of allocation rules. It uses synthetic data only and does not represent actual
+production, resource use or market prices.
+
+## Intended audiences
+
+**Public simulator:** researchers, developers, educators, public-interest technologists, community
+organisations and people affected by allocation rules. It is a tool for inspecting one synthetic
+model, not a deployed governance system.
+
+**Possible commercial research participants:** producers, producer organisations, communities,
+buyers, lenders, insurers, public programmes or resource-intensive operators may be relevant to
+future discovery. None is a validated user, payer, customer or partner.
+
+The intended early audience and commercial path remain unvalidated. Do not frame loyalty conversion
+or a generic allocation simulator as a replacement for the resource-aware currency vision.
 
 ## What does not exist
 
-A pilot, a partner, a user, a customer, real field data, a legal opinion, an implemented currency,
-a token, a settlement system, or a validated commercial model. The README says this in the same
-sentence as the claims, every time.
+There is no validated commercial product, buyer, customer, partner, pilot, real simulator input,
+independent review, verified outcome, legal opinion, token, wallet, exchange, live conversion,
+ownership registry or settlement system. The next proposed prototype will use synthetic data to
+connect a resource-scarcity signal to a reference value and simulated service exchange.
 
-## Intended users
+## Status language
 
-The primary user is a producer or producer organisation whose economic position the project exists
-to improve. The paying user, if there is one, is more likely a buyer, lender, insurer or programme
-that needs verifiable ecological evidence. The field — researchers and developers — is a
-deliberate third audience, because an open method is the point.
+- **Working reference simulator:** calculations run locally; this is not a validated product.
+- **Synthetic scenario:** invented values, not observations.
+- **Model output:** a calculation conditional on stated inputs, not a measurement.
+- **Research direction:** a question to investigate, not a finding of demand.
+- **Allocation rule:** an authored assumption, not fairness, ownership, consent or entitlement.
 
-## Where the project is going
-
-Four quarters: freeze and ground the model (Q1); make it real with one dataset and a published
-verification report (Q2); run one pilot with one claim type and one season (Q3); open release,
-standards comment and a decision about institutional form (Q4). See `roadmap.md`.
-
-The original ambition — a multi-tiered unit of account reflecting currencies, commodities and
-ecological constraints — is preserved as a research direction and explicitly excluded from this
-implementation. See `decisions.md` D-06 and `research-foundations.md`.
+See [`concept-brief.md`](concept-brief.md), [`mvp-specification.md`](mvp-specification.md),
+[`initial-data-model.md`](initial-data-model.md) and [`limitations.md`](limitations.md) for the
+scope, data contract and caveats.
