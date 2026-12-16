@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 620" role="img" aria-labelledby="title">
+  <title id="title">Original illustration: coffee plant, cherries and terraced land</title>
+  <rect width="560" height="620" fill="#e6dcc8"/>
+  <path d="M0 390 C 100 320 200 350 280 320 C 380 285 460 320 560 280V620H0Z" fill="#76896d"/>
+  <path d="M0 450 C 120 400 220 440 320 410 C 420 380 500 410 560 390V620H0Z" fill="#405b48"/>
+  <path d="M0 510 C 140 470 240 505 350 480 C 450 458 512 485 560 470V620H0Z" fill="#263a2d"/>
+  <g stroke="#c89b4a" stroke-width="1.4" fill="none" opacity=".8">
+    <path d="M300 220 C 270 270 330 300 300 350"/>
+    <path d="M300 240 C 260 250 250 290 220 290"/>
+    <path d="M300 255 C 345 265 350 300 380 310"/>
+    <path d="M300 300 C 260 320 250 350 220 370"/>
+    <path d="M300 315 C 345 330 345 360 380 380"/>
+  </g>
+  <g fill="#a44d2d"><circle cx="215" cy="286" r="8"/><circle cx="382" cy="306" r="8"/><circle cx="216" cy="368" r="8"/><circle cx="384" cy="378" r="8"/></g>
+</svg>

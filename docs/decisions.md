@@ -138,3 +138,40 @@ Proposed measures: producer/cooperative voice and data rights (access, correctio
 
 **D-35 · The 17 December review recommendations remain, reframed by East Africa primacy.** · 17 Dec 2026
 The review's findings on producer rights, attribution, assurance, contestability, valuation disclosure, direct competition and the distinction between trade and ethics remain. Its recommendation to add EUDR evidence "as the first dimension" is now understood as conditional for EU-bound coffee; the first pilot's design basis is the Kenyan producer/buyer/lender problem. The public deck retains pricing/market hypotheses with a disclaimer and the explicit statement that TAM is not estimated; the founder's decision on whether to publish them is still open.
+
+---
+
+## The Field, the Compass, the Instrument and the canonical source — 17 December 2026
+
+**D-36 · The GitHub repository is the canonical source.** · 17 Dec 2026
+The canonical source is https://github.com/KiruthuR/nxus, with `main` as the canonical branch. A local folder is not canonical. `AUTHORITATIVE-SOURCES.md` at the repository root records the source hierarchy, branch authority, conflict rules and the current canonical commit. Preview branches are not authoritative until merged.
+*Why:* the local root was a pre-Product-Lens snapshot and the public/working copies had diverged. The founder confirmed that the repository is always the source of truth and asked for an authoritative-sources index.
+
+**D-37 · The pending review and East Africa changes enter the preview baseline.** · 17 Dec 2026
+The 25 uncommitted review and East Africa changes are included in the preview branch (`preview/field-compass`) on top of `6762132`. The changes are committed as a reviewable baseline; `main` remains unchanged until the preview is approved. The old local root is preserved as historical reference.
+*Why:* the founder confirmed that the pending 25 items should be included for review and must not be lost in the redesign.
+
+**D-38 · The Field is the base identity; the Compass is its instrument; the Instrument is its dark mode.** · 17 Dec 2026
+The public site uses The Field as its primary identity: warm paper, editorial serif typography, original illustration plates, field notes and measurement marks. The Compass is the logo and a functional navigation and route device; it is not forced into every component. The Instrument is the dark mode, using basalt, bone, a restrained solar accent and the same information architecture. The Ledger is withdrawn as a separate identity.
+*Why:* founder direction. It combines the preferred Field identity with the Compass and keeps the darker Instrument system as a mode rather than a competing brand.
+
+**D-39 · No paid image programme; open fonts and local illustrations.** · 17 Dec 2026
+The field image programme is not approved. The site uses original SVG illustration plates and local open-licence typefaces (Newsreader, Archivo, IBM Plex Mono; SIL OFL, local copies and licence files). No paid photography, stock subscription or external font request is used. If a future asset requires spend, approval must be requested first.
+*Why:* founder instruction to err on the side of caution, use free resources and ask before drawing on credits.
+
+**D-40 · Stakeholder rights are a core public-benefit and commercial proposition.** · 17 Dec 2026
+The public language is formal and concise. Stakeholder rights are presented as a core component of the business model and a distinguishing part of the proposition: qualifying contributors participate in the value the platform creates. The framework is in development; no right is currently issued. Detailed legal and economic caveats are confined to a compact research/design section rather than repeated through the public narrative. The current framework uses the broader classes and leaves fungibility and transferability open; the earlier producer-first public page is superseded for public communication and the redirect is retained.
+*Why:* founder feedback that the language had become redundant and legalistic, and that the initiative should be framed as a public-benefit business and core value proposition.
+
+**D-41 · New public IA and routes.** · 17 Dec 2026
+Primary navigation: Platform · Explore · For business · Stakeholder rights · Research · Methodology · About, with a "Discuss a pilot" call to action. Added: Research, Stakeholder rights, Reconsidering Value (full treatise) and the interactive coffee record. `/governance` redirects to `/stakeholder-rights.html`; the legacy deck remains available but outside primary navigation.
+*Why:* make the research and stakeholder-right proposition visible; preserve legacy links; connect the Compass to the product experience.
+
+**D-42 · Preview first; publication follows explicit approval.** · 17 Dec 2026
+The redesigned site is built and reviewed on the preview branch first. The founder has asked to see the preview before publication. Publication requires the explicit instruction "publish"; approval of the preview is not itself publication approval.
+*Why:* founder instruction and the project's publication rule.
+
+**D-43 · Unmerged experience branches are not authoritative.** · 17 Dec 2026
+The remote branches `experience/economic-system-explorer` and `experience/interactive-treatise` remain unmerged experimental work. They are not part of this preview and are not authoritative. Their use of external Google Fonts is not adopted.
+*Why:* canonical-branch discipline; a different visual system and external font dependencies are not part of the approved Field/Instrument direction.
+

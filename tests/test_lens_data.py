@@ -139,7 +139,7 @@ def test_retrieved_values_are_unchanged() -> None:
 
 
 def test_generated_pages_exist_and_are_current() -> None:
-    for name in ["index.html", "explore.html", "compare.html", "for-business.html", "methodology.html", "about.html", "platform.html", "valuation.html", "contact.html", "governance.html", "passport-coffee.html", "lab.html", "deck.html"]:
+    for name in ["index.html", "explore.html", "compare.html", "for-business.html", "methodology.html", "about.html", "platform.html", "valuation.html", "contact.html", "governance.html", "passport-coffee.html", "lab.html", "deck.html", "research.html", "stakeholder-rights.html", "reconsidering-value.html", "experience.html"]:
         assert (WEB / name).exists(), name
     for slug in PRODUCTS:
         page = (WEB / f"product-{slug}.html").read_text(encoding="utf-8")
@@ -154,14 +154,35 @@ def test_generated_pages_exist_and_are_current() -> None:
         assert name in explore, name
     assert (WEB / "assets" / "lens-data.js").exists()
     home = (WEB / "index.html").read_text(encoding="utf-8")
-    for phrase in ["nxus Data", "nxus Assessment", "nxus Valuation", "nxus Exchange"]:
+    for phrase in ["The field is part of the", "public-benefit", "Stakeholder rights", "Source", "Weigh", "Navigate", "Exchange"]:
         assert phrase in home, phrase
+    assert "stakeholder-rights.html" in home
+    platform = (WEB / "platform.html").read_text(encoding="utf-8")
+    for phrase in ["Source", "Weigh", "Navigate", "Exchange", "not a ladder"]:
+        assert phrase in platform, phrase
+    research = (WEB / "research.html").read_text(encoding="utf-8")
+    for phrase in ["Reconsidering Value", "Stakeholder rights", "East Africa"]:
+        assert phrase in research, phrase
+    stakeholder = (WEB / "stakeholder-rights.html").read_text(encoding="utf-8")
+    for phrase in ["public-benefit business", "core component", "No right is currently issued", "consumer"]:
+        assert phrase.lower() in stakeholder.lower(), phrase
+    treatise = (WEB / "reconsidering-value.html").read_text(encoding="utf-8")
+    assert "Reconsidering Value" in treatise and "2,876 words" in treatise
+    experience = (WEB / "experience.html").read_text(encoding="utf-8")
+    assert "Highland Roast" in experience and "coffee.js" in experience and "Source" in experience
+    assert (ROOT / "AUTHORITATIVE-SOURCES.md").exists()
+    assert (ROOT / "docs" / "sources" / "nxus-reconsidering-value.docx").exists()
+    for css in ["field.css", "coffee.css"]:
+        text = (WEB / "assets" / css).read_text(encoding="utf-8")
+        assert "@import" not in text
+        assert "fonts.googleapis" not in text
     deck = (WEB / "deck.html").read_text(encoding="utf-8")
     assert deck.count('class="slide') >= 11, "deck should have at least twelve slides"
     gov = (WEB / "governance.html").read_text(encoding="utf-8")
-    for phrase in ["Contestability", "non-transferable", "No entitlement is currently issued", "five Kenyan cooperatives"]:
-        assert phrase.lower() in gov.lower(), phrase
-    assert "Data Protection Act" in gov
+    assert "stakeholder-rights.html" in gov
+    assert "http-equiv=\"refresh\"" in gov
+    assert "Contestability" in stakeholder
+    assert "Data protection, law and interoperability" in (WEB / "methodology.html").read_text(encoding="utf-8")
     business = (WEB / "for-business.html").read_text(encoding="utf-8")
     assert "plot or plot-group geolocation" in business
     assert "What you hold on day 90" in business
@@ -171,10 +192,8 @@ def test_generated_pages_exist_and_are_current() -> None:
     assert "four dimensions do not answer" in methodology.lower()
     assert "Data protection, law and interoperability" in methodology
     home = (WEB / "index.html").read_text(encoding="utf-8")
-    assert "governance.html" in home
-    assert "not a ladder" in home.lower()
-    assert "Why East Africa, why now" in home
     assert "Nairobi" in home
+    assert "The first field pilot is planned in Kenya" in home
     assert "TAM: not estimated" in deck
     assert "Kenya first" in deck
     assert (ROOT / "docs" / "east-africa-context.md").exists()

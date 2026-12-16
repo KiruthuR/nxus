@@ -5,33 +5,59 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Methodology — nxus</title>
   <meta name="description" content="How nxus classifies evidence, compares indicators and handles data protection for East African production systems, with sources, limitations and current-stage disclosures. Kenya first; EAC differences; EU rules only where a buyer requires them.">
-  <meta name="theme-color" content="#f7f5f0">
+  <meta name="theme-color" content="#f3eddf">
+  <meta name="color-scheme" content="light dark">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Methodology — nxus">
   <meta property="og:description" content="How nxus classifies evidence, compares indicators and handles data protection for East African production systems, with sources, limitations and current-stage disclosures. Kenya first; EAC differences; EU rules only where a buyer requires them.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b5e4f'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='21' font-weight='600' fill='%23f7f5f0' text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script src="assets/theme.js"></script>
   <link rel="stylesheet" href="assets/tokens.css">
   <link rel="stylesheet" href="assets/lens.css">
+  <link rel="stylesheet" href="assets/field.css">
+  
   <script src="assets/lens-data.js" defer></script>
   <script src="assets/compare-logic.js" defer></script>
   <script src="assets/lens.js" defer></script>
+  <script src="assets/field.js" defer></script>
+  
 </head>
-<body>
+<body class="">
+
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="topbar">
   <div class="wrap topbar__inner">
-    <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus <span class="brand__sub">open economic intelligence</span></a>
-    <nav class="nav" aria-label="Primary">
+    <a class="brand" href="index.html" aria-label="nxus home">
+      <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+  <circle cx="20" cy="20" r="17.4" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-width=".8"/>
+  <path d="M20 3.8V9.8M20 30.2V36.2M3.8 20H9.8M30.2 20H36.2" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M20 9.5L24 20L20 30.5L16 20Z" fill="currentColor" fill-opacity=".9"/>
+  <path d="M20 20L30 16.7L20 23.3L10 26.6Z" fill="none" stroke="currentColor" stroke-width=".8" opacity=".55"/>
+</svg>
+      <span>nxus</span>
+      <span class="brand__sub">open economic intelligence</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">Menu</button>
+    <nav class="nav" id="primary-nav" aria-label="Primary">
       <a href="platform.html">Platform</a>
       <a href="explore.html">Explore</a>
       <a href="for-business.html">For business</a>
+      <a href="stakeholder-rights.html">Stakeholder rights</a>
+      <a href="research.html">Research</a>
       <a href="methodology.html" aria-current="page">Methodology</a>
-      <a href="governance.html">Rights & governance</a>
       <a href="about.html">About</a>
     </nav>
-    <a class="navcta" href="contact.html">Start a pilot</a>
+    <div class="topbar__actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to Instrument dark mode" title="Switch to Instrument dark mode">
+        <span class="theme-toggle__icon" aria-hidden="true"></span>
+        <span class="theme-toggle__label">Instrument</span>
+      </button>
+      <a class="navcta" href="contact.html">Discuss a pilot</a>
+    </div>
   </div>
 </header>
+
 <main id="main">
 
   <header class="page-head">
@@ -64,12 +90,12 @@
             <li>Dimension-specific assessment scores, benchmarking and assessment records.</li>
             <li>Environmental cost estimation and resource-adjusted valuation.</li>
             <li>QR-linked product identity and the commercial assessment workflow.</li>
-            <li>Kenya/EAC data-protection and legal mapping; EU-bound evidence fields where a buyer requires them; a draft producer entitlement; a published contestability route; and participatory review of metrics and valuation authority.</li>
+            <li>Kenya/EAC data-protection and legal mapping; EU-bound evidence fields where a buyer requires them; the stakeholder-rights framework in development; a published contestability route; and participatory review of metrics and valuation authority.</li>
           </ul>
         </div>
       </div>
       <p class="callout" style="margin-top:1.2rem"><strong>Current data boundary.</strong> The current demonstrator uses sourced regional indicators for illustrative (fictional) product profiles. It does not yet contain product-level measurements, supplier data or assessed scores. We state this on every relevant page.</p>
-      <p class="small">One vocabulary throughout the site and documents: <strong>Data</strong> (measure), <strong>Assessment</strong> (evaluate), <strong>Valuation</strong> (value) and <strong>Exchange</strong> (participate — rights, allocation and governance), with governance, assurance, attribution and uncertainty running across all four.</p>
+      <p class="small">The Compass throughout the site and documents: <strong>Source</strong> (origins and evidence), <strong>Weigh</strong> (assessment), <strong>Navigate</strong> (economic significance) and <strong>Exchange</strong> (circulation, rights, allocation and governance), with governance, assurance, attribution and uncertainty running across all four.</p>
     </div>
   </section>
 
@@ -142,7 +168,7 @@
     <div class="wrap narrow">
       <p class="eyebrow">Assessment</p>
       <h2 class="section-title">Scoring, done carefully, is part of the plan.</h2>
-      <p>nxus Assessment is being designed to produce product environmental profiles and producer-level assessments with:</p>
+      <p>Weigh is being designed to produce product environmental profiles and producer-level assessments with:</p>
       <ul class="clean-list">
         <li><strong>Dimension-specific indicators</strong> — water, soil, land and ecosystems, resilience — rather than one opaque composite.</li>
         <li><strong>Evidence confidence and uncertainty</strong> displayed with the result.</li>
@@ -157,7 +183,7 @@
     <div class="wrap narrow">
       <p class="eyebrow">Valuation</p>
       <h2 class="section-title">What a shadow price is — and what it is not.</h2>
-      <p>nxus Valuation uses constrained optimisation to estimate the marginal value of relaxing a limit. The current synthetic simulator shows the calculation: an optimal mix of two activities, the energy limit binding at 3.6 MVU per kWh, and two explicit allocation rules. MVU is a modelled comparison unit, not money.</p>
+      <p>Navigate uses constrained optimisation to estimate the marginal value of relaxing a limit. The current synthetic simulator shows the calculation: an optimal mix of two activities, the energy limit binding at 3.6 MVU per kWh, and two explicit allocation rules. MVU is a modelled comparison unit, not money.</p>
       <p>Four concepts stay distinct: <strong>market price</strong>, <strong>estimated environmental cost</strong>, <strong>modelled economic value</strong> and <strong>shadow price</strong>. A modelled value is not automatically a market price or the intrinsic monetary value of nature. Environmental cost estimation and resource-adjusted product valuation are in development; valuations will be published with assumptions, evidence and uncertainty.</p>
       <p><a href="valuation.html">Read the valuation page →</a></p>
     </div>
@@ -180,7 +206,7 @@
       <p class="eyebrow">Governance and participation</p>
       <h2 class="section-title">The people a model represents should have a role in shaping it.</h2>
       <p>nxus's design principles: producer data is held under scoped consent; observations carry provenance; evidence status is explicit; gaps are shown; methods and weights are public and contestable; missing data is never treated as good or poor performance; participants can challenge a valuation through a stated route. These are commitments for the system being built, not a claim that all governance exists today.</p>
-      <p>Producer rights are drafted separately: a producer-first, non-transferable, contract-based entitlement for verified data contribution, plus the published contestability route. No entitlement is offered yet; the draft is designed for Kenyan law and Kenyan cooperatives first. <a href="governance.html">Read the rights and governance draft →</a> No currency, token, wallet or payment rail is part of the product or the 12-month plan.</p>
+      <p>The stakeholder-rights framework is being designed separately: a defined basis for qualifying contributors to participate in the value the platform creates, alongside the published contestability route. No entitlement is offered yet; the design begins with Kenyan law and Kenyan cooperatives. <a href="stakeholder-rights.html">Read the stakeholder-rights proposition →</a> No currency, token, wallet or payment rail is part of the product or the 12-month plan.</p>
     </div>
   </section>
 
@@ -190,7 +216,7 @@
       <h2 class="section-title">Success is judged from the producer's side, not only by revenue.</h2>
       <p>Proposed measures, to be refined with a Kenyan cooperative and its partners:</p>
       <ul class="clean-list">
-        <li><strong>Voice and data rights:</strong> producers and cooperatives who can see, correct and contest their records; entitlement agreements accepted and retained; challenges resolved.</li>
+        <li><strong>Voice and data rights:</strong> producers and cooperatives who can see, correct and contest their records; stakeholder-right agreements accepted and retained; challenges resolved.</li>
         <li><strong>Value and terms:</strong> buyer or lender decisions changed by the evidence; access to a buyer, finance or contract; shifts in the producer share of value, only where the evidence can support the attribution claim.</li>
         <li><strong>Burden:</strong> fewer duplicate evidence requests; less cooperative time spent answering them; cost per evidence record.</li>
         <li><strong>Regional interoperability:</strong> EAC cross-border cases where an evidence record is accepted; engagement with EAC/AfCFTA standards and digital-trade processes.</li>
@@ -232,7 +258,7 @@
         <li><strong>No assessment score yet.</strong> Scoring and benchmarking are in development; no published ranking exists.</li>
         <li><strong>Valuation is a synthetic research prototype.</strong> No product has been valued; the monetary unit (MVU) is not money.</li>
         <li><strong>No users, pilots or customers yet.</strong> Evidence that the platform changes a decision is what the first pilot is for.</li>
-        <li><strong>No entitlement is offered.</strong> The producer entitlement is a draft for consultation; no data agreement, legal review or entitlement exists yet.</li>
+        <li><strong>No entitlement is offered.</strong> The stakeholder-right framework is in development; no data agreement, legal review or entitlement exists yet.</li>
         <li><strong>Attribution is unresolved and assurance is not yet engaged.</strong> The default attribution rule is stated, not implemented; no independent verifier is under contract.</li>
         <li><strong>Time and discounting are not modelled.</strong> Any future valuation must state a horizon and discount assumption.</li>
         <li><strong>Kenya/EAC legal and data work is not done.</strong> No Kenyan entity, data-controller registration, data-protection impact assessment, country-by-country legal comparison, cooperative data agreement or counsel opinion exists yet.</li>
@@ -246,44 +272,52 @@
 <footer class="footer">
   <div class="wrap footer__grid">
     <div class="footer__brand">
-      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus <span class="brand__sub">open economic intelligence</span></a>
-      <p>Open economic intelligence for the value behind every product.</p>
-      <p class="footer__status">Current demonstrator: evidence and comparison. Product-level assessment, valuation, producer rights and QR-linked identity are in development or proposed.</p>
+      <a class="brand" href="index.html" aria-label="nxus home"><svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+  <circle cx="20" cy="20" r="17.4" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-width=".8"/>
+  <path d="M20 3.8V9.8M20 30.2V36.2M3.8 20H9.8M30.2 20H36.2" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M20 9.5L24 20L20 30.5L16 20Z" fill="currentColor" fill-opacity=".9"/>
+  <path d="M20 20L30 16.7L20 23.3L10 26.6Z" fill="none" stroke="currentColor" stroke-width=".8" opacity=".55"/>
+</svg><span>nxus</span></a>
+      <p>Economic intelligence for the conditions behind products, beginning in East Africa. A public-benefit business designed around participation in the value it creates.</p>
+      <p class="footer__status">Current demonstrator: evidence and comparison for three illustrative product profiles. Assessment, product-level valuation, the interactive record and the stakeholder-right framework are in development or proposed.</p>
     </div>
     <div class="footer__col">
       <h2>Platform</h2>
       <ul>
         <li><a href="platform.html">Platform overview</a></li>
-        <li><a href="explore.html">Explore the demonstrator</a></li>
+        <li><a href="explore.html">Explore the evidence</a></li>
+        <li><a href="experience.html">Interactive coffee record</a></li>
         <li><a href="compare.html">Compare evidence</a></li>
-        <li><a href="valuation.html">Valuation (research prototype)</a></li>
         <li><a href="methodology.html">Methodology</a></li>
-        <li><a href="governance.html">Rights &amp; governance</a></li>
+        <li><a href="valuation.html">Navigate (valuation research)</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h2>Research</h2>
+      <ul>
+        <li><a href="research.html">Research programme</a></li>
+        <li><a href="reconsidering-value.html">Reconsidering Value</a></li>
+        <li><a href="stakeholder-rights.html">Stakeholder rights</a></li>
+        <li><a href="https://github.com/KiruthuR/nxus/blob/main/docs/east-africa-context.md" rel="noopener noreferrer">East Africa context</a></li>
       </ul>
     </div>
     <div class="footer__col">
       <h2>Company</h2>
       <ul>
         <li><a href="for-business.html">For business</a></li>
-        <li><a href="contact.html">Contact and pilots</a></li>
         <li><a href="about.html">About nxus</a></li>
+        <li><a href="contact.html">Contact and pilots</a></li>
         <li><a href="deck.html">Pitch deck</a></li>
         <li><a href="https://github.com/KiruthuR/nxus" rel="noopener noreferrer">Repository</a></li>
       </ul>
     </div>
-    <div class="footer__col">
-      <h2>Contact</h2>
-      <ul>
-        <li><a href="mailto:mrkiruthu@gmail.com">mrkiruthu@gmail.com</a></li>
-        <li><a href="https://www.linkedin.com/in/ryan-kiruthu/" rel="noopener noreferrer">LinkedIn</a></li>
-        <li>Nairobi, Kenya · UTC+3</li>
-      </ul>
-    </div>
   </div>
   <div class="wrap footer__bottom">
-    <p>© 2026 nxus. Code MIT; documentation and data CC BY 4.0. No external fonts, trackers or third-party scripts.</p>
-    <p>Current demonstrator: illustrative product profiles and sourced public indicators. Assessment, valuation, rights and exchange capabilities are in development or proposed unless stated otherwise.</p>
+    <p>© 2026 nxus. Code MIT; documentation and data CC BY 4.0. Local fonts and assets; no third-party trackers.</p>
+    <p>Current demonstrator: illustrative product profiles and sourced public indicators. Assessment, valuation, interactive records and stakeholder rights are in development or proposed unless stated otherwise.</p>
   </div>
 </footer>
 </body>
 </html>
+

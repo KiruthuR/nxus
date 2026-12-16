@@ -1,0 +1,159 @@
+/* Interactive coffee record — Field/Instrument styles.
+   All colours inherit from field.css; the component classes are scoped under .coffee. */
+
+.coffee .coffee-intro { max-width: 760px; color: var(--field-ink-soft); }
+.coffee .coffee-hint { margin: 0 0 1.4rem; color: var(--field-muted); font-family: var(--font-mono); font-size: 0.65rem; line-height: 1.6; }
+.coffee .coffee-panel { padding-top: 1.2rem; border-top: 1px solid var(--field-rule); }
+.coffee .panel-head { margin-bottom: 1.2rem; }
+.coffee .panel-head h2 { font-size: clamp(2rem, 3.3vw, 3.5rem); }
+.coffee .panel-head p { color: var(--field-ink-soft); max-width: 740px; }
+
+.coffee .coffee-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--field-rule-strong);
+  border-bottom: 1px solid var(--field-rule-strong);
+}
+.coffee .coffee-tabs button {
+  appearance: none;
+  border: 0;
+  border-right: 1px solid var(--field-rule);
+  background: transparent;
+  color: var(--field-ink);
+  text-align: left;
+  padding: 0.95rem 1rem 1rem 0.1rem;
+  cursor: pointer;
+}
+.coffee .coffee-tabs button:last-child { border-right: 0; }
+.coffee .coffee-tabs button:hover { background: var(--field-paper-2); }
+.coffee .coffee-tabs button[aria-selected="true"] { background: var(--field-tea); color: var(--field-on-accent); }
+.coffee .coffee-tabs .num { display: block; font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.07em; text-transform: uppercase; opacity: 0.8; }
+.coffee .coffee-tabs .name { display: block; margin-top: 0.35rem; font-family: var(--font-display); font-size: clamp(1.25rem, 2vw, 1.85rem); line-height: 1.1; }
+.coffee .coffee-tabs .q { display: block; margin-top: 0.25rem; font-family: var(--font-mono); font-size: 0.58rem; line-height: 1.45; opacity: 0.8; }
+
+.coffee .coffee-source-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(290px, 0.7fr); gap: 2.2rem; align-items: start; }
+.coffee .coffee-source-grid > * { min-width: 0; }
+.coffee .coffee-block { border-top: 1px solid var(--field-rule-strong); padding-top: 0.75rem; }
+.coffee .coffee-block h3 { margin: 0 0 0.3rem; font-family: var(--font-display); font-size: 1.3rem; }
+.coffee .coffee-block > p { margin: 0.3rem 0 0.8rem; color: var(--field-ink-soft); font-size: 0.85rem; }
+.coffee .coffee-matrix-wrap { overflow-x: auto; max-width: 100%; }
+.coffee .coffee-matrix { border-collapse: collapse; width: 100%; min-width: 700px; }
+.coffee .coffee-matrix caption { text-align: left; font-family: var(--font-mono); font-size: 0.62rem; color: var(--field-muted); padding: 0 0 0.5rem; }
+.coffee .coffee-matrix th, .coffee .coffee-matrix td { border-bottom: 1px solid var(--field-rule); }
+.coffee .coffee-matrix thead th { border-bottom: 1px solid var(--field-rule-strong); padding: 0.45rem 0.25rem; font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.05em; text-transform: uppercase; vertical-align: bottom; }
+.coffee .coffee-matrix thead th:first-child { text-align: left; width: 150px; }
+.coffee .coffee-matrix tbody th { text-align: left; padding: 0.5rem 0.3rem 0.5rem 0; font-size: 0.78rem; }
+.coffee .coffee-matrix tbody td { padding: 0.35rem 0.2rem; text-align: center; }
+.coffee .coffee-matrix button { appearance: none; border: 1px solid transparent; background: transparent; cursor: pointer; color: inherit; }
+.coffee .coffee-matrix .label-btn { width: 100%; text-align: center; font-size: 0.7rem; padding: 0.35rem 0.3rem; }
+.coffee .coffee-matrix .label-btn:hover, .coffee .coffee-matrix .cell:hover { border-color: var(--field-rust); background: var(--field-paper-2); }
+.coffee .coffee-matrix .label-btn[aria-pressed="true"], .coffee .coffee-matrix .cell[aria-pressed="true"] { border-color: var(--field-ink); background: var(--field-paper-2); }
+.coffee .coffee-matrix .cell { width: 100%; min-width: 36px; height: 32px; font-family: var(--font-mono); font-size: 0.9rem; }
+.coffee .dep-direct { color: var(--field-rust); background: var(--field-paper-2); }
+.coffee .dep-indirect { color: var(--field-muted); background: var(--field-paper-2); }
+.coffee .dep-context { color: var(--field-tea); background: var(--field-tea-soft); }
+.coffee .dep-none { color: var(--field-muted); }
+.coffee .coffee-matrix .cell[aria-pressed="true"] { background: var(--field-tea); color: var(--field-on-accent); }
+.coffee .coffee-legend { display: flex; flex-wrap: wrap; gap: 0.45rem 1rem; margin: 0.65rem 0 0; color: var(--field-muted); font-family: var(--font-mono); font-size: 0.6rem; }
+.coffee .coffee-legend span { white-space: nowrap; }
+
+.coffee .detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 1.3rem; }
+.coffee .detail-box { border-top: 1px solid var(--field-rule); padding-top: 0.7rem; }
+.coffee .detail-box .label { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--field-rust); }
+.coffee .detail-box h2 { margin: 0.3rem 0; font-family: var(--font-display); font-size: 1.25rem; }
+.coffee .detail-box p { margin: 0 0 0.55rem; color: var(--field-ink-soft); font-size: 0.84rem; }
+.coffee .detail-box .small { font-family: var(--font-mono); font-size: 0.7rem; line-height: 1.55; color: var(--field-muted); }
+
+.coffee .evidence-panel { border-top: 1px solid var(--field-rule-strong); padding-top: 0.75rem; }
+.coffee .evidence-panel h3 { margin: 0; font-family: var(--font-display); font-size: 1.25rem; }
+.coffee .evidence-panel > p { margin: 0.3rem 0 0.8rem; color: var(--field-ink-soft); font-size: 0.82rem; }
+.coffee .ev-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--field-rule); }
+.coffee .ev-list li { border-bottom: 1px solid var(--field-rule); }
+.coffee .ev-list button { appearance: none; width: 100%; background: transparent; border: 0; padding: 0.65rem 0.2rem 0.65rem 0; text-align: left; cursor: pointer; color: inherit; display: grid; grid-template-columns: 1fr auto; gap: 0.8rem; align-items: baseline; }
+.coffee .ev-list button:hover { background: var(--field-paper-2); }
+.coffee .ev-list button[aria-pressed="true"] { background: var(--field-paper-2); }
+.coffee .ev-name { display: block; font-size: 0.82rem; }
+.coffee .ev-meta { display: block; margin-top: 0.1rem; color: var(--field-muted); font-family: var(--font-mono); font-size: 0.58rem; line-height: 1.5; }
+.coffee .ev-val { font-family: var(--font-mono); font-size: 0.8rem; }
+.coffee .ev-val.unknown { color: var(--field-rust); text-transform: uppercase; font-size: 0.65rem; }
+.coffee .evidence-detail { margin-top: 1rem; border-top: 1px solid var(--field-rule-strong); padding-top: 0.7rem; }
+.coffee .evidence-detail h4 { margin: 0.3rem 0 0.2rem; font-family: var(--font-display); font-size: 1.15rem; }
+.coffee .evidence-detail .meta { margin: 0.3rem 0 0.7rem; color: var(--field-muted); font-family: var(--font-mono); font-size: 0.6rem; line-height: 1.5; }
+.coffee .evidence-detail p { margin: 0 0 0.6rem; color: var(--field-ink-soft); font-size: 0.84rem; }
+.coffee .evidence-detail .limit { border-left: 2px solid var(--field-harvest); padding-left: 0.75rem; }
+.coffee .evidence-detail a { font-family: var(--font-mono); font-size: 0.68rem; }
+.coffee .tag { display: inline-block; border: 1px solid var(--field-rule-strong); padding: 0.25em 0.42em; margin: 0 0.3em 0.2em 0; font-family: var(--font-mono); font-size: 0.56rem; line-height: 1; text-transform: uppercase; letter-spacing: 0.03em; }
+.coffee .tag.green { border-color: var(--field-tea); color: var(--field-tea); }
+.coffee .tag.rust { border-color: var(--field-rust); color: var(--field-rust); }
+
+.coffee .weigh-grid { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr); gap: 2.4rem; align-items: start; }
+.coffee .question-list { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.4rem 0 1rem; }
+.coffee .question-list button { appearance: none; border: 1px solid var(--field-rule); background: transparent; color: var(--field-ink); padding: 0.55rem 0.65rem; cursor: pointer; font-size: 0.76rem; }
+.coffee .question-list button:hover { border-color: var(--field-rust); background: var(--field-paper-2); }
+.coffee .question-list button[aria-pressed="true"] { background: var(--field-tea); color: var(--field-on-accent); border-color: var(--field-tea); }
+.coffee .assessment-box { background: var(--field-paper-3); border: 1px solid var(--field-rule); padding: 1.1rem 1.2rem; }
+.coffee .assessment-box .status { margin: 0 0 0.35rem; color: var(--field-rust); font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.07em; text-transform: uppercase; }
+.coffee .assessment-box h3 { margin: 0 0 0.4rem; font-family: var(--font-display); font-size: 1.35rem; }
+.coffee .assessment-box p { margin: 0 0 0.6rem; color: var(--field-ink-soft); font-size: 0.86rem; }
+.coffee .assessment-box dl { margin: 0.7rem 0 0; }
+.coffee .assessment-box dt { margin-top: 0.7rem; font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--field-rust); }
+.coffee .assessment-box dd { margin: 0.2rem 0 0; color: var(--field-ink-soft); font-size: 0.84rem; }
+.coffee .assessment-side { border-top: 1px solid var(--field-rule-strong); padding-top: 0.75rem; }
+.coffee .assessment-side h3 { margin: 0 0 0.35rem; font-family: var(--font-display); font-size: 1.25rem; }
+.coffee .assessment-side p { color: var(--field-ink-soft); font-size: 0.86rem; }
+.coffee .status-block { display: grid; gap: 0.35rem; margin-top: 1rem; font-family: var(--font-mono); font-size: 0.66rem; color: var(--field-muted); }
+
+.coffee .model-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 2.4rem; align-items: start; }
+.coffee .model-control { background: var(--field-paper-3); border: 1px solid var(--field-rule); padding: 1.1rem 1.2rem; }
+.coffee .model-control .warn { margin: 0 0 0.8rem; color: var(--field-rust); font-family: var(--font-mono); font-size: 0.62rem; line-height: 1.55; }
+.coffee .model-control label { display: block; margin-bottom: 0.4rem; font-family: var(--font-mono); font-size: 0.65rem; letter-spacing: 0.05em; text-transform: uppercase; }
+.coffee .model-control input[type="range"] { width: 100%; accent-color: var(--field-tea); }
+.coffee .range-meta { display: flex; justify-content: space-between; margin-top: 0.3rem; color: var(--field-muted); font-family: var(--font-mono); font-size: 0.58rem; }
+.coffee .model-output { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-top: 1rem; }
+.coffee .stat { border-top: 1px solid var(--field-rule-strong); padding-top: 0.5rem; }
+.coffee .stat > span { display: block; color: var(--field-muted); font-family: var(--font-mono); font-size: 0.58rem; line-height: 1.4; text-transform: uppercase; letter-spacing: 0.03em; }
+.coffee .stat strong { display: block; margin-top: 0.2rem; font-family: var(--font-display); font-size: 1.65rem; line-height: 1; font-weight: 400; }
+.coffee .stat em { display: block; margin-top: 0.25rem; color: var(--field-muted); font-family: var(--font-mono); font-size: 0.56rem; line-height: 1.4; font-style: normal; }
+.coffee .mix { margin-top: 1rem; }
+.coffee .mix h4 { margin: 0 0 0.45rem; font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 500; }
+.coffee .mix-row { display: grid; grid-template-columns: 60px 1fr 64px; gap: 0.6rem; align-items: center; margin: 0.35rem 0; font-family: var(--font-mono); font-size: 0.6rem; }
+.coffee .mix-bar { height: 9px; background: var(--field-paper-2); border: 1px solid var(--field-rule); }
+.coffee .mix-bar i { display: block; height: 100%; background: var(--field-tea); }
+.coffee .mix-bar.alt i { background: var(--field-rust); }
+.coffee .model-provided, .coffee .model-note { border-top: 1px solid var(--field-rule-strong); padding-top: 0.8rem; }
+.coffee .model-provided h3 { margin: 0 0 0.35rem; font-family: var(--font-display); font-size: 1.3rem; }
+.coffee .model-provided p, .coffee .model-note p { color: var(--field-ink-soft); font-size: 0.86rem; }
+
+.coffee .participants { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.4rem 0 1rem; }
+.coffee .participants button { appearance: none; border: 1px solid var(--field-rule); background: transparent; color: var(--field-ink); padding: 0.55rem 0.65rem; cursor: pointer; font-size: 0.76rem; }
+.coffee .participants button:hover { border-color: var(--field-rust); background: var(--field-paper-2); }
+.coffee .participants button[aria-pressed="true"] { background: var(--field-tea); color: var(--field-on-accent); border-color: var(--field-tea); }
+.coffee .exchange-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 2.4rem; align-items: start; }
+.coffee .participant-detail { background: var(--field-paper-3); border: 1px solid var(--field-rule); padding: 1.1rem 1.2rem; }
+.coffee .participant-detail .class { margin: 0 0 0.35rem; color: var(--field-rust); font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.coffee .participant-detail h3 { margin: 0 0 0.35rem; font-family: var(--font-display); font-size: 1.5rem; }
+.coffee .participant-detail p { margin: 0 0 0.6rem; color: var(--field-ink-soft); font-size: 0.86rem; }
+.coffee .participant-detail .rights { border-left: 2px solid var(--field-harvest); padding-left: 0.7rem; margin-top: 0.8rem; }
+.coffee .rights-tag { display: inline-block; border: 1px dashed var(--field-rust); color: var(--field-rust); padding: 0.28em 0.4em; margin-top: 0.4rem; font-family: var(--font-mono); font-size: 0.56rem; text-transform: uppercase; }
+.coffee .exchange-side { border-top: 1px solid var(--field-rule-strong); padding-top: 0.75rem; }
+.coffee .exchange-side h3 { margin: 0 0 0.35rem; font-family: var(--font-display); font-size: 1.3rem; }
+.coffee .exchange-side p { color: var(--field-ink-soft); font-size: 0.86rem; }
+.coffee .exchange-side .link { display: inline-block; margin-top: 0.6rem; border: 1px solid var(--field-rust); padding: 0.65rem 0.8rem; text-decoration: none; font-size: 0.78rem; font-weight: 600; }
+.coffee .exchange-side .link:hover { background: var(--field-rust); color: var(--field-on-accent); }
+
+.coffee .no-js { border: 1px solid var(--field-rust); background: var(--field-paper-2); padding: 1rem; font-size: 0.85rem; margin: 1rem 0; }
+
+@media (max-width: 1000px) {
+  .coffee .coffee-source-grid, .coffee .weigh-grid, .coffee .model-grid, .coffee .exchange-grid { grid-template-columns: minmax(0, 1fr); }
+  .coffee .coffee-tabs { grid-template-columns: 1fr 1fr; }
+  .coffee .coffee-tabs button:nth-child(2) { border-right: 0; }
+  .coffee .coffee-tabs button:nth-child(n+3) { border-top: 1px solid var(--field-rule); }
+  .coffee .detail-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .coffee .coffee-tabs { grid-template-columns: 1fr; }
+  .coffee .coffee-tabs button { border-right: 0; border-top: 1px solid var(--field-rule); }
+  .coffee .coffee-tabs button:first-child { border-top: 0; }
+  .coffee .model-output { grid-template-columns: 1fr 1fr; }
+  .coffee .coffee-matrix { min-width: 690px; }
+}

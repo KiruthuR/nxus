@@ -63,7 +63,7 @@ def period(o: dict) -> str:
         return "Not stated"
     if start == end or not end:
         return start
-    return f"{start}â€“{end}"
+    return f"{start}–{end}"
 
 
 def art(slug: str) -> str:
@@ -187,12 +187,12 @@ def foot() -> str:
       <ul>
         <li><a href="mailto:mrkiruthu@gmail.com">mrkiruthu@gmail.com</a></li>
         <li><a href="https://www.linkedin.com/in/ryan-kiruthu/" rel="noopener noreferrer">LinkedIn</a></li>
-        <li>Nairobi, Kenya Â· UTC+3</li>
+        <li>Nairobi, Kenya · UTC+3</li>
       </ul>
     </div>
   </div>
   <div class="wrap footer__bottom">
-    <p>Â© 2026 nxus. Code MIT; documentation and data CC BY 4.0. No external fonts, trackers or third-party scripts.</p>
+    <p>© 2026 nxus. Code MIT; documentation and data CC BY 4.0. No external fonts, trackers or third-party scripts.</p>
     <p>Current demonstrator: illustrative product profiles and sourced public indicators. Assessment, valuation and exchange capabilities are in development or proposed unless stated otherwise.</p>
   </div>
 </footer>
@@ -244,7 +244,7 @@ def availability_text(product_obs) -> tuple[str, str]:
     reported = len([o for o in product_obs if o["evidence_status"] == "reported"])
     text = f"{known} of 4 dimensions have a reviewed observation"
     if reported:
-        text += f" Â· {reported} producer-reported claim"
+        text += f" · {reported} producer-reported claim"
     return text, ("complete" if known == 4 else "partial")
 
 
@@ -282,7 +282,7 @@ def render_explore(products, regions, observations, relationships) -> str:
     legend = " ".join(badge(s) for s in ["verified", "reported", "illustrative", "unknown"])
     body = f"""  <header class="page-head">
     <div class="wrap">
-      <p class="eyebrow">nxus Â· Explore</p>
+      <p class="eyebrow">nxus · Explore</p>
       <h1>Three everyday goods, read through the same lens.</h1>
       <p class="lede">Each profile below is a fictional brand and product placed in a real producing region. The resource observations beside them are published indicators where we could source and cite them. Where we could not, the page says so. The first real pilot is planned in Kenya with a coffee cooperative or exporter; these profiles remain a general demonstrator and include an Ethiopian coffee example.</p>
     </div>
@@ -301,18 +301,18 @@ def render_explore(products, regions, observations, relationships) -> str:
   <section class="section section--tint">
     <div class="wrap narrow">
       <h2 class="section-title">Why these three?</h2>
-      <p>Coffee, cotton and cocoa are different kinds of goods â€” a drink, a garment and a food â€” that all depend on land, water and soil. Showing one method across them is the point: nxus is a general way to read the resource conditions behind a product, not a coffee-only idea.</p>
-      <p class="small">The same five fields â€” product, region, resource dimension, observation, source â€” can hold any product that depends on land and water. The first three are illustrative examples chosen to show different evidence situations: a complete profile, one with a clear gap, and one with a producer claim beside sourced data.</p>
+      <p>Coffee, cotton and cocoa are different kinds of goods — a drink, a garment and a food — that all depend on land, water and soil. Showing one method across them is the point: nxus is a general way to read the resource conditions behind a product, not a coffee-only idea.</p>
+      <p class="small">The same five fields — product, region, resource dimension, observation, source — can hold any product that depends on land and water. The first three are illustrative examples chosen to show different evidence situations: a complete profile, one with a clear gap, and one with a producer claim beside sourced data.</p>
       <p><a class="btn btn--ghost btn--small" href="methodology.html">Read the methodology</a></p>
     </div>
   </section>
 """
-    return head("Explore the demonstrator â€” nxus", "Three illustrative everyday products â€” coffee, cotton and cocoa â€” with sourced regional resource observations and explicit gaps.", "explore") + body + foot()
+    return head("Explore the demonstrator — nxus", "Three illustrative everyday products — coffee, cotton and cocoa — with sourced regional resource observations and explicit gaps.", "explore") + body + foot()
 
 
 def source_cell(s: dict | None) -> str:
     if not s:
-        return "â€”"
+        return "—"
     title = esc(s["title"])
     if s.get("url"):
         return f'<a href="{esc(s["url"])}" rel="noopener noreferrer">{title}</a>'
@@ -348,17 +348,17 @@ def render_product(product, region, dims, product_obs, sources, relationships) -
               {badge(obs['evidence_status'])}
             </div>
             <p class="obs__means">{esc(obs['what_it_means'])}</p>
-            <p class="obs__scope"><span class="meta-key">Scope</span> {esc(obs['geographic_scope'])} <span class="meta-dot" aria-hidden="true">Â·</span> <span class="meta-key">Period</span> {esc(period_text)}</p>
+            <p class="obs__scope"><span class="meta-key">Scope</span> {esc(obs['geographic_scope'])} <span class="meta-dot" aria-hidden="true">·</span> <span class="meta-key">Period</span> {esc(period_text)}</p>
             <details class="prov">
               <summary>Source, method and limitations</summary>
               <div class="prov__body">
                 <dl class="prov__list">
                   <dt>Source</dt><dd>{src_link}</dd>
-                  <dt>Organisation</dt><dd>{esc(s.get('organisation', 'â€”'))}</dd>
-                  <dt>Type</dt><dd>{esc(stype(s.get('source_type', 'â€”')))}</dd>
+                  <dt>Organisation</dt><dd>{esc(s.get('organisation', '—'))}</dd>
+                  <dt>Type</dt><dd>{esc(stype(s.get('source_type', '—')))}</dd>
                   <dt>Method</dt><dd>{esc(obs['methodology'])}</dd>
                   <dt>Limitations</dt><dd>{esc(obs['limitations'])}</dd>
-                  <dt>Accessed</dt><dd>{esc(s.get('accessed_at', 'â€”'))}</dd>
+                  <dt>Accessed</dt><dd>{esc(s.get('accessed_at', '—'))}</dd>
                   <dt>Relationship to product</dt><dd>{esc(rel.get('relationship_description', ''))}</dd>
                 </dl>
               </div>
@@ -368,7 +368,7 @@ def render_product(product, region, dims, product_obs, sources, relationships) -
         dim_blocks.append(
             f"""        <section class="dim" id="dim-{esc(dim['slug'])}" aria-labelledby="h-{esc(dim['slug'])}">
           <div class="dim__head">
-            <p class="eyebrow"><span class="dim__num">{DIM_ORDER.index(dim_id) + 1:02d}</span> Â· {esc(dim['short'])}</p>
+            <p class="eyebrow"><span class="dim__num">{DIM_ORDER.index(dim_id) + 1:02d}</span> · {esc(dim['short'])}</p>
             <h3 id="h-{esc(dim['slug'])}">{esc(dim['name'])}</h3>
             <p class="dim__desc">{esc(dim['description'])}</p>
           </div>
@@ -392,8 +392,8 @@ def render_product(product, region, dims, product_obs, sources, relationships) -
             f"""            <tr>
               <td>{source_cell(s)}</td>
               <td>{esc(s['organisation'])}</td>
-              <td>{esc(stype(s.get('source_type', 'â€”')))}</td>
-              <td>{esc(str(s.get('accessed_at', 'â€”')))}</td>
+              <td>{esc(stype(s.get('source_type', '—')))}</td>
+              <td>{esc(str(s.get('accessed_at', '—')))}</td>
             </tr>"""
         )
 
@@ -412,7 +412,7 @@ def render_product(product, region, dims, product_obs, sources, relationships) -
     body = f"""  <header class="page-head product-head">
     <div class="wrap product-head__grid">
       <div>
-        <p class="eyebrow">{esc(product['category'])} Â· Illustrative profile</p>
+        <p class="eyebrow">{esc(product['category'])} · Illustrative profile</p>
         <h1>{esc(product['name'])}</h1>
         <p class="lede">{esc(product['description'])}</p>
         <p class="product-head__cta"><a class="btn" href="compare.html?product={esc(product['slug'])}">Compare this product</a> <a class="btn btn--ghost" href="explore.html">All products</a></p>
@@ -435,18 +435,18 @@ def render_product(product, region, dims, product_obs, sources, relationships) -
 
   <section class="section" id="origin">
     <div class="wrap narrow">
-      <p class="eyebrow">01 Â· Origin and production context</p>
+      <p class="eyebrow">01 · Origin and production context</p>
       <h2 class="section-title">{esc(region['name'])}, {esc(region['country'])}</h2>
       <p>{esc(region['description'])}</p>
-      <p class="small">Position shown as an approximate centre: {esc(region['latitude'])}Â°, {esc(region['longitude'])}Â° ({esc(region['geographic_precision'])}). No farm, supplier or certification is identified anywhere in this profile.</p>
+      <p class="small">Position shown as an approximate centre: {esc(region['latitude'])}°, {esc(region['longitude'])}° ({esc(region['geographic_precision'])}). No farm, supplier or certification is identified anywhere in this profile.</p>
     </div>
   </section>
 
   <section class="section section--tint" id="resources">
     <div class="wrap">
-      <p class="eyebrow">02 Â· Resource profile</p>
+      <p class="eyebrow">02 · Resource profile</p>
       <h2 class="section-title">Four questions about the conditions behind production.</h2>
-      <p class="section-intro">Each dimension states what was examined, the observation, its evidence status, its source and its limits. Open â€œSource, method and limitationsâ€ to inspect any number.</p>
+      <p class="section-intro">Each dimension states what was examined, the observation, its evidence status, its source and its limits. Open “Source, method and limitations” to inspect any number.</p>
       <div class="dims">
 {chr(10).join(dim_blocks)}
       </div>
@@ -456,7 +456,7 @@ def render_product(product, region, dims, product_obs, sources, relationships) -
 
   <section class="section section--tint" id="evidence">
     <div class="wrap">
-      <p class="eyebrow">03 Â· Evidence and provenance</p>
+      <p class="eyebrow">03 · Evidence and provenance</p>
       <h2 class="section-title">Where the information comes from.</h2>
       <div class="table-wrap">
         <table class="table">
@@ -472,7 +472,7 @@ def render_product(product, region, dims, product_obs, sources, relationships) -
 
   <section class="section" id="meaning">
     <div class="wrap narrow">
-      <p class="eyebrow">04 Â· What this information means</p>
+      <p class="eyebrow">04 · What this information means</p>
       <h2 class="section-title">Context, not a verdict on {esc(product['name'])}.</h2>
       <p>This page brings together what is known about the conditions in the country and region where {esc(product['name'])} is positioned. The sourced statistics describe the national production environment. The modelled soil value, where one is present, describes a single coordinate. A producer claim is labelled as a claim.</p>
       <p><strong>None of it is a measurement of this product's farm, water use, soil change or land footprint.</strong> It is the context a careful reader can check before deciding what else they need to know.</p>
@@ -481,7 +481,7 @@ def render_product(product, region, dims, product_obs, sources, relationships) -
 
   <section class="section section--tint" id="unknown">
     <div class="wrap narrow">
-      <p class="eyebrow">05 Â· What we do not know</p>
+      <p class="eyebrow">05 · What we do not know</p>
       <h2 class="section-title">The gaps are part of the page.</h2>
       {unknown_block}
       <ul>
@@ -495,14 +495,14 @@ def render_product(product, region, dims, product_obs, sources, relationships) -
 
   <section class="section">
     <div class="wrap narrow">
-      <p class="eyebrow">06 Â· Compare</p>
+      <p class="eyebrow">06 · Compare</p>
       <h2 class="section-title">See this profile beside another.</h2>
       <p>Comparison shows numeric indicators only where units, scope, method and period are compatible, and explains where they are not. Assessment and valuation layers are in development; this demonstrator covers evidence and comparison only.</p>
       <p><a class="btn" href="compare.html?product={esc(product['slug'])}">Compare {esc(product['name'])}</a> <a class="btn btn--ghost" href="explore.html">Explore all products</a></p>
     </div>
   </section>
 """
-    return head(f"{product['name']} â€” nxus", f"Illustrative {product['category'].lower()} profile set in {region['name']}, {region['country']}, with sourced regional resource observations and explicit gaps.", "explore") + body + foot()
+    return head(f"{product['name']} — nxus", f"Illustrative {product['category'].lower()} profile set in {region['name']}, {region['country']}, with sourced regional resource observations and explicit gaps.", "explore") + body + foot()
 
 
 def main() -> int:

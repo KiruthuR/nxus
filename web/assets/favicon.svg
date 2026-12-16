@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="nxus compass mark">
+  <rect width="64" height="64" fill="#234638"/>
+  <circle cx="32" cy="32" r="23" fill="none" stroke="#f3eddf" stroke-opacity=".85" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="16" fill="none" stroke="#f3eddf" stroke-opacity=".28" stroke-width="1"/>
+  <path d="M32 7v10M32 47v10M7 32h10M47 32h10" stroke="#f3eddf" stroke-width="1.5"/>
+  <path d="M32 18l7 14-7 14-7-14z" fill="#c89b4a"/>
+  <circle cx="32" cy="32" r="2.5" fill="#f3eddf"/>
+</svg>
