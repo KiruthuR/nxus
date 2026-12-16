@@ -3,12 +3,56 @@
   "buildCommand": null,
   "outputDirectory": "web",
   "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/experience.html"
+    },
+    {
+      "source": "/index",
+      "destination": "/experience.html"
+    },
+    {
+      "source": "/explore",
+      "destination": "/experience.html"
+    },
+    {
+      "source": "/platform",
+      "destination": "/experience.html"
+    },
+    {
+      "source": "/for-business",
+      "destination": "/experience.html"
+    },
+    {
+      "source": "/methodology",
+      "destination": "/experience.html"
+    },
+    {
+      "source": "/valuation",
+      "destination": "/experience.html"
+    },
+    {
+      "source": "/research",
+      "destination": "/experience.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/experience.html"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
       ]
     }
   ]
