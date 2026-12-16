@@ -63,6 +63,7 @@
 </main>
 <footer class="footer"><div class="shell"><div class="footgrid"><div><a class="brand" href="/"><i class="brandmark"></i>nxus</a><p style="margin-top:18px;max-width:340px">Open economic intelligence infrastructure for the value behind every product.</p></div><div><h4>Explore</h4><p><a href="/explore">Product repository</a></p><p><a href="/platform">How it connects</a></p><p><a href="/methodology">Evidence and methodology</a></p><p><a href="/valuation">Valuation</a></p></div><div><h4>Work with us</h4><p><a href="/for-business">For business</a></p><p><a href="/research">Research framework</a></p><p><a href="/about">About nxus</a></p><p><a href="mailto:mrkiruthu@gmail.com">Contact</a></p></div></div><div class="copyright">© 2026 nxus · Nairobi, Kenya · Illustrative profiles and sourced public indicators are clearly distinguished. · <a href="https://github.com/KiruthuR/nxus">Open repository</a></div></div></footer>
 <script>
+document.addEventListener('DOMContentLoaded',function(){
 (function(){
 const routes={"/":"home","/index":"home","/explore":"explore","/platform":"platform","/for-business":"business","/methodology":"methodology","/valuation":"valuation","/research":"research","/about":"about"};
 const path=location.pathname.replace(/\/+$/,"")||"/";const view=routes[path]||"home";
@@ -101,5 +102,6 @@ exchange:["Exchange","Connect information and valuation to decisions, rights, ob
 document.querySelectorAll("[data-function]").forEach(n=>{const activate=()=>{document.querySelectorAll("[data-function]").forEach(x=>x.classList.toggle("active",x===n));const item=functionInfo[n.dataset.function];document.getElementById("functionTitle").textContent=item[0];document.getElementById("functionText").textContent=item[1]};n.addEventListener("click",activate);n.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();activate()}})});
 const range=document.getElementById("constraint");if(range){const labels=["Low","Moderate","Elevated","High","Severe"];const copy=["The model assumes resources remain relatively available. Outcomes still depend on the model boundary and alternatives.","A model may indicate that a resource constraint changes the marginal value of additional access, depending on the assumptions and available alternatives.","As the assumed constraint tightens, a model may show stronger trade-offs between competing uses.","A high constraint can make allocation rules and substitution assumptions especially important.","At a severe constraint, model results may be highly sensitive to thresholds, non-substitutability and who receives priority."];const update=()=>{const i=Number(range.value)-1;document.getElementById("constraintOutput").textContent=labels[i];document.getElementById("constraintText").textContent=copy[i]};range.addEventListener("input",update);update()}
 })();
+});
 </script>
 </body></html>
