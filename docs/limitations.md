@@ -42,6 +42,14 @@ Scoring, ranking, benchmarking and valuation are intended capabilities, not curr
 
 No evidence yet that the platform changes a decision. The customer discovery, pilot and feedback mechanisms are there to test that. No revenue exists.
 
+## 7a. The first compliance job is not yet met
+
+The EUDR asks for plot-level geolocation, a deforestation-free determination against a 31 December 2020 cut-off, legal production and a due-diligence statement. The demonstrator contains none of these fields, and nxus does not verify or certify. The first pilot starts with these fields, using an independent verifier; until then nxus cannot answer the EUDR question. EUDR traceability and due-diligence platforms are direct competitors for this job; nxus should start from their data or partner rather than claim to replace them.
+
+## 7b. Rights and governance are drafts, not a product
+
+No producer entitlement is offered. The contestability route is published but no assessment has been issued. No independent technical review is under contract. Attribution is not fully specified: the default is not to attribute historical degradation to the current farmer, but the rule must be stated before any claim. Time and discounting are not in the model. The legal form, contracting entity, data-processing terms and funding source for any entitlement are unresolved and require counsel.
+
 ## 8. Comparability is deliberately strict
 
 Comparison shows numbers side by side only where indicator, unit, type, source, scope and year match. Many rows will say "cannot compare". That is intended: a hidden incomparability is worse than a visible refusal.
@@ -64,11 +72,27 @@ nxus currently has one founder. Delivery, sales, data partnerships and technical
 
 ## Open questions
 
-1. Which customer will pay first, and for which decision? (Hypothesis: an export-facing coffee exporter or EU buyer needing due-diligence evidence.)
+1. Which customer will pay first, and for which decision? (Hypothesis: an export-facing coffee exporter or EU buyer needing due-diligence evidence — but direct traceability platforms are closer to that job.)
 2. What data can be obtained with consent at acceptable cost, and who owns it?
 3. Does the assessment method survive external scrutiny and comparison?
 4. Which dimension matters most to buyers: water, soil, land or resilience?
 5. Does the evidence change a decision, and if so which one?
-6. What is the right governance for producer participation and contestability?
+6. What is the right governance for producer participation and contestability, and what entitlement would cooperatives actually accept and keep using?
 7. How do valuation estimates remain honest when evidence is incomplete?
 8. When should independent certification/assurance partners be engaged?
+
+
+## 13. East Africa legal, data and evidence gaps
+
+- No Kenyan legal entity, data-controller registration, data-protection impact assessment, counsel opinion or cooperative data agreement exists yet. Kenya's Data Protection Act 2019 and ODPC guidance create duties before producer data can be collected.
+- No country-by-country data-protection comparison for EAC states is complete. Laws differ, some states impose localisation, and the EAC has no single data-protection regime. The AU Data Policy Framework and Malabo Convention are frameworks/principles, not directly enforceable substitutes for national law.
+- No baseline on device access, connectivity, language, digital literacy or data costs among target cooperatives; USSD/SMS and agent-assisted access are design assumptions, not validated channels.
+- No reliable published TAM for this category in East Africa; we state the gap and do not import a European DPP estimate. SAM/SOM remain unsourced planning hypotheses.
+- No verified count of Kenyan/EAC cooperatives, processors and exporters; SAFIC estimates are useful but not official registers.
+- No buyer, lender or cooperative has committed; no evidence that any buyer or lender changes a decision; no cooperative has accepted the entitlement terms.
+- The EUDR applies only to coffee and other listed commodities placed on the EU market by operators in scope. It is not a general requirement and not the basis of the product. Our four resource dimensions do not answer it.
+- EAC/AfCFTA institutions are partners and policy horizons, not customers; their programmes may change.
+
+## 14. Impact evidence
+
+There is no impact baseline or measured outcome. The proposed measures in `docs/east-africa-context.md` and the methodology page (producer voice, data rights, value and terms, burden, interoperability, inclusion) are hypotheses to refine with a Kenyan cooperative. Impact claims will be reported only when measured and attributed.

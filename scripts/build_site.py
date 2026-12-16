@@ -22,7 +22,7 @@ NAV_ITEMS = [
     ("explore.html", "Explore", "explore"),
     ("for-business.html", "For business", "business"),
     ("methodology.html", "Methodology", "methodology"),
-    ("valuation.html", "Valuation", "valuation"),
+    ("governance.html", "Rights & governance", "governance"),
     ("about.html", "About", "about"),
 ]
 
@@ -34,6 +34,19 @@ SOURCES = {
     "ethiopia": ("Ethiopian News Agency, “Ethiopia's Coffee Export Earnings Reach Historic U.S.$3 Billion Milestone”, 3 Jul 2026, via AllAfrica", "https://allafrica.com/stories/202607030377.html"),
     "uganda": ("Uganda Coffee Development Authority, “Monthly Coffee Report — December 2025”", "https://ugandacoffee.go.ug/sites/default/files/2026-02/03-December%202025%20Report%20pptx.pdf_final.pdf"),
     "ecovadis": ("EcoVadis, “Plans and Pricing”, accessed 16 Dec 2026 (annual fees vary by company size; quote-based)", "https://ecovadis.com/plans-pricing/"),
+    "eudr_ec": ("European Commission, “EU Deforestation Regulation (EUDR)”, accessed 17 Dec 2026", "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en"),
+    "clifford": ("Clifford Chance, “Omnibus I — the European Union concludes CSDDD and CSRD reforms”, Feb 2026", "https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html"),
+    "eac_quick": ("East African Community, “EAC Quick Facts”, accessed 17 Dec 2026", "https://www.eac.int/eac-quick-facts"),
+    "eac_customs": ("East African Community, “Customs Union”, accessed 17 Dec 2026", "https://www.eac.int/customs-union"),
+    "eac_common": ("East African Community, “Common Market”, accessed 17 Dec 2026", "https://www.eac.int/common-market"),
+    "eac_data": ("East African Community (EARDIP), “Data Governance in East Africa”, accessed 17 Dec 2026", "https://www.eac.int/eardip-data-market/eardip-data-gov"),
+    "eac_mpi": ("East African Community, “Six in Ten People in the EAC Live in Multidimensional Poverty”, 10 Dec 2026", "https://www.eac.int/press-releases/3643-six-in-ten-people-in-the-eac-live-in-multidimensional-poverty,-new-eac-report-finds"),
+    "eac_digital": ("East African Community, “East Africa Moves to Deliver an Integrated Digital Future…”, 8 Dec 2026", "https://www.eac.int/eadrip-news-updates/eardip-press-releases/3642-east-africa-moves-to-deliver-an-integrated-digital-future-through-innovation,-investment-and-partnerships"),
+    "afcfta": ("AfCFTA Secretariat, “AfCFTA Factsheet 2026”", "https://au-afcfta.org/wp-content/uploads/2026/08/AfCFTA-FACTSHEET-2026.pdf"),
+    "safic": ("Kenya Agri Atlas (SAFIC, Strathmore University), “Coffee value chain”, data as of 16 Dec 2026", "https://saficagriatlas.strathmore.edu/agristatistics/value-chains/coffee"),
+    "odpc": ("Office of the Data Protection Commissioner (Kenya), “Data Without Borders”, Jan 2026", "https://www.odpc.go.ke/wp-content/uploads/2026/01/Data-without-Borders.pdf"),
+    "odpc_x": ("Office of the Data Protection Commissioner (Kenya), “Guidance Notes for Cross-border Data Transfers”, 2026", "https://www.odpc.go.ke/wp-content/uploads/2026/09/ODPC-%E2%80%93-Guidance-Notes-for-Cross-border-Data-Transfers.pdf"),
+    "au_data": ("African Union, “AU Data Policy Framework”, Feb 2022", "https://au.int/sites/default/files/documents/42078-doc-DATA-POLICY-FRAMEWORKS-2024-ENG-V2.pdf"),
 }
 
 
@@ -83,7 +96,7 @@ def foot() -> str:
     <div class="footer__brand">
       <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus <span class="brand__sub">open economic intelligence</span></a>
       <p>Open economic intelligence for the value behind every product.</p>
-      <p class="footer__status">Current demonstrator: evidence and comparison. Product-level assessment, valuation and QR-linked identity are in development.</p>
+      <p class="footer__status">Current demonstrator: evidence and comparison. Product-level assessment, valuation, producer rights and QR-linked identity are in development or proposed.</p>
     </div>
     <div class="footer__col">
       <h2>Platform</h2>
@@ -91,8 +104,9 @@ def foot() -> str:
         <li><a href="platform.html">Platform overview</a></li>
         <li><a href="explore.html">Explore the demonstrator</a></li>
         <li><a href="compare.html">Compare evidence</a></li>
-        <li><a href="valuation.html">Valuation</a></li>
+        <li><a href="valuation.html">Valuation (research prototype)</a></li>
         <li><a href="methodology.html">Methodology</a></li>
+        <li><a href="governance.html">Rights &amp; governance</a></li>
       </ul>
     </div>
     <div class="footer__col">
@@ -116,7 +130,7 @@ def foot() -> str:
   </div>
   <div class="wrap footer__bottom">
     <p>© 2026 nxus. Code MIT; documentation and data CC BY 4.0. No external fonts, trackers or third-party scripts.</p>
-    <p>Current demonstrator: illustrative product profiles and sourced public indicators. Assessment, valuation and exchange capabilities are in development or proposed unless stated otherwise.</p>
+    <p>Current demonstrator: illustrative product profiles and sourced public indicators. Assessment, valuation, rights and exchange capabilities are in development or proposed unless stated otherwise.</p>
   </div>
 </footer>
 </body>
@@ -148,14 +162,14 @@ def build_index() -> str:
   <section class="hero">
     <div class="wrap hero__grid">
       <div>
-        <p class="eyebrow">nxus · open economic intelligence infrastructure</p>
+        <p class="eyebrow">nxus · Nairobi · East Africa · open economic intelligence infrastructure</p>
         <h1>What if the price of a product reflected what it actually takes to produce it?</h1>
-        <p class="lede">A product has a price, but that price rarely tells us what production actually takes, what ecological conditions make it possible, or who receives the value created along the way. nxus is building the infrastructure to make those relationships visible and economically consequential.</p>
+        <p class="lede">A product has a price, but that price rarely tells us what production actually takes, what ecological conditions make it possible, or who receives the value created along the way. nxus, a Nairobi-based venture, is building the infrastructure to make those relationships visible and economically consequential — starting with East African producers and the systems they trade in.</p>
         <div class="hero__actions">
           <a class="btn" href="explore.html">Explore the working demonstrator</a>
           <a class="btn btn--ghost" href="for-business.html">For business</a>
         </div>
-        <p class="hero__note">Current demonstrator: three illustrative product profiles with sourced regional indicators. Product-level assessment, valuation and QR-linked identity are in development.</p>
+        <p class="hero__note">Current demonstrator: three illustrative product profiles with sourced regional indicators. Our planned first paid product is narrower: a 90-day Kenyan coffee pilot with a cooperative or exporter, starting with the evidence producers and their buyers already need. Product-level assessment, valuation and producer rights are in development.</p>
       </div>
       <div class="hero__art" aria-hidden="true">
         <svg viewBox="0 0 560 440" role="presentation" focusable="false">
@@ -192,32 +206,37 @@ def build_index() -> str:
           <p>Buyers and financiers can see price and delivery. They struggle to see the resource dependencies, ecological exposure and evidence behind the product.</p>
         </div>
       </div>
-      <p class="small" style="margin-top:1.2rem">Traders, exporters and cooperatives sit between the two sides. They carry the evidence burden without the tools to make it count.</p>
+      <p class="small" style="margin-top:1.2rem">Traders, exporters and cooperatives sit between the two sides. In Kenya, about 700,000 smallholders grow coffee; cooperatives and unions handle roughly 80% of that volume; smallholders are estimated to receive about 35% of the free-on-board price. The EAC's 2026 poverty index finds 60.7% of the region's people in multidimensional poverty. These are the conditions nxus is built for. {src('safic')} {src('eac_mpi')}</p>
+      <p><strong>Information alone is not enough.</strong> The people who generate the evidence — producers, cooperatives and the communities behind them — need recognised rights over their data and a real voice in the rules that assess it. That is the missing link nxus is designing for, not an afterthought. <a href="governance.html">Read the rights and governance draft →</a></p>
     </div>
   </section>
 
   <section class="section" aria-labelledby="why-now">
     <div class="wrap">
-      <p class="eyebrow">Why now</p>
-      <h2 class="section-title" id="why-now">The demand for product-level environmental evidence is arriving on a schedule.</h2>
+      <p class="eyebrow">Why East Africa, why now</p>
+      <h2 class="section-title" id="why-now">East Africa is integrating. The evidence systems have not caught up.</h2>
       <div class="stat-grid">
         <div class="stat">
-          <p class="stat__num">30 Dec 2026</p>
-          <p>EU deforestation rules apply to medium and large operators placing coffee and other listed commodities on the EU market. Micro and small operators follow on 30 June 2027.</p>
-          <p class="stat__src">Source: {src('eudr')}</p>
+          <p class="stat__num">8 states · 331m people</p>
+          <p>The East African Community has eight Partner States and a combined GDP of about US$356bn (2024). Its Customs Union has been in force since 2005 and its Common Market since 2010 — but implementation is uneven.</p>
+          <p class="stat__src">Source: {src('eac_quick')} · {src('eac_customs')} · {src('eac_common')}</p>
         </div>
         <div class="stat">
-          <p class="stat__num">Q4 2027</p>
-          <p>Planned adoption of the ESPR delegated act for textiles, bringing textile-specific Digital Product Passport requirements. Other product groups follow through delegated acts.</p>
-          <p class="stat__src">Source: {src('espr')}</p>
+          <p class="stat__num">54 · 50</p>
+          <p>AfCFTA: 54 African Union member states have signed and 50 ratified; a market of more than 1.4bn people and over US$3.4tn of combined GDP once fully implemented. The Digital Trade Protocol was adopted in 2024.</p>
+          <p class="stat__src">Source: {src('afcfta')}</p>
         </div>
         <div class="stat">
-          <p class="stat__num">$0.27bn → $1.8bn</p>
-          <p>Projected growth of Digital Product Passport platforms, 2025 to 2030 (about 46% CAGR), while policy-driven due diligence expands. Scenario estimate, not a forecast of nxus revenue.</p>
-          <p class="stat__src">Source: {src('dpp')}</p>
+          <p class="stat__num">~700,000 smallholders</p>
+          <p>Kenya's coffee sector: cooperatives and unions aggregate about 80% of smallholder volume; smallholders are estimated to receive around 35% of the free-on-board price. The value and the data are separated.</p>
+          <p class="stat__src">Source: {src('safic')}</p>
         </div>
       </div>
-      <p class="small" style="margin-top:1.2rem">Coffee is already in scope for EU deforestation due diligence. Ethiopia alone exported a record $3bn of coffee in FY2025/26, sourced from more than four million smallholder farmers. {src('ethiopia')}</p>
+      <p class="small" style="margin-top:1.2rem"><strong>The regional digital layer is being built now.</strong> The EAC launched its Digital Transformation and AI Strategies with all eight Partner States in December 2026, and its digital programme identifies fragmented data laws, some localisation requirements, weak enforcement and uneven infrastructure as obstacles to cross-border data exchange. {src('eac_digital')} {src('eac_data')}</p>
+      <p class="small"><strong>Data protection is national, not regional.</strong> Kenya's Data Protection Act 2019 and the ODPC's 2026 guidance govern transfers out of Kenya; other EAC states have different rules and some require localisation. We will use country-specific data agreements and transfer mechanisms, not one EU-derived template. {src('odpc')} {src('odpc_x')}</p>
+      <p class="small"><strong>Where an East African exporter sells to the EU, EU rules may apply.</strong> From 30 December 2026, EU due diligence for coffee requires plot-level geolocation, a deforestation-free determination and legal production; we treat that as a market-access requirement for the EU-bound segment, not as the starting point for nxus. It does not define the platform, and it does not apply to domestic or regional sales. {src('eudr')} {src('eudr_ec')}</p>
+      <p class="small">The CSRD and CSDDD obligations fall on very large companies and mostly later; they are not the near-term wedge for East African producers. {src('csddd')}</p>
+      <p style="margin-top:1rem"><a class="btn btn--ghost" href="https://github.com/KiruthuR/nxus/blob/main/docs/east-africa-context.md" rel="noopener noreferrer">Read the East Africa context and legal analysis</a></p>
     </div>
   </section>
 
@@ -225,7 +244,7 @@ def build_index() -> str:
     <div class="wrap">
       <p class="eyebrow">The platform</p>
       <h2 class="section-title" id="architecture">One connected system: measure, assess, value, exchange.</h2>
-      <p class="section-intro">nxus is building four connected capabilities. They are not four products; each layer makes the next one possible.</p>
+      <p class="section-intro">nxus is building four connected capabilities — and four commitments that run across all of them: governance, assurance, attribution and uncertainty. This is not a ladder; each layer depends on the others and can be contested at every stage.</p>
       <div class="grid-4" style="margin-top:1.8rem">
         <div class="panel layer">
           <p class="layer__num">01</p>
@@ -253,10 +272,27 @@ def build_index() -> str:
           <h3>nxus Exchange</h3>
           <p class="layer__verb">Participate</p>
           <p>How measurement and valuation inform commercial exchange, allocation of benefits, producer participation, ownership and governance of methods and data.</p>
-          <p>{pill('design')} Allocation and governance model. No live currency, token or settlement.</p>
+          <p>{pill('design')} Draft producer entitlement and contestability route. No live currency, token or payment rail.</p>
         </div>
       </div>
-      <p style="margin-top:1.6rem"><a class="btn btn--ghost" href="platform.html">Explore the platform architecture</a></p>
+      <div class="panel" style="margin-top:1.4rem">
+        <p style="margin:0"><strong>Cross-cutting commitments:</strong> governance and contestability; assurance by someone other than nxus; attribution rules that do not blame the current farmer for historical degradation; country-specific data protection; and explicit uncertainty, gaps and time limits. <a href="governance.html">Read the rights and governance draft →</a></p>
+      </div>
+      <p style="margin-top:1.4rem"><a class="btn btn--ghost" href="platform.html">Explore the platform architecture</a></p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="different">
+    <div class="wrap">
+      <p class="eyebrow">Why nxus is different</p>
+      <h2 class="section-title" id="different">A traceability platform can tell you where a lot came from. nxus also asks what the land and people behind it are owed.</h2>
+      <div class="grid-3" style="margin-top:1.8rem">
+        <div class="panel"><h3>Evidence, not assertion</h3><p>Every claim carries a status — verified source, reported claim, modelled estimate or not known — with its method and limitations. A gap is never treated as good or bad performance.</p></div>
+        <div class="panel"><h3>Assessment and valuation, not only compliance</h3><p>Water, soil, land and resilience sit alongside due-diligence evidence; valuation research asks what a resource limit is worth — and what that does not mean.</p></div>
+        <div class="panel"><h3>Rights and voice</h3><p>A draft producer entitlement and a published route to contest an assessment. This is a design commitment, not an existing feature; no entitlement is offered yet.</p></div>
+      </div>
+      <p class="small" style="margin-top:1.2rem">We are not a replacement for traceability, certification or due diligence. The first pilot is a Kenyan coffee cooperative or exporter, with Kenyan/EAC partners; where the buyer sells into the EU, we add the fields that buyer's due-diligence process needs and work with a verifier. The differences above are where we add value; the rights design is still a draft for consultation.</p>
+      <p class="small">Unlike a service designed around European reporting rules, nxus starts with East African producers and their legal, data and payment conditions. EU rules are added where a buyer's market requires them, not as the default.</p>
     </div>
   </section>
 
@@ -264,9 +300,9 @@ def build_index() -> str:
     <div class="wrap">
       <p class="eyebrow">The product experience</p>
       <h2 class="section-title" id="journey">A product-linked nxus identity: scan the label, see the evidence.</h2>
-      <p class="section-intro">Imagine a coffee bag, a cotton shirt or a chocolate bar carrying a QR code. Scanning it opens a live record of the product: where it came from, the conditions behind it, how it is assessed, and what remains unknown. The label is not a certification. It is an access point to evidence.</p>
+      <p class="section-intro">Imagine a coffee bag, a cotton shirt or a chocolate bar carrying a QR code. Scanning it opens a live record of the product: where it came from, the conditions behind it, how it is assessed, and what remains unknown. The label is not a certification. It is an access point to evidence. For most East African producers the first access point will be a feature phone, a cooperative office or a field agent — not a QR scanner. USSD, SMS and mobile web come first; QR is one channel for export packaging and later.</p>
       <div class="journey">
-        <div class="journey__step"><span class="journey__n">01</span><h3>Scan</h3><p>A QR code on the product or its label.</p></div>
+        <div class="journey__step"><span class="journey__n">01</span><h3>Scan or dial</h3><p>A QR code on the product, or USSD/SMS and cooperative-assisted access.</p></div>
         <div class="journey__step"><span class="journey__n">02</span><h3>Product record</h3><p>Origin, producer (where disclosure is permitted), product type and evidence.</p></div>
         <div class="journey__step"><span class="journey__n">03</span><h3>Measure</h3><p>Water, soil, land and resilience — measured, modelled, reported or unknown.</p></div>
         <div class="journey__step"><span class="journey__n">04</span><h3>Assess</h3><p>Dimension-specific comparison and benchmarking against relevant alternatives.</p></div>
@@ -299,7 +335,7 @@ def build_index() -> str:
             <li>nxus Assessment: dimension-specific scoring, benchmarking and evidence confidence.</li>
             <li>Environmental cost estimation and resource-adjusted valuation.</li>
             <li>QR-linked product identity and a product journey from consumer to supply-chain user.</li>
-            <li>First paid pilots in coffee with East African exporters and EU buyers.</li>
+            <li>First paid pilot in Kenya: a coffee cooperative or exporter, with a Kenyan buyer or lender; EAC expansion follows.</li>
           </ul>
         </div>
       </div>
@@ -312,11 +348,11 @@ def build_index() -> str:
       <p class="eyebrow">Who it serves</p>
       <h2 class="section-title" id="who">Built for the people who carry the evidence and make the decisions.</h2>
       <div class="grid-3" style="margin-top:1.6rem">
-        <div class="panel"><h3>Producers and cooperatives</h3><p>A verifiable record of their production and ecological conditions; a stronger position in negotiations; a route to participate in how value is assessed and shared.</p></div>
-        <div class="panel"><h3>Brands and manufacturers</h3><p>Product-level evidence and assessment for sourcing, claims and product communication — without inventing what they do not know.</p></div>
-        <div class="panel"><h3>Retailers and importers</h3><p>Comparable supplier and product intelligence; due-diligence evidence; a QR-linked product experience for customers.</p></div>
-        <div class="panel"><h3>Financial institutions and insurers</h3><p>Ecological exposure and resource dependencies in a form that can inform assessment and pricing.</p></div>
-        <div class="panel"><h3>Public institutions and programmes</h3><p>Open methods and evidence infrastructure that can support public policy, standards and development programmes.</p></div>
+        <div class="panel"><h3>Kenyan and East African producers</h3><p>Smallholders, cooperatives and unions: a verifiable record of production and ecological conditions, a stronger position in negotiations, and a route to participate in how value is assessed and shared.</p></div>
+        <div class="panel"><h3>Processors, brands and manufacturers</h3><p>Kenyan and EAC processors and brands, and larger buyers: product-level evidence for sourcing, claims and communication — without inventing what they do not know.</p></div>
+        <div class="panel"><h3>Buyers, retailers and importers</h3><p>Kenyan and EAC buyers, and international importers where relevant: comparable supplier intelligence, due-diligence evidence and a product experience for customers.</p></div>
+        <div class="panel"><h3>Kenyan and EAC lenders and insurers</h3><p>SACCOs, banks, agricultural lenders and insurers: ecological exposure, resource dependencies and evidence in a form that can inform credit and risk decisions.</p></div>
+        <div class="panel"><h3>Kenyan, EAC and African institutions</h3><p>County and national agencies, Coffee Board/AFA and coffee institutions, the EAC, AfCFTA and development programmes: open methods and evidence infrastructure for policy, standards and integration.</p></div>
         <div class="panel"><h3>Researchers and technologists</h3><p>An open repository, documented methods and a data model to challenge, reproduce and extend.</p></div>
       </div>
     </div>
@@ -326,7 +362,8 @@ def build_index() -> str:
     <div class="wrap narrow">
       <p class="eyebrow">Business model</p>
       <h2 class="section-title">The consumer access point is free. Commercial users pay for the intelligence.</h2>
-      <p>We intend to earn revenue from commercial customers — exporters, brands, manufacturers, retailers, importers, lenders and insurers — for product and supplier assessment, data integration, benchmarking, reporting and access to the platform. Consumers would scan a product label at no charge. Producers would not be charged to access their own underlying data, and participation would not be conditional on surrendering data rights.</p>
+      <p>In East Africa, the first likely payers are Kenyan exporters, processors and buyers, and lenders or insurers using the evidence. Cooperatives are not charged for their own data and may need a buyer or lender to co-fund a pilot. Revenue would come from product and supplier assessment, data integration, benchmarking, reporting and platform access. EU buyers are one segment, not the base case. Producers are not charged to access their own underlying data, and participation is not conditional on surrendering data rights.</p>
+      <p>nxus also intends to test a producer-side entitlement: a non-transferable, contract-based right attached to verified data contribution, with a voice over the methods that assess it. No such entitlement exists yet; the draft is published for consultation and will be tested with Kenyan cooperatives before any consumer version is considered. <a href="governance.html">Read the draft →</a></p>
       <p class="small">This is the commercial model nxus is developing. No paid customer, partnership or pilot exists yet. See <a href="for-business.html">For business</a> for the pilot process.</p>
     </div>
   </section>
@@ -335,12 +372,12 @@ def build_index() -> str:
     <div class="wrap">
       <p class="eyebrow" style="color:#a79d8c">Work with nxus</p>
       <h2 id="cta">Bring a product, a region or a question we can test.</h2>
-      <p>We are looking for a first coffee pilot: an exporter, cooperative, roaster or importer willing to test a 90-day assessment on one product line and one region. We are also open to data partnerships and research collaboration.</p>
+      <p>We are looking for a Kenyan coffee cooperative or exporter for the first 90-day pilot, a Kenyan buyer or lender to use the evidence, and five Kenyan cooperatives willing to test the entitlement draft. We also seek data and verification partners across the EAC.</p>
       <p><a class="btn" href="contact.html">Start a conversation</a> <a class="btn btn--ghost" href="for-business.html">How a pilot works</a></p>
     </div>
   </section>
 """
-    return page("nxus — open economic intelligence for the value behind every product", "nxus is building open economic intelligence infrastructure that connects the ecological and productive foundations of goods to how they are measured, assessed, valued and exchanged.", "", body)
+    return page("nxus — open economic intelligence for East African value chains", "nxus is a Nairobi-based venture building open economic intelligence infrastructure for East African producers and the value behind their products, starting with Kenyan coffee and the East African Community.", "", body)
 
 
 def build_platform() -> str:
@@ -349,7 +386,7 @@ def build_platform() -> str:
     <div class="wrap">
       <p class="eyebrow">Platform</p>
       <h1>One platform: measure, assess, value, exchange.</h1>
-      <p class="lede">nxus is building open economic intelligence infrastructure. Four connected capabilities turn the ecological and productive conditions behind goods into evidence that can be measured, compared, valued and acted on.</p>
+      <p class="lede">nxus is a Nairobi-based venture building open economic intelligence infrastructure for East African production systems. Four connected capabilities turn the ecological and productive conditions behind goods into evidence that can be measured, compared, valued and acted on. Governance, assurance, attribution and uncertainty run across all four; the platform is not a one-way ladder. We start in Kenya and the EAC. EU rules are added only where a specific buyer or data subject creates that connection.</p>
     </div>
   </header>
 
@@ -365,6 +402,7 @@ def build_platform() -> str:
           <div class="layer-block__body">
             <p>nxus Data brings together the environmental, geographical, agricultural and supply-chain information behind a product: water use and water stress, soil health and soil organic carbon, land use and land footprint, biodiversity and habitat context, energy and material inputs, production methods, resource efficiency, climate and production resilience, origin and supply chain.</p>
             <p>It distinguishes sources explicitly: direct measurement, remote-sensing estimate, modelled estimate, producer-reported information, and regional contextual indicator. A national indicator is never presented as a product measurement.</p>
+            <p>For the first Kenyan coffee pilot, the evidence scope starts with what the producer and their buyer or lender need: origin and production context, the ecological conditions behind the crop, and the terms on which data is shared. Where the buyer sells into the EU, the pilot adds the fields that buyer's due-diligence process requires — plot or plot-group geolocation where the producer's records allow it, land-use change against the 31 December 2020 cut-off, legality and chain of custody — checked by an independent verifier. Those are compliance requirements for that buyer, not our four dimensions. <a href="for-business.html">How the pilot works →</a></p>
             <p><a href="explore.html">See the current evidence records →</a> · <a href="methodology.html">Read the measurement and evidence model →</a></p>
           </div>
         </article>
@@ -404,9 +442,37 @@ def build_platform() -> str:
           <div class="layer-block__body">
             <p>nxus Exchange explores how measurements and valuations can inform commercial exchange, the allocation of economic benefits, producer participation, ownership, collective decision-making and the governance of valuation methods and data.</p>
             <p>The people represented by an economic model should have meaningful opportunities to shape it. That is a design ambition, not an existing capability. The pathway starts with scoped consent, transparent methods, contestability and producer-visible records — and only later considers allocation rules, instruments or exchange mechanisms.</p>
+            <p><a href="governance.html">Read the rights and governance draft →</a></p>
           </div>
         </article>
       </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">Across every layer</p>
+      <h2 class="section-title">Four commitments that are not a stage at the end.</h2>
+      <div class="grid-4" style="margin-top:1.6rem">
+        <div class="panel"><h3>Governance</h3><p>Scoped consent, producer-visible records, a draft entitlement, a published contestability route and a dispute process. <a href="governance.html">The draft →</a></p></div>
+        <div class="panel"><h3>Assurance</h3><p>Someone other than nxus must check what matters. Where a buyer is EU-bound, EUDR-related facts in the first pilot will be checked by an independent party; nxus does not certify.</p></div>
+        <div class="panel"><h3>Attribution</h3><p>A field's condition comes from history, tenure, climate and inputs, not only the current farmer. The default is not to attribute historical degradation to the current farmer; the rule is stated before a claim.</p></div>
+        <div class="panel"><h3>Uncertainty</h3><p>Gaps and confidence are shown, not smoothed away. Missing data is never good or poor performance. Time and discounting remain unresolved and unused.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="east-africa">
+    <div class="wrap">
+      <p class="eyebrow">Built in and for East Africa</p>
+      <h2 class="section-title" id="east-africa">Kenya first. The EAC next. AfCFTA as the horizon.</h2>
+      <div class="grid-4" style="margin-top:1.6rem">
+        <div class="panel"><h3>Kenya first</h3><p>The first pilot is a Kenyan coffee cooperative or exporter with a Kenyan buyer or lender. The Data Protection Act 2019, the ODPC's cross-border guidance, county government, the Coffee Board/AFA, KCCE and county unions, the Nairobi Coffee Exchange and the Coffee Research Institute are the starting institutions. We will register as a data controller and complete a data-protection impact assessment before collecting producer data.</p></div>
+        <div class="panel"><h3>Across the EAC</h3><p>Eight Partner States, a Customs Union since 2005 and a Common Market since 2010. Data laws differ, some states impose localisation, and enforcement is uneven. We use country-specific data agreements and transfer mechanisms, with local counsel; there is no automatic EAC-wide adequacy.</p></div>
+        <div class="panel"><h3>AfCFTA horizon</h3><p>54 signatories and 50 ratifications, over 1.4bn people and more than US$3.4tn of combined GDP once fully implemented; the Digital Trade Protocol and its Annexes were adopted in 2024–2025. It is a long-run market and policy direction, not the first customer.</p></div>
+        <div class="panel"><h3>Mobile-first channels</h3><p>USSD, SMS, mobile web and cooperative or field-agent assistance come first; QR is one later channel for export packaging. English and Kiswahili, with local languages where possible. No assumption of a smartphone, cheap data or a single digital ID.</p></div>
+      </div>
+      <p class="small" style="margin-top:1.2rem">The whole analysis, with sources and the legal gaps, is in the <a href="https://github.com/KiruthuR/nxus/blob/main/docs/east-africa-context.md" rel="noopener noreferrer">East Africa context document</a>. {src('eac_quick')} · {src('afcfta')} · {src('eac_data')} · {src('odpc_x')}</p>
     </div>
   </section>
 
@@ -423,7 +489,11 @@ def build_platform() -> str:
             <tr><td>Assessment and scoring</td><td>{pill('build')}</td><td>Design and methodology work; no published score.</td><td>Dimension-specific indicators, benchmarking, confidence and transparent assessment records.</td></tr>
             <tr><td>Valuation</td><td>{pill('research')}</td><td>Synthetic shadow-price simulator and open linear value model (MVU unit, not money).</td><td>Environmental cost estimation, resource-adjusted valuation and sensitivity testing with pilot data.</td></tr>
             <tr><td>QR-linked identity</td><td>{pill('design')}</td><td><a href="passport-coffee.html">Concept preview</a> using illustrative data.</td><td>Product passport prototype with partner products.</td></tr>
-            <tr><td>Exchange and participation</td><td>{pill('design')}</td><td>Governance principles and data model.</td><td>Participatory review of metrics, allocation testing in the simulator, pilot governance.</td></tr>
+            <tr><td>Rights and entitlement</td><td>{pill('design')}</td><td><a href="governance.html">Draft for consultation</a>: producer-first, non-transferable, contract-based. No entitlement is offered.</td><td>Test with five Kenyan cooperatives; Kenyan legal review; one-page data agreement.</td></tr>
+            <tr><td>Kenya/EAC legal and data map</td><td>{pill('research')}</td><td><a href="https://github.com/KiruthuR/nxus/blob/main/docs/east-africa-context.md" rel="noopener noreferrer">East Africa context and legal analysis</a> published; no data agreement, registration or impact assessment completed.</td><td>Kenyan counsel; ODPC controller registration; data-protection impact assessment; country-by-country map; county and coffee-sector engagement.</td></tr>
+            <tr><td>Contestability</td><td>{pill('build')}</td><td>Published challenge route; no assessment has been issued yet.</td><td>Operate the route from the first assessment; independent technical review where needed.</td></tr>
+            <tr><td>EU-bound evidence fields (conditional)</td><td>{pill('build')}</td><td>Not yet: the demonstrator uses public regional indicators. Used only where a buyer is EU-bound and the buyer's process requires them.</td><td>Plot or plot-group geolocation, land-use change, legality and chain of custody where a partner can supply them; independent verification.</td></tr>
+            <tr><td>Exchange and participation</td><td>{pill('design')}</td><td>Draft entitlement, contestability route and governance principles; no entitlement offered.</td><td>Participatory review of metrics, allocation testing in the simulator, pilot governance.</td></tr>
           </tbody>
         </table>
       </div>
@@ -433,14 +503,14 @@ def build_platform() -> str:
   <section class="section" aria-labelledby="product">
     <div class="wrap narrow">
       <p class="eyebrow">Product experience</p>
-      <h2 class="section-title" id="product">From a consumer scan to a commercial decision.</h2>
-      <p>A product-linked nxus identity would connect two audiences through one record. A consumer scans a QR code and sees where the product came from, what resources were involved, how it is assessed and what is unknown. A commercial user sees the same record with the evidence, confidence and provenance they need for sourcing, due diligence or product communication.</p>
+      <h2 class="section-title" id="product">From a producer's record to a buyer's decision.</h2>
+      <p>A producer or cooperative holds the same record that a buyer, lender or consumer sees. In East Africa, access starts with USSD/SMS, a cooperative office or a field agent; a QR code on the pack is one later channel for export or premium products. The producer can see and contest what is recorded. The commercial user sees the evidence, confidence and provenance they need for sourcing, finance or communication.</p>
       <p>The label is an access point to evidence and assessment — not a certification, and not a single score without its working.</p>
       <p><a class="btn" href="passport-coffee.html">Open the concept product identity</a> <a class="btn btn--ghost" href="for-business.html">See the commercial use</a></p>
     </div>
   </section>
 """
-    return page("Platform — nxus", "The nxus platform: nxus Data (measure), nxus Assessment (evaluate), nxus Valuation (value) and nxus Exchange (participate) — with current and planned capabilities clearly distinguished.", "platform", body)
+    return page("Platform — nxus", "The nxus platform: nxus Data, Assessment, Valuation and Exchange for East African production systems, starting in Kenya; current and planned capabilities clearly distinguished, with data-protection and legal boundaries.", "platform", body)
 
 
 def build_business() -> str:
@@ -449,16 +519,17 @@ def build_business() -> str:
     <div class="wrap">
       <p class="eyebrow">For business</p>
       <h1>Product intelligence for the teams that source, describe and defend products.</h1>
-      <p class="lede">Exporters, brands, manufacturers, retailers and importers face the same problem: they are asked to prove more about products than their information can support. nxus is building the evidence and assessment layer that makes those claims checkable.</p>
+      <p class="lede">East African producers and the buyers, processors and lenders they work with are asked to prove more about products than their information can support. nxus is building the evidence and assessment layer that makes those claims checkable. We start in Kenya and the EAC, and do not assume EU law. We do not certify, audit or issue legal due-diligence statements.</p>
     </div>
   </header>
 
   <section class="section">
     <div class="wrap">
       <p class="eyebrow">Where it starts</p>
-      <h2 class="section-title">A narrow, urgent first use: coffee entering the EU.</h2>
-      <p>The EU deforestation regulation applies to coffee. From 30 December 2026, medium and large operators placing coffee on the EU market must meet due-diligence obligations; micro and small operators follow on 30 June 2027 (<a href="{SOURCES['eudr'][1]}" rel="noopener noreferrer">European Commission, 28 Jan 2026</a>). Ethiopia exported a record $3bn of coffee in FY2025/26 (<a href="{SOURCES['ethiopia'][1]}" rel="noopener noreferrer">Ethiopian News Agency, 3 Jul 2026</a>). Buyers need traceable evidence; exporters need to supply it without losing their position in the chain.</p>
-      <p>nxus starts with one product line and one region: a 90-day paid pilot that produces a product dossier, an evidence record and a QR-linked concept product page. From there it expands to assessment across a supplier base.</p>
+      <h2 class="section-title">A Kenyan first use: coffee, evidence and voice.</h2>
+      <p>Kenya has about 700,000 coffee smallholders; cooperatives and unions aggregate roughly 80% of smallholder volume, and smallholders are estimated to receive around 35% of the free-on-board price ({src('safic')}). Buyers, lenders and cooperatives repeat the same data requests, while producers rarely see or control the record. That is the problem nxus starts with.</p>
+      <p>The first pilot is being recruited with one Kenyan coffee cooperative or exporter, on one product line and one region, alongside a Kenyan buyer or lender. The evidence scope begins with what that producer and counterparty need to decide: origin and production context, the ecological conditions behind the crop, and the terms on which data is shared. If the buyer sells into the EU, the pilot adds the EU due-diligence fields that buyer's process requires — plot or plot-group geolocation where the producer's records allow it, land-use change against the 31 December 2020 cut-off, legality and chain of custody — and an independent verifier. If the buyer is domestic or regional, those EU-specific fields are not imposed. nxus does not perform due diligence, verify or certify.</p>
+      <p>The pilot runs for 90 days and produces a product dossier, an evidence record and a concept product page. It is built to work through USSD/SMS, a cooperative office or a field agent first; QR is one later channel.</p>
     </div>
   </section>
 
@@ -469,7 +540,7 @@ def build_business() -> str:
       <div class="grid-2" style="margin-top:1.6rem">
         <div class="panel">
           <h3>Due-diligence evidence without starting from zero</h3>
-          <p>For exporters, cooperatives and their EU buyers: a structured record of origin, production context, resource indicators, evidence status and gaps — ready for the due-diligence conversation.</p>
+          <p>For Kenyan/EAC producers, cooperatives, exporters and their buyers: a structured record of origin, production context, resource indicators, evidence status and gaps — for the buyer, lender or due-diligence conversation, not a substitute for your own due-diligence statement. EU-specific fields are added only when the buyer requires them.</p>
         </div>
         <div class="panel">
           <h3>Product-level environmental assessment</h3>
@@ -492,13 +563,25 @@ def build_business() -> str:
       <p class="eyebrow">How a pilot works</p>
       <h2 class="section-title">Ninety days. One product line. One region.</h2>
       <ol class="tick-list">
-        <li><strong>Scope (week 1).</strong> Choose one product line, one region and one decision (due diligence, supplier assessment, product communication).</li>
-        <li><strong>Evidence (weeks 2–5).</strong> Assemble public indicators, partner records and, where available and consented, farm or cooperative data. Each item carries its evidence status and source.</li>
+        <li><strong>Scope (week 1).</strong> Choose one product line, one region and one decision; fix the evidence fields in scope and the source for each, and identify whether an EU-bound buyer requires the EUDR layer.</li>
+        <li><strong>Evidence (weeks 2–5).</strong> Assemble national and county data, partner records and, where available and consented, cooperative data. Each item carries its evidence status and source. Where the buyer is EU-bound, EUDR-related facts are checked by an independent partner.</li>
         <li><strong>Assessment (weeks 5–8).</strong> Produce a product dossier and a dimension-specific assessment using the nxus methodology. Show the gaps.</li>
         <li><strong>Experience (weeks 7–10).</strong> Publish a prototype evidence page and QR-linked concept identity for the product; test comprehension with a small group.</li>
         <li><strong>Review (weeks 10–13).</strong> Evaluate what the evidence changed: a supplier question, a due-diligence file, a claim or a sourcing decision. Decide whether to continue.</li>
       </ol>
       <p style="margin-top:1.4rem">A paid pilot is fixed-fee and scoped before work starts. Pricing hypotheses are being tested with early partners; they are not published as a rate card while the product is still being validated. Producers are not charged for access to their own data.</p>
+      <div class="panel" style="margin-top:1.4rem">
+        <h3>What you hold on day 90</h3>
+        <ul class="tick-list">
+          <li>A scoped evidence file for one product line and region, with source, status and gaps.</li>
+          <li>The EU-bound fields, if in scope — and those the file cannot cover without more data.</li>
+          <li>A production-context assessment (water, soil, land and resilience) where the data supports it.</li>
+          <li>A QR-linked evidence page for the product, labelled as a prototype.</li>
+          <li>A written statement of what nxus has not verified and does not certify.</li>
+          <li>A published route to challenge the record, and a review of what changed in your decision.</li>
+        </ul>
+        <p class="small">The route and the entitlement draft are on the <a href="governance.html">rights and governance page</a>.</p>
+      </div>
     </div>
   </section>
 
@@ -507,16 +590,20 @@ def build_business() -> str:
       <p class="eyebrow">Honest boundaries</p>
       <h2 class="section-title">What nxus is not — yet.</h2>
       <ul class="clean-list">
-        <li><strong>Not a certification or audit body.</strong> nxus builds evidence and assessment infrastructure; independent certification and assurance require accreditation and institutional partners we do not yet have.</li>
+        <li><strong>Not a certification, audit or verification body.</strong> nxus builds evidence and assessment infrastructure; independent certification, verification and assurance require accredited partners we do not yet have.</li>
+        <li><strong>Not a due-diligence statement or legal opinion.</strong> We structure evidence for your process; you and your verifier remain responsible for the legal determination.</li>
+        <li><strong>Not a European compliance product by default.</strong> We start with Kenyan/EAC requirements and producers' own needs; EU rules are added only where a specific buyer or data subject requires them.</li>
+        <li><strong>Not a substitute for Kenyan data-protection or legal advice.</strong> The design must be tested against the Data Protection Act 2019, ODPC guidance and each EAC state's rules.</li>
+        <li><strong>Not a source of plot data without consent.</strong> Producer and cooperative records are used only under a data agreement and scoped consent.</li>
         <li><strong>Not an enterprise dashboard today.</strong> The commercial product is in development; the current demonstrator is a small evidence explorer.</li>
         <li><strong>Not a guarantee of a sustainability claim.</strong> We show evidence, method and uncertainty; a buyer or regulator may still reach a different conclusion.</li>
-        <li><strong>No customers, pilots or partnerships yet.</strong> We are looking for our first coffee pilot and are open about that.</li>
+        <li><strong>No customers, pilots or partnerships yet.</strong> We are looking for a Kenyan coffee cooperative or exporter for the first pilot, a Kenyan buyer or lender to use the evidence, and five Kenyan cooperatives for the entitlement consultation.</li>
       </ul>
       <p style="margin-top:1.2rem"><a class="btn" href="contact.html">Discuss a pilot</a> <a class="btn btn--ghost" href="platform.html">See the platform</a></p>
     </div>
   </section>
 """
-    return page("For business — nxus", "Product intelligence for exporters, brands, retailers and importers: due-diligence evidence, product-level assessment, comparable supplier intelligence and QR-linked product identity. First coffee pilots open.", "business", body)
+    return page("For business — nxus", "nxus for Kenyan and East African producers, cooperatives, exporters, buyers and lenders: a Kenyan coffee evidence pilot, production-context assessment, comparable records and contestability. EU-bound fields only where the buyer requires them.", "business", body)
 
 
 def build_methodology() -> str:
@@ -524,8 +611,8 @@ def build_methodology() -> str:
   <header class="page-head">
     <div class="wrap">
       <p class="eyebrow">Methodology</p>
-      <h1>Evidence, assessment, valuation — and what is still being built.</h1>
-      <p class="lede">nxus is developing an evidence and assessment system for products. This page explains how the current demonstrator classifies evidence, compares indicators and uses a valuation model — and how the assessment and valuation layers being developed will work.</p>
+      <h1>Evidence, assessment and governance for East African production.</h1>
+      <p class="lede">nxus is a Nairobi-based venture developing an evidence and assessment system for East African producers and the buyers, lenders and institutions they work with. This page explains how the current demonstrator classifies evidence, compares indicators and uses a valuation model, how the assessment, valuation and exchange layers are being developed, and the governance, data-protection, assurance and attribution commitments that run across every layer.</p>
     </div>
   </header>
 
@@ -551,11 +638,12 @@ def build_methodology() -> str:
             <li>Dimension-specific assessment scores, benchmarking and assessment records.</li>
             <li>Environmental cost estimation and resource-adjusted valuation.</li>
             <li>QR-linked product identity and the commercial assessment workflow.</li>
-            <li>Participatory review of metrics and valuation authority.</li>
+            <li>Kenya/EAC data-protection and legal mapping; EU-bound evidence fields where a buyer requires them; a draft producer entitlement; a published contestability route; and participatory review of metrics and valuation authority.</li>
           </ul>
         </div>
       </div>
       <p class="callout" style="margin-top:1.2rem"><strong>Current data boundary.</strong> The current demonstrator uses sourced regional indicators for illustrative (fictional) product profiles. It does not yet contain product-level measurements, supplier data or assessed scores. We state this on every relevant page.</p>
+      <p class="small">One vocabulary throughout the site and documents: <strong>Data</strong> (measure), <strong>Assessment</strong> (evaluate), <strong>Valuation</strong> (value) and <strong>Exchange</strong> (participate — rights, allocation and governance), with governance, assurance, attribution and uncertainty running across all four.</p>
     </div>
   </section>
 
@@ -587,6 +675,26 @@ def build_methodology() -> str:
     </div>
   </section>
 
+  <section class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">Why these dimensions</p>
+      <h2 class="section-title">Four resource conditions, chosen for a reason — and a separate compliance layer.</h2>
+      <p>Water, soil, land and ecosystems, and production resilience are the resource conditions least represented in price that a producer or cooperative can observe, contest and improve. They are a starting framework, not a scientific consensus and not a full environmental footprint: carbon, biodiversity loss, energy and water use per unit are not yet covered. The choice reflects the research question and the original cotton work, not a claim that these four are sufficient.</p>
+      <p>These dimensions are chosen for East African production systems: they are the conditions a producer, cooperative or county-level institution can observe and contest, and they follow the original cotton question. They are not derived from EU regulation. Where the first Kenyan pilot has an EU-bound buyer, it adds the <strong>EUDR evidence layer</strong> — plot or plot-group geolocation, land-use change against the 31 December 2020 cut-off, legality and chain of custody — for that buyer. Those are compliance requirements and are not one of the four dimensions; our four dimensions do not answer the deforestation due-diligence question. Where the buyer is domestic or regional, those EU-specific fields are not imposed.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">Data protection, law and interoperability</p>
+      <h2 class="section-title">Kenyan law first; country-by-country rules across the EAC.</h2>
+      <p>nxus is a Nairobi-based venture. Processing personal data in Kenya is governed by the Data Protection Act, 2019 and the ODPC's guidance — including the conditions for transfers out of Kenya, the possibility of adequacy decisions, and the requirement that personal data for strategic state interests be domiciled in Kenya. We do not assume that the GDPR or another European regime applies; where EU data subjects or EU-bound sales create a specific connection, that is a separate analysis.</p>
+      <p>Across the EAC, data-protection laws differ, some Partner States impose localisation requirements, and enforcement capacity is uneven; the EAC's own digital programme identifies these as barriers to cross-border data exchange. We design for country-specific data agreements and transfer mechanisms, data minimisation, local hosting options and local counsel — not one regional template. The AU Data Policy Framework and the Malabo Convention provide principles, not directly enforceable rules.</p>
+      <p>The AU Data Policy Framework (2022) and the EAC's digital-integration programme are useful reference points; national law determines what we must do. Our first data agreement, data-controller registration and data-protection impact assessment will be prepared with Kenyan counsel and a Kenyan cooperative. None is completed yet.</p>
+      <p class="small">Sources: {src('odpc')} · {src('odpc_x')} · {src('eac_data')} · {src('au_data')}</p>
+    </div>
+  </section>
+
   <section class="section section--tint">
     <div class="wrap narrow">
       <p class="eyebrow">Comparability</p>
@@ -615,7 +723,7 @@ def build_methodology() -> str:
         <li><strong>Benchmarking and comparison</strong> only against relevant alternatives (same category, comparable data basis).</li>
         <li><strong>Assessment records</strong> that show the inputs, methods, assumptions and version.</li>
       </ul>
-      <p>Where an aggregate is needed, the underlying metrics, weights and evidence must remain visible and contestable. nxus does not currently publish a score or rank; that capability is in development and will be tested with partners before release. Certification and assurance are expected to be delivered with independent accredited bodies, not by nxus alone.</p>
+      <p>Where an aggregate is needed, the underlying metrics, weights and evidence must remain visible and contestable. nxus does not currently publish a score or rank; that capability is in development and will be tested with partners before release. No assessment is described as certified. Certification and assurance are expected to be delivered with independent accredited bodies, not by nxus alone; where an independent party has checked a fact, we will name them.</p>
     </div>
   </section>
 
@@ -631,9 +739,38 @@ def build_methodology() -> str:
 
   <section class="section">
     <div class="wrap narrow">
+      <p class="eyebrow">Attribution, assurance and time</p>
+      <h2 class="section-title">Three things the model has not solved — and will not hide.</h2>
+      <ul class="clean-list">
+        <li><strong>Attribution.</strong> A field's condition comes from history, tenure, climate, inputs and many farmers, not only the current one. nxus has not defined a full attribution rule. Its default is not to attribute historical degradation to the current farmer. A pilot must state its attribution assumption before any product-level claim is made.</li>
+        <li><strong>Assurance.</strong> nxus is not a verifier or certifier. Where a buyer is EU-bound, EUDR-related facts in the first pilot must be checked by an independent party. We will name who checked what; a statement without that is a claim, not verified evidence.</li>
+        <li><strong>Time and discounting.</strong> The value of a resource now versus later needs a time horizon and a discount rate. Neither is in the current model; any future valuation must state both and show sensitivity.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
       <p class="eyebrow">Governance and participation</p>
       <h2 class="section-title">The people a model represents should have a role in shaping it.</h2>
       <p>nxus's design principles: producer data is held under scoped consent; observations carry provenance; evidence status is explicit; gaps are shown; methods and weights are public and contestable; missing data is never treated as good or poor performance; participants can challenge a valuation through a stated route. These are commitments for the system being built, not a claim that all governance exists today.</p>
+      <p>Producer rights are drafted separately: a producer-first, non-transferable, contract-based entitlement for verified data contribution, plus the published contestability route. No entitlement is offered yet; the draft is designed for Kenyan law and Kenyan cooperatives first. <a href="governance.html">Read the rights and governance draft →</a> No currency, token, wallet or payment rail is part of the product or the 12-month plan.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">Impact in East Africa</p>
+      <h2 class="section-title">Success is judged from the producer's side, not only by revenue.</h2>
+      <p>Proposed measures, to be refined with a Kenyan cooperative and its partners:</p>
+      <ul class="clean-list">
+        <li><strong>Voice and data rights:</strong> producers and cooperatives who can see, correct and contest their records; entitlement agreements accepted and retained; challenges resolved.</li>
+        <li><strong>Value and terms:</strong> buyer or lender decisions changed by the evidence; access to a buyer, finance or contract; shifts in the producer share of value, only where the evidence can support the attribution claim.</li>
+        <li><strong>Burden:</strong> fewer duplicate evidence requests; less cooperative time spent answering them; cost per evidence record.</li>
+        <li><strong>Regional interoperability:</strong> EAC cross-border cases where an evidence record is accepted; engagement with EAC/AfCFTA standards and digital-trade processes.</li>
+        <li><strong>Inclusion:</strong> participation of women, youth and producers with low digital access; channels used (USSD, agent, mobile web, QR); language coverage.</li>
+      </ul>
+      <p class="small">None of this is achieved. There is no cooperative pilot, no baseline, and no impact evidence yet. The first pilot is designed to test the assumptions. See the <a href="https://github.com/KiruthuR/nxus/blob/main/docs/east-africa-context.md" rel="noopener noreferrer">East Africa context and legal analysis</a>.</p>
     </div>
   </section>
 
@@ -655,6 +792,7 @@ def build_methodology() -> str:
         </table>
       </div>
       <p class="small" style="margin-top:1rem">World Bank indicators are compiled from national reporting. SoilGrids is a global digital soil model; its documentation reports variation explained of 30–70% for soil layers. Source data remains subject to the originating organisations' terms and attribution.</p>
+      <p class="small">EU-bound rules where relevant: {src('eudr')} and {src('eudr_ec')}; CSRD/CSDDD scope and dates: {src('csddd')}. East African institutional and legal context: {src('eac_quick')} · {src('eac_data')} · {src('afcfta')} · {src('odpc')} · {src('odpc_x')} · {src('au_data')}.</p>
     </div>
   </section>
 
@@ -668,12 +806,18 @@ def build_methodology() -> str:
         <li><strong>No assessment score yet.</strong> Scoring and benchmarking are in development; no published ranking exists.</li>
         <li><strong>Valuation is a synthetic research prototype.</strong> No product has been valued; the monetary unit (MVU) is not money.</li>
         <li><strong>No users, pilots or customers yet.</strong> Evidence that the platform changes a decision is what the first pilot is for.</li>
+        <li><strong>No entitlement is offered.</strong> The producer entitlement is a draft for consultation; no data agreement, legal review or entitlement exists yet.</li>
+        <li><strong>Attribution is unresolved and assurance is not yet engaged.</strong> The default attribution rule is stated, not implemented; no independent verifier is under contract.</li>
+        <li><strong>Time and discounting are not modelled.</strong> Any future valuation must state a horizon and discount assumption.</li>
+        <li><strong>Kenya/EAC legal and data work is not done.</strong> No Kenyan entity, data-controller registration, data-protection impact assessment, country-by-country legal comparison, cooperative data agreement or counsel opinion exists yet.</li>
+        <li><strong>Channels are untested.</strong> We have no baseline on device access, connectivity, language, digital literacy or data costs among target cooperatives; USSD/SMS and agent-assisted access are design assumptions.</li>
+        <li><strong>EUDR is not a general requirement.</strong> It applies only to coffee and listed products placed on the EU market by the operators in scope; it is not the design basis for nxus and does not apply to domestic or regional sales.</li>
       </ul>
       <p class="small" style="margin-top:1rem">Research events and feedback stay in the browser; nothing is sent to a server automatically. <button type="button" class="btn btn--ghost btn--small" data-export-session>Download session record</button></p>
     </div>
   </section>
 """
-    return page("Methodology — nxus", "How nxus classifies evidence, compares indicators, and is developing product assessment and valuation — with sources, limitations and current-stage disclosures.", "methodology", body)
+    return page("Methodology — nxus", "How nxus classifies evidence, compares indicators and handles data protection for East African production systems, with sources, limitations and current-stage disclosures. Kenya first; EAC differences; EU rules only where a buyer requires them.", "methodology", body)
 
 
 def build_about() -> str:
@@ -682,7 +826,7 @@ def build_about() -> str:
     <div class="wrap">
       <p class="eyebrow">About</p>
       <h1>Making the ecological foundations of value economically consequential.</h1>
-      <p class="lede">nxus is building open economic intelligence infrastructure. Its purpose is to connect what production actually takes — ecological conditions, resources, labour and place — to how products are measured, assessed, valued and exchanged, and to give the people who contribute to that value a meaningful role in shaping the systems that recognise it.</p>
+      <p class="lede">nxus is a Nairobi-based venture building open economic intelligence infrastructure for East African production systems. Its purpose is to connect what production actually takes — ecological conditions, resources, labour and place — to how products are measured, assessed, valued and exchanged, and to give the people who contribute to that value a meaningful role in shaping the systems that recognise it.</p>
     </div>
   </header>
 
@@ -692,6 +836,17 @@ def build_about() -> str:
       <h2 class="section-title">A price records an exchange. It does not describe everything production depends on.</h2>
       <p>Markets are good at coordinating exchange and poor at representing what is not priced: the condition of soil, the availability of water where a crop is grown, the ecological work of maintaining land, and the way value created along a supply chain is distributed. Those omissions shape who gets paid, who gets financed and who bears risk.</p>
       <p>nxus is an attempt to build the missing infrastructure: measurement and evidence, transparent assessment, economic valuation, and eventually the governance and exchange arrangements that let those signals count. It is a commercial venture with a public-interest core: open methods, open data where appropriate, and participation by the people represented in the models.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">Rooted in East Africa</p>
+      <h2 class="section-title">A Kenyan venture, built for the region's institutions and realities.</h2>
+      <p>nxus starts with Kenyan coffee producers and the institutions around them: cooperatives and county cooperative unions, the Coffee Board of Kenya and the Agriculture and Food Authority, county governments, the Nairobi Coffee Exchange and the Coffee Research Institute. From Kenya it can expand into the East African Community — eight Partner States working through a Customs Union and Common Market but with different data-protection laws, some localisation rules and uneven enforcement. The African Continental Free Trade Area is the longer horizon.</p>
+      <p>The default legal and data environment is Kenya's Data Protection Act, 2019 and the ODPC's guidance, plus the national rules of each country where data or producers are located. EU rules — including the EU deforestation regulation for EU-bound coffee — apply only where a specific buyer, market or data subject creates that connection. They are not the starting point. We use the AU Data Policy Framework, the EAC's digital-integration work and international data and methods comparably.</p>
+      <p>Channels are designed for the region: USSD, SMS, cooperative and agent-assisted access and mobile web come before QR; English and Kiswahili, with local languages where possible; no assumption of a smartphone or a single digital ID.</p>
+      <p class="small"><a href="https://github.com/KiruthuR/nxus/blob/main/docs/east-africa-context.md" rel="noopener noreferrer">Read the East Africa context and legal analysis</a> · {src('eac_quick')} · {src('eac_data')} · {src('odpc')} · {src('afcfta')}</p>
     </div>
   </section>
 
@@ -721,6 +876,14 @@ def build_about() -> str:
 
   <section class="section section--tint">
     <div class="wrap narrow">
+      <p class="eyebrow">Structure and stage</p>
+      <h2 class="section-title">A founder-led project, still pre-product.</h2>
+      <p>nxus is an early-stage, founder-led venture. No company, fund, foundation or certification body is represented on this site, and no external funding is claimed. Before any paid pilot we will confirm the contracting entity, a mutual NDA and data-processing terms. The public record is this site, the open repository and the published research; the legal form and funding will be stated when they exist.</p>
+    </div>
+  </section>
+
+  <section class="section section--tint">
+    <div class="wrap narrow">
       <p class="eyebrow">Founder</p>
       <h2 class="section-title">Ryan Kiruthu</h2>
       <p>Ryan Kiruthu is a Kenyan lawyer and builder based in Nairobi. He holds an LLB (First Class) from the University of Essex, studied public international law at Stockholm University, and is Project Lead of ATLAS, a continental symposium on AI governance and agentic law. He previously worked with UNCTAD in Geneva on trade logistics. He is currently selected for the ALX Ventures Founder Academy and Accelerator Programme.</p>
@@ -732,21 +895,21 @@ def build_about() -> str:
     <div class="wrap narrow">
       <p class="eyebrow">Honest stage</p>
       <h2 class="section-title">What is true today.</h2>
-      <p>nxus is an early-stage venture with a working demonstrator. The current demonstrator uses illustrative product profiles and sourced regional indicators. Product-level measurement, assessment scoring, environmental valuation and QR-linked identity are in development or designed, not yet available as products. There are no customers, pilots or partners yet; the first coffee pilot is what the next phase is for.</p>
+      <p>nxus is an early-stage venture with a working demonstrator. The current demonstrator uses illustrative product profiles and sourced regional indicators. Product-level measurement, assessment scoring, environmental valuation and QR-linked identity are in development or designed, not yet available as products. There are no customers, pilots or partners yet, no Kenyan legal entity, data-controller registration or data-protection impact assessment, and no cooperative data agreement. The first Kenyan coffee pilot is what the next phase is for.</p>
       <p>Nothing on this site is a certification, an audit, a guarantee of environmental performance, or financial advice.</p>
     </div>
   </section>
 """
-    return page("About — nxus", "About nxus: open economic intelligence infrastructure, the larger economic proposition, the founder, and the honest current stage.", "about", body)
+    return page("About — nxus", "About nxus: a Nairobi-based venture building open economic intelligence infrastructure for East Africa, rooted in Kenyan coffee and EAC/AfCFTA realities; the larger proposition, the founder and the honest stage.", "about", body)
 
 
 def build_valuation() -> str:
     body = f"""
   <header class="page-head">
     <div class="wrap">
-      <p class="eyebrow">Valuation · Layer 3 of the platform</p>
+      <p class="eyebrow">Valuation · Layer 3 · research prototype</p>
       <h1>What a resource limit is worth — and what that does not mean.</h1>
-      <p class="lede">nxus Valuation connects environmental and productive measurement to economic analysis. Its current prototype is a synthetic shadow-price simulator; product-level environmental cost and resource-adjusted valuation are in development.</p>
+      <p class="lede">nxus Valuation connects environmental and productive measurement to economic analysis. Its current prototype is a synthetic shadow-price simulator; product-level environmental cost and resource-adjusted valuation are in development. It is a research prototype: no product has been valued, and it is not used in the first Kenyan coffee pilot until a real product has been valued with partners. We do not assume a European market structure, currency or payment system.</p>
     </div>
   </header>
 
@@ -767,6 +930,7 @@ def build_valuation() -> str:
       <p>The public simulator runs a small one-period scenario with two digital-service activities, an energy limit (300 kWh) and a water limit (180 L). It finds an optimum of 100 basic-service units and 20 high-compute units (1,360 MVU), with energy binding at 3.6 MVU per kWh and water carrying headroom (0 MVU per litre). It then applies two declared allocation rules (80/20 and 50/50) to the same total. MVU is a modelled comparison unit for the example, not money.</p>
       <p><a class="btn" href="app/">Open the synthetic simulator</a> <a class="btn btn--ghost" href="https://github.com/KiruthuR/nxus/blob/main/docs/02-model.md" rel="noopener noreferrer">Read the model documentation</a></p>
       <p class="small">The simulator and its data are synthetic and clearly labelled. The model has been tested against brute-force optimisation on 200 random problems and remains available as open-source code.</p>
+      <p class="callout"><strong>Where the 1,360 MVU comes from.</strong> The energy limit accounts for 3.6 MVU/kWh × 300 kWh = 1,080 MVU. The remaining 280 MVU is rent created by the 100-unit cap on basic service that we invented (2.8 MVU per unit × 100). Water contributes 0 because it is not binding. About a fifth of the modelled value is therefore an artefact of a modelling choice. That is exactly the kind of assumption any real environmental valuation must expose.</p>
     </div>
   </section>
 
@@ -780,7 +944,7 @@ def build_valuation() -> str:
         <li><strong>Resource-adjusted valuation</strong> — exploring how a product's assessment could reflect the scarcity or condition of the resources on which it depends.</li>
         <li><strong>Distributional analysis</strong> — showing who benefits and who bears cost under alternative valuation and allocation assumptions.</li>
       </ul>
-      <p>These require product-level and producer-level data, partner validation and sensitivity testing. They are not yet applied to any real product. The first tests will feed into the assessment layer and the QR-linked product identity.</p>
+      <p>These require product-level and producer-level data, partner validation and sensitivity testing. They are not yet applied to any real product. The first tests will feed into the assessment layer and the product identity. In East Africa, any valuation would be tested against cooperative governance, local finance, county and public data and local currency — not an assumed European market. No currency, token or payment rail is proposed.</p>
       <p><a class="btn btn--ghost" href="platform.html">See the whole architecture</a></p>
     </div>
   </section>
@@ -813,12 +977,14 @@ def build_valuation() -> str:
         <li>No product has been valued; the simulator is synthetic.</li>
         <li>No real users, customers or partners have validated the method.</li>
         <li>No valuation is used to score or rank products in the current demonstrator.</li>
+        <li>Valuation is not part of the first Kenyan coffee pilot. The pilot is an evidence and assessment pilot; valuation returns when there is real product data, an East African institutional test and an independent review of the method.</li>
+        <li>No entitlement is valued, and no model output is a promise of payment.</li>
       </ul>
       <p style="margin-top:1.2rem"><a class="btn btn--ghost" href="methodology.html">Read the methodology</a> <a class="btn btn--ghost" href="contact.html">Discuss a pilot</a></p>
     </div>
   </section>
 """
-    return page("Valuation — nxus", "nxus Valuation: shadow pricing and resource valuation, with the synthetic simulator, in-development environmental cost estimation, and clear distinctions between market price, environmental cost, modelled value and shadow price.", "valuation", body)
+    return page("Valuation — nxus", "nxus Valuation (research prototype): shadow pricing and resource valuation, tested against East African institutional realities; synthetic simulator; environmental cost estimation in development; clear distinctions between price, cost, modelled value and shadow price.", "valuation", body)
 
 
 def build_contact() -> str:
@@ -827,7 +993,7 @@ def build_contact() -> str:
     <div class="wrap">
       <p class="eyebrow">Contact and pilots</p>
       <h1>Start a pilot or a conversation.</h1>
-      <p class="lede">We are looking for our first coffee pilot — an exporter, cooperative, roaster or importer willing to test a focused 90-day assessment on one product line and one region. We also welcome producers, researchers, data partners and funders who want to help shape the work.</p>
+      <p class="lede">We are looking for a Kenyan coffee cooperative or exporter for the first 90-day pilot, a Kenyan buyer or lender to use the evidence, and five Kenyan cooperatives willing to test the entitlement draft. We welcome EAC data, verification, legal and data-protection partners, researchers and funders.</p>
     </div>
   </header>
 
@@ -836,18 +1002,23 @@ def build_contact() -> str:
       <div class="grid-2">
         <div class="panel">
           <h3>Commercial pilots</h3>
-          <p>Exporters, processors, cooperatives, brands, manufacturers, retailers, importers, lenders or insurers. Tell us the product line, the region and the decision you need to make.</p>
+          <p>Kenyan and East African exporters, processors, cooperatives, buyers, lenders and insurers. Tell us the product line, the region and the decision you need to make. EU-bound buyers are one segment; we do not assume EU law.</p>
           <p><a href="mailto:mrkiruthu@gmail.com?subject=nxus%20pilot%20enquiry">Email a pilot enquiry</a></p>
         </div>
         <div class="panel">
           <h3>Data and research partners</h3>
-          <p>Remote sensing, soil science, verification bodies, coffee associations, trade or development organisations, and academic researchers. We are particularly interested in East African coffee supply chains.</p>
+          <p>Kenyan/EAC cooperatives and coffee institutions, remote sensing, soil science, independent verification, legal and data-protection advisers, trade and development organisations and academic researchers. We are particularly interested in Kenyan coffee and EAC interoperability.</p>
           <p><a href="mailto:mrkiruthu@gmail.com?subject=nxus%20research%20or%20data%20partnership">Email a research or data enquiry</a></p>
         </div>
         <div class="panel">
           <h3>Producers and cooperatives</h3>
-          <p>If you want to understand how your production and ecological conditions could be represented, and what rights you would retain over your data, write to us. Producers are not charged for access to their own data.</p>
+          <p>Kenyan and East African producers and cooperatives: if you want to understand how your production and ecological conditions could be represented, and what rights you would retain over your data, write to us. Producers are not charged for access to their own data.</p>
           <p><a href="mailto:mrkiruthu@gmail.com?subject=nxus%20producer%20enquiry">Email a producer enquiry</a></p>
+        </div>
+        <div class="panel">
+          <h3>Challenge an assessment or a claim</h3>
+          <p>If you dispute something nxus has published, use the published contestability route: tell us the record, the statement and why. We acknowledge within five working days.</p>
+          <p><a href="mailto:mrkiruthu@gmail.com?subject=Contestability%20request">Email a contestability request</a> · <a href="governance.html">Read the route</a></p>
         </div>
         <div class="panel">
           <h3>General</h3>
@@ -889,6 +1060,8 @@ def build_contact() -> str:
               <option value="Due-diligence evidence">Due-diligence evidence</option>
               <option value="QR-linked product identity">QR-linked product identity</option>
               <option value="Research or data partnership">Research or data partnership</option>
+              <option value="Producer entitlement consultation">Producer entitlement consultation</option>
+              <option value="EAC/AfCFTA or public-institution partnership">EAC/AfCFTA or public-institution partnership</option>
               <option value="General conversation">General conversation</option>
             </select>
           </div>
@@ -896,7 +1069,7 @@ def build_contact() -> str:
           <div class="field"><label for="enq-region">Region / origin</label><input type="text" id="enq-region" name="region"></div>
           <div class="field"><label for="enq-decision">The decision you are trying to make</label><textarea id="enq-decision" name="decision"></textarea></div>
         </fieldset>
-        <p class="small">Please do not include personal or commercially confidential information in this form. A pilot engagement would start with a mutual NDA and data agreement.</p>
+        <p class="small">Please do not include personal or commercially confidential information in this form. Before a paid pilot begins we will confirm the contracting entity, a mutual NDA, Kenyan data-protection terms and a data agreement. No producer entitlement exists yet; the draft is on the <a href="governance.html">rights and governance page</a>.</p>
         <button type="submit" class="btn">Build my message</button>
         <p class="form-status" role="status" aria-live="polite"></p>
         <div class="form-result" hidden>
@@ -908,7 +1081,7 @@ def build_contact() -> str:
     </div>
   </section>
 """
-    return page("Contact and pilots — nxus", "Contact nxus for a coffee pilot, product assessment, research or data partnership, or a producer enquiry.", "contact", body)
+    return page("Contact and pilots — nxus", "Contact nxus about a Kenyan coffee pilot, a Kenyan buyer or lender, the producer entitlement consultation, or EAC data, verification, legal and research partnerships.", "contact", body)
 
 
 DECK_SHOTS = {
@@ -921,73 +1094,82 @@ DECK_SHOTS = {
 
 def build_deck() -> str:
     slides = [
-        ("", "What if the price of a product reflected what it actually takes to produce it?", "nxus is building open economic intelligence infrastructure for the value behind every product.", "Illustrative demonstrator · sourced public indicators · assessment and valuation in development · nxus, Nairobi · nxus-pi.vercel.app"),
-        ("01 · The problem", "A price tells you what you pay. It rarely tells you what production depends on.", [
-            "Producers carry ecological care and land condition that rarely enter the price or the buyer's assessment.",
-            "Brands, manufacturers and retailers face fragmented supplier information, unverifiable claims and rising evidence demands.",
-            "Importers, lenders and insurers see price and delivery, not resource dependencies or ecological exposure.",
-            "The information that does exist is scattered across statistical agencies, models and supplier records, in different scopes, units and years."
-        ], ""),
-        ("02 · Why now", "Product-level environmental evidence is arriving on a schedule.", [
-            "EU deforestation rules: from 30 Dec 2026 medium and large operators placing coffee and other listed commodities on the EU market must meet due-diligence obligations (micro and small: 30 Jun 2027).",
-            "EU Ecodesign for Sustainable Products Regulation: the textile delegated act — carrying textile-specific Digital Product Passport requirements — is planned for adoption in Q4 2027.",
-            "CSRD reporting starts for FY2027 (EU companies with 1,000+ employees and €450m+ turnover); the simplified CSDDD applies from 26 July 2029 to very large companies.",
-            "Digital Product Passport platforms: $0.27bn (2025) projected to $1.8bn by 2030 — about 46% CAGR — while only 4% of surveyed German companies had begun DPP preparation."
-        ], "Sources: European Commission (Access2Markets, 28 Jan 2026; DG GROW, accessed 16 Dec 2026); Covington alert on Directive (EU) 2026/470, 27 Feb 2026; Policy2050 via Research and Markets, Mar 2026."),
-        ("03 · The solution", "nxus connects measurement, assessment, valuation and participation.", [
-            "nxus Data — measure: water, soil, land, energy, practices, origin and supply-chain information, with evidence classes and provenance.",
+        ("", "What if the price of a product reflected what it actually takes to produce it?", "nxus is a Nairobi-based venture building open economic intelligence infrastructure for East African producers and the value behind their products.", "Working draft · 17 Dec 2026 · Kenya first · EAC next · AfCFTA horizon · illustrative demonstrator · assessment, valuation and rights in development · nxus-pi.vercel.app"),
+        ("01 · The problem", "A price tells you what you pay. It rarely tells you what East African production depends on — or who gets a say.", [
+            "Kenya has about 700,000 coffee smallholders; cooperatives and unions aggregate roughly 80% of smallholder volume; smallholders are estimated to receive around 35% of the free-on-board price (SAFIC, 16 Dec 2026).",
+            "Producers repeat data requests for buyers, lenders, certifiers and government — and rarely see, control or challenge the record built about their land.",
+            "Buyers and lenders see price and delivery, not the ecological conditions, data rights or evidence behind the product.",
+            "Data-protection laws, standards and digital systems differ across the EAC; evidence does not travel with the consignment.",
+            "EU rules matter where an East African exporter sells into the EU. They are one market-access requirement for that segment, not the starting point for nxus."
+        ], "Source: Kenya Agri Atlas (SAFIC, Strathmore University), coffee value chain, data as of 16 Dec 2026."),
+        ("02 · Why East Africa, why now", "East Africa is integrating. The evidence systems have not caught up.", [
+            "EAC: 8 Partner States, 331.1m people (2023), US$356bn GDP (2024); Customs Union in force since 2005; Common Market since 2010. Its Digital Transformation and AI Strategies were launched with all eight states in December 2026.",
+            "AfCFTA: 54 African Union member states signed and 50 ratified; more than 1.4bn people and over US$3.4tn of combined GDP once fully implemented; Digital Trade Protocol adopted 2024, Annexes 2025.",
+            "EAC's digital programme identifies fragmented data laws, some localisation requirements, weak enforcement and uneven infrastructure as barriers to cross-border data exchange.",
+            "Kenya's Data Protection Act 2019 and the ODPC's 2026 cross-border guidance set the first legal basis; the EAC has no single data-protection regime.",
+            "EUDR, CSRD and CSDDD are external market-access requirements for specific buyers and very large companies. They do not define the platform."
+        ], "Sources: EAC Quick Facts, Customs Union and Common Market; EAC Digital Transformation and AI Strategies (8 Dec 2026); EAC EARDIP Data Governance; AfCFTA Factsheet 2026; Kenya DPA 2019 and ODPC guidance 2026; European Commission EUDR page (accessed 17 Dec 2026)."),
+        ("03 · The solution", "Four layers, rights and governance across all of them — built in Nairobi.", [
+            "nxus Data — measure: water, soil, land, energy, practices, origin and supply-chain information, with evidence classes and provenance; national and county data, remote sensing, cooperative records.",
             "nxus Assessment — evaluate: product and producer profiles, dimension-specific scoring, benchmarking, confidence and transparent methods.",
-            "nxus Valuation — value: environmental cost, scarcity signals, shadow prices and resource-adjusted valuation, with assumptions exposed.",
-            "nxus Exchange — participate: allocation, producer participation, ownership and governance of methods and data."
+            "nxus Valuation — value: a research prototype; no product has been valued; environmental cost and resource-adjusted valuation remain in development.",
+            "nxus Exchange — rights, allocation, producer participation, ownership and governance; a draft producer entitlement and a published contestability route.",
+            "Across all four: governance, assurance, attribution, uncertainty and country-specific data protection. Kenya first; the EAC next; AfCFTA as the horizon."
         ], ""),
-        ("04 · The product", "From a consumer scan to a commercial decision.", [
-            "Today: a working demonstrator with three illustrative product profiles, four resource dimensions, 16 observations (13 sourced from the World Bank and ISRIC SoilGrids), evidence badges, provenance and a comparison that refuses invalid comparisons.",
-            "Concept: a QR-linked nxus product identity — scan a label and see origin, evidence, assessment context, valuations where supported, and what is unknown.",
-            "Planned: product-level measurement, assessment scoring, environmental cost estimation and QR identity with pilot partners.",
-            "The label is an access point to evidence and assessment, not a certification or a score without its working."
-        ], "Current demonstrator: nxus-pi.vercel.app/explore"),
-        ("05 · Market", "Start where the deadline is: East African coffee entering the EU.", [
-            "Ethiopia exported a record $3bn of coffee in FY2025/26, supporting more than four million smallholder farmers; ~one-third of export earnings.",
-            "TAM scenario: global DPP-inclusive compliance technology $0.7–1.2bn (2025); agricultural and textile product intelligence scenario $140–360m (assumption-based).",
-            "SAM scenario: East African export-facing coffee supply chain and EU buyers, 500–1,050 eligible organisations at $12k–$35k ACV = $6–37m (assumptions to validate).",
-            "SOM (base, 3 years): 20–30 paying customers, ~$0.4–0.7m ARR — roughly 2–5% of the SAM scenario. All market figures are planning hypotheses, not achieved revenue."
-        ], "Sources: ENA via AllAfrica, 3 Jul 2026; UCDA Dec 2025; Policy2050/Research and Markets, Mar 2026. Full assumptions in the market research report."),
-        ("06 · Business model", "Commercial buyers pay for intelligence; consumers and producers do not pay for access.", [
-            "Pilot hypothesis: fixed-fee 90-day pilot, $8k–$15k, one product line and region; evidence dossier, product dossier, QR concept, review.",
-            "Supplier programme hypothesis: $6k–$12k per year for up to 10 suppliers, or $1.5k–$2.5k per product assessment.",
-            "Enterprise hypothesis: $40k–$120k per year plus onboarding, for category/region assessment, integrations and reporting.",
-            "Producers are not charged for access to their own data. Consumers use the QR experience free. Prices are hypotheses to test in the first pilots — no rate card is published."
+        ("04 · The product", "From a producer's record to a buyer's decision.", [
+            "Today: a working demonstrator with three illustrative product profiles, four resource dimensions, 16 observations (13 sourced), evidence badges, provenance, gaps and a comparison that refuses invalid comparisons.",
+            "First pilot (recruiting): one Kenyan coffee cooperative or exporter, one product line, with a Kenyan buyer or lender; mobile-first through USSD/SMS, cooperative office or field agent; QR later.",
+            "Where the buyer is EU-bound: add the buyer's EUDR fields (plot or plot-group geolocation, land-use change, legality, chain of custody) and independent verification. Not imposed for domestic or regional buyers.",
+            "Rights: a draft producer-first, non-transferable entitlement for verified data contribution, tested with five Kenyan cooperatives; a published route to challenge any record.",
+            "Day 90: evidence file, production-context assessment, concept product page, written statement of limits, challenge route and a review of what changed.",
+            "The label is an access point to evidence and assessment, not a certification. nxus does not verify, certify or issue due-diligence statements."
+        ], "Current demonstrator: nxus-pi.vercel.app/explore · rights draft: nxus-pi.vercel.app/governance · East Africa context: docs/east-africa-context.md"),
+        ("05 · Market", "Kenya first. The EAC next. AfCFTA as the long horizon.", [
+            "Kenya coffee: about 700,000 smallholders; smallholders estimated at around 35% of the free-on-board price; cooperatives and unions aggregate roughly 80% of volume (SAFIC).",
+            "EAC: 8 states, 331.1m people and US$356bn GDP (2024); Customs Union since 2005 and Common Market since 2010. AfCFTA: 54 signatories, 50 ratifications, more than 1.4bn people and over US$3.4tn of combined GDP once fully implemented.",
+            "SAM scenario: 500–1,050 East African producer-side organisations and buyers/lenders at $12k–$35k ACV = $6–37m (assumptions to validate).",
+            "SOM (base, 3 years): 20–30 paying customers, ~$0.4–0.7m ARR — roughly 2–5% of the SAM scenario. All figures are hypotheses.",
+            "TAM: not estimated. No reliable published measure exists for this category in East Africa; we do not import a European market estimate."
+        ], "Sources: SAFIC, 16 Dec 2026; EAC Quick Facts, Customs Union, Common Market; AfCFTA Factsheet 2026. TAM gap and bottom-up assumptions are in docs/market-and-competition.md; East Africa context in docs/east-africa-context.md."),
+        ("06 · Business model", "Who pays in East Africa.", [
+            "Consumers do not pay for the product record. Producers are not charged for access to their own data; participation is not conditional on surrendering data rights.",
+            "First likely payers: Kenyan exporters, processors and buyers; lenders and insurers using the evidence. A cooperative may need a buyer or lender to co-fund a pilot.",
+            "Pilot hypothesis: fixed-fee 90-day engagement, $8k–$15k, one product line and region; evidence file, production-context assessment, concept product page, review. Prices are hypotheses; no rate card is published.",
+            "Supplier programme hypothesis: $6k–$12k per year for up to 10 suppliers/products; enterprise hypothesis: $40k–$120k per year plus onboarding for larger buyers or lenders.",
+            "EU buyers are one segment, not the base case. Independent verification of EU-bound facts is a cost of delivery. Payment in local currency through licensed channels; no payment rail built."
         ], ""),
-        ("07 · Go to market", "One category, one region, one decision.", [
-            "Initial category: coffee — Ethiopia, Kenya and Uganda export chains plus their EU buyers, roasters and importers.",
-            "Initial buyer: export-facing exporters, processors and cooperatives needing due-diligence evidence, and the EU buyers who require it.",
-            "Pilot: 90 days; scope, evidence, assessment, prototype page, review of whether the evidence changed a decision.",
-            "Channels to test: coffee associations and boards, specialty coffee networks, trade events, the ALX network, direct outreach. No partnerships exist yet; pipeline categories to research are listed in the business plan."
+        ("07 · Go to market", "One Kenyan cooperative, one product line, one decision.", [
+            "Initial category: Kenyan coffee; expansion within the EAC (Uganda, Rwanda, Tanzania and other Partner States) follows country-specific legal and data agreements. Ethiopia is a separate East African market (not EAC) for later.",
+            "Initial buyer: a Kenyan exporter, processor or cooperative — with a Kenyan buyer or lender using the evidence. EU buyers only where they are the buyer.",
+            "Pilot: 90 days; evidence, production-context assessment, concept product page, review of whether the evidence changed a decision.",
+            "Channels to test: Coffee Board/AFA, county governments, KCCE and county cooperative unions, Nairobi Coffee Exchange, Coffee Research Institute, SACCOs and banks, EAC/AfCFTA institutions, specialty networks, the ALX network.",
+            "No partnerships exist yet. Community consent, cooperative agreement and local presence are part of the pilot design."
         ], ""),
-        ("08 · Competition and moat", "Adjacent tools are strong; few connect origin evidence, assessment, valuation and participation.", [
-            "Supplier ratings and ESG platforms (EcoVadis, Watershed) — strong enterprise workflows; less product-level ecological depth or origin valuation.",
-            "Supply-chain assessment and traceability (Worldly, TrusTrace) — strong in apparel and consumer goods; limited valuation or producer governance.",
+        ("08 · Competition and moat", "Adjacent and direct tools are strong; our difference is producer rights and East African evidence.", [
+            "Supplier ratings and ESG platforms (EcoVadis, Watershed) — strong enterprise workflows; less product-level ecological depth or origin rights.",
+            "Supply-chain assessment and traceability (Worldly, TrusTrace) and EUDR-focused platforms (Satelligence, Meridia, Koltiva, Farmforce) — closer to the compliance job; partner or start from their data fields, do not claim to replace them.",
             "LCA and product sustainability (Sphera, HowGood) — strong methodology or food product data; less East African origin infrastructure.",
-            "DPP platforms (e.g. Circularise, Kezzler) — strong passport technology; not assessment, valuation or producer participation.",
-            "nxus differentiation to test: integrated measure → assess → value → participate, rooted in East African supply chains and open methods. Existing assets are a prototype and model; a moat must be earned through data, relationships, methodology credibility and integrations."
-        ], "Competitor assessment from public company materials, accessed 16 Dec 2026; not independently verified. See docs/market-and-competition.md."),
+            "Data cooperatives and trusts — the closest conceptual neighbour for the entitlement; no product-level assessment layer.",
+            "nxus differentiation to test: evidence-status discipline, producer rights and contestability, and added resource assessment rooted in Kenyan/EAC institutions and open methods. The rights design, not public data, is the distinctive bet; a moat must still be earned through producer trust, method credibility and integrations."
+        ], "Competitor assessment from public company materials accessed 16–17 Dec 2026; not independently verified. Local Kenyan/EAC competitors and partners still to map. See docs/market-and-competition.md."),
         ("09 · Traction and milestones", "What exists today — and what does not.", [
-            "Working public demonstrator: three illustrative product profiles, four dimensions, 16 observations (13 sourced public regional indicators, one reported claim, two explicit gaps), comparison and feedback.",
+            "Working public demonstrator: three illustrative product profiles, four dimensions, 16 observations (13 sourced, one reported, two gaps), comparison and feedback.",
             "Open repository: data, generator, evidence and comparability tests, and a tested synthetic shadow-price simulator and value model.",
-            "Pitch deck, methodology and a documented Valuation layer.",
+            "Pitch deck, methodology, a research-prototype valuation layer, a draft producer entitlement and a published contestability route.",
+            "East Africa context and legal analysis published (17 Dec 2026); independent external review received (17 Dec 2026).",
             "Selected — ALX Ventures Founder Academy and Accelerator Programme.",
-            "Not yet: users, customers, pilots, partnerships, revenue, product-level measurements or assessed scores."
+            "Not yet: users, customers, cooperatives, pilots, partnerships, revenue, product-level evidence, verified EUDR evidence, an offered entitlement, a Kenyan entity, data-controller registration, a DPIA, or assessed scores."
         ], ""),
-        ("10 · The next twelve months", "June 2027 – May 2028.", [
-            "Q1: foundation — architecture, measurement/evidence framework, coffee and customer selection, customer discovery, data partners, public methodology.",
-            "Q2: assessment product — product and producer data structures, assessment interface, first QR-linked product experience, pricing and buyer tests.",
-            "Q3: valuation — integrate assessment with the value model, environmental cost methods, sensitivity testing, participatory review, secure a paid pilot.",
-            "Q4: demonstrate — integrated prototype with real data where consented, open methods and evaluation, commercial plan, post-Fellowship funding strategy."
-        ], "Full plan with objectives, deliverables, dependencies, measures, risks and decision gates in the business plan."),
-        ("11 · The larger ambition", "Prices that reflect what production depends on — and systems that share the value more fairly.", [
-            "Make ecological and productive conditions visible, measurable, comparable and economically consequential.",
-            "Give the people who create that value a meaningful role in shaping the metrics, valuation methods and allocation rules.",
-            "Build open infrastructure others can use, examine and contest.",
+        ("10 · The next twelve months", "June 2027 – May 2028: Kenya first, then the EAC.", [
+            "Q1: Kenya customer discovery (20 interviews); Kenyan entity, ODPC registration, DPIA and legal review; entitlement draft tested with five Kenyan cooperatives; data and verification partners; EU-bound evidence scope only where a buyer needs it.",
+            "Q2: one Kenyan cooperative/exporter pilot; mobile-first (USSD/SMS, cooperative/field agent) and QR concept; production-context assessment; buyer/lender tests; pricing tests.",
+            "Q3: independent verification of EU-bound facts; attribution and contestability; valuation research; secure a paid pilot.",
+            "Q4: integrated prototype with consented data; open methods and evaluation; EAC expansion plan; commercial model; post-Fellowship funding strategy."
+        ], "Full plan with objectives, deliverables, dependencies, measures, risks and gates in the business plan; East Africa context and legal gaps in docs/east-africa-context.md."),
+        ("11 · The larger ambition", "A price that reflects what East African production depends on — and systems where producers share in the value.", [
+            "Make ecological and productive conditions visible, measurable, comparable, contestable and economically consequential in East Africa.",
+            "Give the people who create that value a recognised, non-transferable entitlement and a real voice in the metrics, valuation methods and allocation rules.",
+            "Build open infrastructure that interoperates across national systems — EAC, AfCFTA and beyond — without assuming one legal regime or one currency.",
             "nxus is not merely studying the relationship between ecology and economics. It is building the infrastructure to connect them."
         ], "Contact: mrkiruthu@gmail.com · nxus-pi.vercel.app · github.com/KiruthuR/nxus · Nairobi, Kenya"),
     ]
@@ -1010,19 +1192,120 @@ def build_deck() -> str:
         parts.append(
             f'<section class="{cls}" aria-label="Slide {i+1}">\n  <p class="slide__num">{html.escape(num)}</p>\n  <h2>{html.escape(title)}</h2>\n  {body_html}\n  {meta_html}\n  {shots_html}\n</section>'
         )
-    body = "  <div class=\"deck\">\n" + "\n".join(parts) + "\n  </div>\n" + """
+    body = "  <div class=\"wrap narrow\" style=\"padding-top:1.2rem\">\n    <p class=\"callout\"><strong>Pitch material.</strong> This is a working deck for partners and investors. Market figures, prices and revenue-related statements are hypotheses for discussion, not forecasts, offers or a rate card. Current capability is the demonstrator and the first pilot described on the platform page.</p>\n  </div>\n  <div class=\"deck\">\n" + "\n".join(parts) + "\n  </div>\n" + """
   <section class="section">
     <div class="wrap narrow">
       <p class="eyebrow">Appendix</p>
       <h2 class="section-title">Founder, sources and assumptions.</h2>
       <p><strong>Founder.</strong> Ryan Kiruthu, Nairobi. LLB (First Class), University of Essex; public international law, Stockholm University; Project Lead, ATLAS (AI governance and agentic law); formerly UNCTAD Geneva (trade logistics). Selected for the ALX Ventures Founder Academy and Accelerator Programme.</p>
-      <p><strong>Sources.</strong> European Commission Access2Markets (EUDR, 28 Jan 2026); European Commission DG GROW (textile DPP, accessed 16 Dec 2026); Covington &amp; Burling on Directive (EU) 2026/470 (27 Feb 2026); Policy2050 via Research and Markets (DPP platforms, Mar 2026); Ethiopian News Agency via AllAfrica (3 Jul 2026); UCDA (Dec 2025); EcoVadis pricing page (accessed 16 Dec 2026). Full register: <code>docs/market-and-competition.md</code>.</p>
-      <p><strong>Assumptions.</strong> TAM/SAM/SOM, pricing and the 12-month plan are hypotheses to validate in the first pilot; no revenue, users or partnerships exist. Financial scenarios are held in the internal business plan and are not published on this site.</p>
+      <p><strong>Sources.</strong> EAC Quick Facts, Customs Union and Common Market; EAC Digital Transformation and AI Strategies (8 Dec 2026); EAC EARDIP, Data Governance in East Africa; EAC Multidimensional Poverty Index (10 Dec 2026); AfCFTA Secretariat Factsheet 2026; Kenya Agri Atlas (SAFIC, Strathmore University), coffee value chain, data as of 16 Dec 2026; Kenya Data Protection Act 2019 and ODPC Data Without Borders (Jan 2026) and Guidance Notes for Cross-border Data Transfers (2026); AU Data Policy Framework (Feb 2022); PAPSS coverage (Nov 2026); European Commission Access2Markets (EUDR, 28 Jan 2026) and EUDR page (accessed 17 Dec 2026); Covington &amp; Burling on Directive (EU) 2026/470 (27 Feb 2026). Full register: <code>docs/east-africa-context.md</code> and <code>docs/market-and-competition.md</code>.</p>
+      <p><strong>Review.</strong> An independent review received on 17 December 2026 is being addressed: producer rights, EUDR evidence scope, attribution, assurance and contestability. It is a review, not an endorsement. See <a href="governance.html">rights and governance</a>. The 17 December East Africa instruction is reflected throughout: Kenya first, the EAC next, AfCFTA as the horizon; EU law only where a specific connection exists.</p>
+      <p><strong>Assumptions.</strong> TAM is deliberately not estimated: there is no reliable published measure for this category in East Africa, and we do not import a European estimate. SAM/SOM and pricing are planning hypotheses to validate in the first Kenyan pilot; no revenue, users or partnerships exist. Market and pricing statements are included in this deck for discussion only. Financial scenarios are held in the internal business plan and are not published on this site.</p>
       <p><a class="btn btn--ghost" href="platform.html">Platform</a> <a class="btn btn--ghost" href="for-business.html">For business</a> <a class="btn btn--ghost" href="contact.html">Contact</a></p>
     </div>
   </section>
 """
-    return page("Pitch deck — nxus", "nxus business pitch deck: the problem, why now, the platform, the product, market, business model, go-to-market, competition, traction, 12-month plan and ambition.", "", body)
+    return page("Pitch deck — nxus", "nxus business pitch deck, East Africa first: the Kenyan/EAC problem, the platform, the product, market, business model, go-to-market, competition, traction, 12-month plan and ambition. EU rules only where a buyer requires them.", "", body)
+
+
+def build_governance() -> str:
+    body = """
+  <header class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Rights and governance</p>
+      <h1>The evidence is not the whole proposition. Who gets a say is the rest of it.</h1>
+      <p class="lede">nxus is testing a producer-first entitlement and a published route to contest what we publish. It is designed for Kenyan and East African producers first. This page is a draft for consultation. No entitlement is offered today; nothing here is equity, a security, a token or a promise of payment.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">Why this matters</p>
+      <h2 class="section-title">Information without rights recreates the imbalance it describes.</h2>
+      <p>Producers and cooperatives carry the work of collecting and consenting to data. If the return is a buyer-side report they never see and rules they cannot challenge, nxus would be another intermediary. The bet that makes nxus different from a traceability or sustainability-data vendor is to make evidence and voice part of the same design: data contributed on stated terms, a record producers can see, and a real way to contest what is said about their land.</p>
+    </div>
+  </section>
+
+  <section class="section section--tint">
+    <div class="wrap narrow">
+      <p class="eyebrow">The proposal, for consultation</p>
+      <h2 class="section-title">A producer-first, non-transferable, contract-based entitlement.</h2>
+      <p class="small">Candidate design, December 2026. Not yet offered. It will be tested with Kenyan cooperatives and reviewed under Kenyan law (and the law of any other jurisdiction where data or holders are located) before any version is used.</p>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Question</th><th scope="col">Candidate answer</th></tr></thead>
+          <tbody>
+            <tr><td>Who could hold it?</td><td>A producer or cooperative that contributes verified data under a published data agreement. Not a consumer; not a buyer.</td></tr>
+            <tr><td>What creates it?</td><td>The acceptance of a data contribution under that agreement. Not a scan, a purchase, or the mere fact of being a supplier.</td></tr>
+            <tr><td>What can the holder do?</td><td>See and contest the record; take part in method review; receive a data-contribution credit against fees or benefits. The exact powers are still being specified.</td></tr>
+            <tr><td>What would nxus owe?</td><td>To keep the record, operate the dispute route, include holders in method changes, and honour any credit. A right with no funded obligation would be a promise, not an entitlement.</td></tr>
+            <tr><td>Who funds it?</td><td>Commercial users, through the revenue from assessment and platform services. Not producers. The funding is not yet secured.</td></tr>
+            <tr><td>Is it transferable?</td><td>No. It is tied to the holder and the contribution. No token, security, wallet or market is proposed.</td></tr>
+            <tr><td>How is it contested?</td><td>Through the published contestability route below, with a named reviewer and a written outcome.</td></tr>
+            <tr><td>What is the legal form?</td><td>To be decided with Kenyan counsel. The candidate design is contract-based and non-transferable; whether it triggers financial, consumer, competition, cooperative or data-protection rules depends on the final terms and jurisdiction. No token, security or wallet is intended.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Two candidate components: a <strong>data-contribution credit</strong> (recognition for verified data supplied, redeemable against fees or benefits) and a <strong>governance voice</strong> (a role in reviewing method changes and a route to challenge an assessment). Both are candidates, not commitments. Consumers are not part of this design; the consumer QR experience remains free and no consumer entitlement is being pursued now.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">Contestability</p>
+      <h2 class="section-title">How to challenge anything we publish.</h2>
+      <p>This route applies to every evidence record or assessment nxus publishes. No assessment has been issued yet; the route is published now so the commitment exists before the first claim.</p>
+      <ol class="tick-list">
+        <li><strong>Ask.</strong> Email us with the page or record, the statement you dispute and why. Use the subject line “Contestability request”.</li>
+        <li><strong>Acknowledge.</strong> We acknowledge within five working days and name the person handling it.</li>
+        <li><strong>Review.</strong> Someone not involved in producing the claim reviews the evidence, method and attribution. Where a technical question needs it, we commission an independent review.</li>
+        <li><strong>Correct or qualify.</strong> We correct, annotate or publish the disagreement, and say which we did and why.</li>
+        <li><strong>Escalate.</strong> If it remains unresolved, we say so and publish the unresolved question. An external dispute route will be named when a partner is in place.</li>
+      </ol>
+      <p><a href="mailto:mrkiruthu@gmail.com?subject=Contestability%20request">Email a contestability request</a></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">The legal starting point</p>
+      <h2 class="section-title">Kenyan law and the EAC, not the GDPR by default.</h2>
+      <p>For a Kenyan producer's personal data, the starting point is the Data Protection Act, 2019 and the ODPC's guidance, including the conditions for transfers out of Kenya and the requirement that personal data for strategic state interests be domiciled in Kenya. Across the EAC, laws differ, some states impose localisation and enforcement capacity is uneven. We will use country-specific data agreements, transfer mechanisms, data minimisation and local counsel. The AU Data Policy Framework and the Malabo Convention offer principles; national law creates the duties. EU rules such as the GDPR apply only where a specific EU connection exists.</p>
+      <p>The entitlement is a draft contract-based, non-transferable right under Kenyan law. Any transferable, tradable or monetary instrument would raise separate financial-regulation and consumer-law questions, which is one reason the current design avoids transferability. That is a design choice, not a legal conclusion. A Kenyan entity, counsel opinion, data-controller registration, data-protection impact assessment and cooperative data agreement are all required before any paid pilot; none is completed yet.</p>
+      <p class="small">Sources: {src('odpc')} · {src('odpc_x')} · {src('eac_data')} · {src('au_data')} · <a href="https://github.com/KiruthuR/nxus/blob/main/docs/east-africa-context.md" rel="noopener noreferrer">East Africa context and legal analysis</a></p>
+    </div>
+  </section>
+
+  <section class="section section--tint">
+    <div class="wrap">
+      <p class="eyebrow">Across the platform</p>
+      <h2 class="section-title">Governance, assurance, attribution and uncertainty run across every layer.</h2>
+      <div class="grid-4" style="margin-top:1.6rem">
+        <div class="panel"><h3>Governance</h3><p>Scoped consent, producer-visible records, a draft entitlement, a published contestability route and a real dispute process apply across evidence, assessment, valuation and exchange.</p></div>
+        <div class="panel"><h3>Assurance</h3><p>Someone other than nxus must check what matters. Where a buyer is EU-bound, EUDR-related facts in the first pilot will be checked by an independent party. nxus does not certify.</p></div>
+        <div class="panel"><h3>Attribution</h3><p>How much of a field's condition belongs to one batch or producer, rather than history, tenure, climate or inputs? The default is not to attribute historical degradation to the current farmer. The rule must be stated before a claim.</p></div>
+        <div class="panel"><h3>Uncertainty</h3><p>Gaps and confidence are shown, not smoothed away. Missing data is never good or poor performance. Time and discounting remain unresolved and are not used in the current model.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">What this is not</p>
+      <h2 class="section-title">No token, no security, no loyalty point, no consumer promise.</h2>
+      <ul class="clean-list">
+        <li>No entitlement is currently issued, sold, transferable or exchangeable.</li>
+        <li>It is not intended to be equity in a producer, a security, a token, a stablecoin or a payment rail.</li>
+        <li>Consumers do not receive an entitlement. The consumer version is not being pursued now.</li>
+        <li>The legal character depends on the final design and jurisdiction; Kenyan counsel will review it. Nothing here is legal advice or a legal conclusion; EU law is not the default.</li>
+        <li>No currency, token, wallet or settlement system is part of the product or the 12-month plan.</li>
+      </ul>
+      <p>We are looking for <strong>five Kenyan cooperatives</strong> to test this draft with: what would make the entitlement worth having, what would make it risky, and what would have to be true for data contribution to be worth it. The design will then be assessed in the wider EAC, whose data-protection and cooperative rules differ.</p>
+      <p><a class="btn" href="mailto:mrkiruthu@gmail.com?subject=nxus%20entitlement%20consultation">Discuss the entitlement draft</a> <a class="btn btn--ghost" href="platform.html">See the platform</a></p>
+    </div>
+  </section>
+"""
+    return page("Rights and governance — nxus", "nxus's producer entitlement draft and contestability route, designed for Kenyan and East African producers: what we propose, what it is not, and the Kenyan/EAC legal and data-protection starting points.", "governance", body)
 
 
 def build_passport() -> str:
@@ -1031,7 +1314,7 @@ def build_passport() -> str:
     <div class="wrap">
       <p class="eyebrow">Concept preview · product-linked nxus identity</p>
       <h1>What a scan could show.</h1>
-      <p class="lede">This is a concept preview of a QR-linked nxus product identity: the access point a shopper would reach by scanning a label. It is not a live product passport, certification or assessment. The product is illustrative and the regional indicators are sourced, dated public statistics.</p>
+      <p class="lede">This is a concept preview of a product-linked nxus identity. In East Africa the first access channel is mobile: USSD/SMS, a cooperative office or a field agent. A QR code on a label is one later channel for export packaging. The page is not a live product passport, certification or assessment; the product is illustrative and the regional indicators are sourced, dated public statistics. The first real pilot is planned in Kenya.</p>
     </div>
   </header>
 
@@ -1077,7 +1360,7 @@ def build_passport() -> str:
     </div>
   </section>
 """
-    return page("Product identity concept — nxus", "A concept preview of a QR-linked nxus product identity: what a scan could show, what is working today, and what remains in development.", "explore", body)
+    return page("Product identity concept — nxus", "A concept preview of a mobile-first product-linked nxus identity, with QR as one channel: what could be shown, what is working today, and what remains in development.", "explore", body)
 
 
 def main() -> int:
@@ -1090,6 +1373,7 @@ def main() -> int:
         "about.html": build_about,
         "valuation.html": build_valuation,
         "contact.html": build_contact,
+        "governance.html": build_governance,
         "deck.html": build_deck,
     }
     for name, fn in builders.items():

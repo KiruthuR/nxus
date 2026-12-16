@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Valuation — nxus</title>
-  <meta name="description" content="nxus Valuation: shadow pricing and resource valuation, with the synthetic simulator, in-development environmental cost estimation, and clear distinctions between market price, environmental cost, modelled value and shadow price.">
+  <meta name="description" content="nxus Valuation (research prototype): shadow pricing and resource valuation, tested against East African institutional realities; synthetic simulator; environmental cost estimation in development; clear distinctions between price, cost, modelled value and shadow price.">
   <meta name="theme-color" content="#f7f5f0">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Valuation — nxus">
-  <meta property="og:description" content="nxus Valuation: shadow pricing and resource valuation, with the synthetic simulator, in-development environmental cost estimation, and clear distinctions between market price, environmental cost, modelled value and shadow price.">
+  <meta property="og:description" content="nxus Valuation (research prototype): shadow pricing and resource valuation, tested against East African institutional realities; synthetic simulator; environmental cost estimation in development; clear distinctions between price, cost, modelled value and shadow price.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b5e4f'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='21' font-weight='600' fill='%23f7f5f0' text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/tokens.css">
   <link rel="stylesheet" href="assets/lens.css">
@@ -26,7 +26,7 @@
       <a href="explore.html">Explore</a>
       <a href="for-business.html">For business</a>
       <a href="methodology.html">Methodology</a>
-      <a href="valuation.html" aria-current="page">Valuation</a>
+      <a href="governance.html">Rights & governance</a>
       <a href="about.html">About</a>
     </nav>
     <a class="navcta" href="contact.html">Start a pilot</a>
@@ -36,9 +36,9 @@
 
   <header class="page-head">
     <div class="wrap">
-      <p class="eyebrow">Valuation · Layer 3 of the platform</p>
+      <p class="eyebrow">Valuation · Layer 3 · research prototype</p>
       <h1>What a resource limit is worth — and what that does not mean.</h1>
-      <p class="lede">nxus Valuation connects environmental and productive measurement to economic analysis. Its current prototype is a synthetic shadow-price simulator; product-level environmental cost and resource-adjusted valuation are in development.</p>
+      <p class="lede">nxus Valuation connects environmental and productive measurement to economic analysis. Its current prototype is a synthetic shadow-price simulator; product-level environmental cost and resource-adjusted valuation are in development. It is a research prototype: no product has been valued, and it is not used in the first Kenyan coffee pilot until a real product has been valued with partners. We do not assume a European market structure, currency or payment system.</p>
     </div>
   </header>
 
@@ -59,6 +59,7 @@
       <p>The public simulator runs a small one-period scenario with two digital-service activities, an energy limit (300 kWh) and a water limit (180 L). It finds an optimum of 100 basic-service units and 20 high-compute units (1,360 MVU), with energy binding at 3.6 MVU per kWh and water carrying headroom (0 MVU per litre). It then applies two declared allocation rules (80/20 and 50/50) to the same total. MVU is a modelled comparison unit for the example, not money.</p>
       <p><a class="btn" href="app/">Open the synthetic simulator</a> <a class="btn btn--ghost" href="https://github.com/KiruthuR/nxus/blob/main/docs/02-model.md" rel="noopener noreferrer">Read the model documentation</a></p>
       <p class="small">The simulator and its data are synthetic and clearly labelled. The model has been tested against brute-force optimisation on 200 random problems and remains available as open-source code.</p>
+      <p class="callout"><strong>Where the 1,360 MVU comes from.</strong> The energy limit accounts for 3.6 MVU/kWh × 300 kWh = 1,080 MVU. The remaining 280 MVU is rent created by the 100-unit cap on basic service that we invented (2.8 MVU per unit × 100). Water contributes 0 because it is not binding. About a fifth of the modelled value is therefore an artefact of a modelling choice. That is exactly the kind of assumption any real environmental valuation must expose.</p>
     </div>
   </section>
 
@@ -72,7 +73,7 @@
         <li><strong>Resource-adjusted valuation</strong> — exploring how a product's assessment could reflect the scarcity or condition of the resources on which it depends.</li>
         <li><strong>Distributional analysis</strong> — showing who benefits and who bears cost under alternative valuation and allocation assumptions.</li>
       </ul>
-      <p>These require product-level and producer-level data, partner validation and sensitivity testing. They are not yet applied to any real product. The first tests will feed into the assessment layer and the QR-linked product identity.</p>
+      <p>These require product-level and producer-level data, partner validation and sensitivity testing. They are not yet applied to any real product. The first tests will feed into the assessment layer and the product identity. In East Africa, any valuation would be tested against cooperative governance, local finance, county and public data and local currency — not an assumed European market. No currency, token or payment rail is proposed.</p>
       <p><a class="btn btn--ghost" href="platform.html">See the whole architecture</a></p>
     </div>
   </section>
@@ -105,6 +106,8 @@
         <li>No product has been valued; the simulator is synthetic.</li>
         <li>No real users, customers or partners have validated the method.</li>
         <li>No valuation is used to score or rank products in the current demonstrator.</li>
+        <li>Valuation is not part of the first Kenyan coffee pilot. The pilot is an evidence and assessment pilot; valuation returns when there is real product data, an East African institutional test and an independent review of the method.</li>
+        <li>No entitlement is valued, and no model output is a promise of payment.</li>
       </ul>
       <p style="margin-top:1.2rem"><a class="btn btn--ghost" href="methodology.html">Read the methodology</a> <a class="btn btn--ghost" href="contact.html">Discuss a pilot</a></p>
     </div>
@@ -115,7 +118,7 @@
     <div class="footer__brand">
       <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus <span class="brand__sub">open economic intelligence</span></a>
       <p>Open economic intelligence for the value behind every product.</p>
-      <p class="footer__status">Current demonstrator: evidence and comparison. Product-level assessment, valuation and QR-linked identity are in development.</p>
+      <p class="footer__status">Current demonstrator: evidence and comparison. Product-level assessment, valuation, producer rights and QR-linked identity are in development or proposed.</p>
     </div>
     <div class="footer__col">
       <h2>Platform</h2>
@@ -123,8 +126,9 @@
         <li><a href="platform.html">Platform overview</a></li>
         <li><a href="explore.html">Explore the demonstrator</a></li>
         <li><a href="compare.html">Compare evidence</a></li>
-        <li><a href="valuation.html">Valuation</a></li>
+        <li><a href="valuation.html">Valuation (research prototype)</a></li>
         <li><a href="methodology.html">Methodology</a></li>
+        <li><a href="governance.html">Rights &amp; governance</a></li>
       </ul>
     </div>
     <div class="footer__col">
@@ -148,7 +152,7 @@
   </div>
   <div class="wrap footer__bottom">
     <p>© 2026 nxus. Code MIT; documentation and data CC BY 4.0. No external fonts, trackers or third-party scripts.</p>
-    <p>Current demonstrator: illustrative product profiles and sourced public indicators. Assessment, valuation and exchange capabilities are in development or proposed unless stated otherwise.</p>
+    <p>Current demonstrator: illustrative product profiles and sourced public indicators. Assessment, valuation, rights and exchange capabilities are in development or proposed unless stated otherwise.</p>
   </div>
 </footer>
 </body>

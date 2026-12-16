@@ -89,3 +89,52 @@ The former "Valuation Lab" is presented as Layer 3 of the platform (`/valuation`
 **D-20 · New and revised public pages.** · 16 Dec 2026
 Added: Platform (`platform.html`), Valuation (`valuation.html`), Contact/pilot (`contact.html`), concept product identity (`passport-coffee.html`). Rewritten: Home, For business, Methodology, About, deck (12-slide business pitch). Removed: the older money-first pages and the standalone Lab presentation. Navigation: Platform · Explore · For business · Methodology · Valuation · About, with a "Start a pilot" call to action. The deck uses sourced market figures and a fresh screenshot of the demonstrator.
 *Why:* required product architecture and customer journey; one coherent navigation.
+
+
+---
+
+## Response to the independent review — 17 December 2026
+
+**D-21 · Rights and governance made public.** · 17 Dec 2026
+The site gains a `Rights & governance` page and a primary-nav entry. It publishes a draft producer-first, non-transferable, contract-based entitlement (candidate components: data-contribution credit and governance voice), a published contestability route for any nxus evidence record or assessment, and explicit statements that no entitlement is offered, funded, transferable or legally reviewed yet. The consumer version is not pursued now. *Why:* the independent review identified the entitlement as the missing distinctive proposition.
+**D-22 · Layers plus cross-cutting governance; one vocabulary.** · 17 Dec 2026
+The architecture is presented as four layers (Data / Assessment / Valuation / Exchange) with governance, assurance, attribution and uncertainty running across all of them, not a one-way ladder. "Participate" is the Exchange layer; allocation and rights sit there. The primary navigation replaces Valuation with Rights & governance; Valuation remains a research-prototype page linked from the platform and footer. *Why:* the review found three competing vocabularies and governance placed at the end.
+**D-23 · First coffee pilot starts with EUDR evidence fields.** · 17 Dec 2026
+The pilot's first evidence scope is plot or plot-group geolocation, land-use change against the 31 December 2020 cut-off, legality and chain of custody, checked by an independent verifier. Water, soil, land and resilience are differentiators, not a compliance answer. nxus does not perform due diligence, verify or certify. *Why:* the review correctly found the four resource dimensions do not meet the EUDR requirement.
+**D-24 · Direct competition acknowledged.** · 17 Dec 2026
+EUDR traceability and due-diligence platforms (Satelligence, Meridia, Koltiva, Farmforce) are recorded as direct competitors for the compliance job; nxus should start from their data fields or partner rather than claim to replace them. The landscape adds environmental-economic accounting, data cooperatives and trusts, commodity price benchmarks and payments infrastructure (as context/name-proximity risk, not a plan). *Why:* the review corrected an inflated view of the white space.
+**D-25 · Valuation is a research prototype, not part of the first pilot.** · 17 Dec 2026
+The valuation page remains but is labelled research prototype and linked from the platform/footer rather than the primary nav. It discloses that, of the 1,360 MVU objective, 1,080 comes from the energy limit and 280 from the invented 100-unit cap (a modelling choice). Valuation is not used in the first coffee pilot. *Why:* the review found the worked example unrelated to the goods and the value partly an artefact of an invented cap.
+**D-26 · Public deck carries pricing and market hypotheses with a disclaimer.** · 17 Dec 2026
+The public deck retains market-size and pricing hypotheses (the master brief required them) but now carries a prominent pitch-material disclaimer that they are for discussion and are not forecasts, offers or a rate card. The independent review recommended reconsidering whether to publish them. This remains an open founder decision (see RECOMMENDATIONS). *Why:* reconcile the brief with the review without silently dropping required content.
+**D-27 · Attribution, assurance and time are named and not hidden.** · 17 Dec 2026
+The default attribution rule is not to attribute historical degradation to the current farmer; a pilot must state its attribution assumption before any product-level claim. Independent verification is required for EUDR-related facts. Time and discounting are unresolved and unused. *Why:* the review found these omitted from the framework and site.
+**D-28 · Independent review received; open decisions recorded.** · 17 Dec 2026
+The independent review of 17 December 2026 is recorded as input, not endorsement. Its valuation decomposition is verified and now disclosed. Its legal/regulatory points require counsel's confirmation. Founder decisions outstanding: contracting entity and company email; entitlement legal review and cooperative tests; external verification partner; real cooperative pilot; whether to remove pricing and market-size hypotheses from the public deck; the ALX Ventures claim; Fellowship location eligibility. *Why:* honesty about stage and authority.
+
+
+---
+
+## East Africa primacy — 17 December 2026
+
+**D-29 · East Africa is the primary reference point; EU rules are conditional.** · 17 Dec 2026
+nxus is a Nairobi-based venture for East African producers, institutions and supply chains. The website, README, market report, deck, application and business plan start with Kenya, the EAC, AfCFTA and AU frameworks. EU legislation is considered only where a specific commercial or legal connection exists (for example, EU-bound coffee under the EUDR; very large firms under CSRD/CSDDD; EU data subjects). This supersedes the EUDR-first default framing in D-18 and D-23: for an EU-bound buyer, the EUDR evidence layer is added; for a domestic or regional buyer, it is not. Source: founder instruction, 17 December 2026.
+*Why:* the venture's impact is in Africa; the EU is not the default legal framework, market or design driver.
+
+**D-30 · Kenya first, the EAC next, AfCFTA as the horizon; Ethiopia is separate.** · 17 Dec 2026
+The first pilot is a Kenyan coffee cooperative or exporter with a Kenyan buyer or lender. Expansion follows through EAC Partner States with country-specific legal and data agreements. Ethiopia, which is not an EAC member, is a separate East African market with its own legal, data, foreign-exchange and logistics context. AfCFTA is the long-run continental horizon. Evidence: EAC Quick Facts/Customs Union/Common Market; member list; AfCFTA Factsheet 2026; SAFIC coffee value chain.
+
+**D-31 · Kenyan law and data protection are the default; EAC rules are country-specific.** · 17 Dec 2026
+The legal starting point is the Data Protection Act, 2019 and ODPC guidance, including cross-border transfer conditions and the strategic-interest localisation rule. We do not assume the GDPR or an EAC-wide adequacy regime. Design for country-specific data agreements, transfer mechanisms, data minimisation, local hosting options and local counsel; register as a data controller and complete a DPIA before collecting producer data. AU and EAC frameworks inform but do not replace national law. Sources: ODPC Data Without Borders (2026); ODPC Guidance Notes for Cross-border Data Transfers (2026); EAC EARDIP Data Governance; AU Data Policy Framework (2022).
+
+**D-32 · No imported TAM; state the East African evidence gap.** · 17 Dec 2026
+No reliable published market measure exists for this category in East Africa. The deck, market report and plan state that gap and do not use the global DPP-platform market as nxus's TAM. SAM/SOM remain bottom-up planning hypotheses; the number of eligible organisations, ACV and willingness to pay are unvalidated. *Why:* the founder instruction to identify gaps rather than import assumptions; the independent review's warning about market figures.
+
+**D-33 · East African channels and institutions shape the product.** · 17 Dec 2026
+Design for USSD/SMS, cooperative offices and field agents before QR; English/Kiswahili and local languages where possible; no assumption of smartphones, cheap data or a single digital ID. Build around Kenyan institutions: county governments, Coffee Board/AFA, KCCE and county unions, Nairobi Coffee Exchange, Coffee Research Institute, SACCOs/banks, ODPC. Use EAC/AfCFTA institutions as policy and interoperability partners. Evidence and gap register in `docs/east-africa-context.md`.
+
+**D-34 · Impact is judged from the East African producer and institution perspective.** · 17 Dec 2026
+Proposed measures: producer/cooperative voice and data rights (access, correction, contestation, accepted entitlement terms); value and terms (buyer/lender decisions, finance or contract access, value share only where attributable); reduced evidence burden; EAC cross-border acceptance and standards engagement; inclusion (women, youth, low digital access, language, channel). None is achieved; the first pilot is designed to test assumptions. *Why:* founder instruction; independent review's point about producer-side data rights.
+
+**D-35 · The 17 December review recommendations remain, reframed by East Africa primacy.** · 17 Dec 2026
+The review's findings on producer rights, attribution, assurance, contestability, valuation disclosure, direct competition and the distinction between trade and ethics remain. Its recommendation to add EUDR evidence "as the first dimension" is now understood as conditional for EU-bound coffee; the first pilot's design basis is the Kenyan producer/buyer/lender problem. The public deck retains pricing/market hypotheses with a disclaimer and the explicit statement that TAM is not estimated; the founder's decision on whether to publish them is still open.

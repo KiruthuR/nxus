@@ -139,7 +139,7 @@ def test_retrieved_values_are_unchanged() -> None:
 
 
 def test_generated_pages_exist_and_are_current() -> None:
-    for name in ["index.html", "explore.html", "compare.html", "for-business.html", "methodology.html", "about.html", "platform.html", "valuation.html", "contact.html", "passport-coffee.html", "lab.html", "deck.html"]:
+    for name in ["index.html", "explore.html", "compare.html", "for-business.html", "methodology.html", "about.html", "platform.html", "valuation.html", "contact.html", "governance.html", "passport-coffee.html", "lab.html", "deck.html"]:
         assert (WEB / name).exists(), name
     for slug in PRODUCTS:
         page = (WEB / f"product-{slug}.html").read_text(encoding="utf-8")
@@ -158,6 +158,26 @@ def test_generated_pages_exist_and_are_current() -> None:
         assert phrase in home, phrase
     deck = (WEB / "deck.html").read_text(encoding="utf-8")
     assert deck.count('class="slide') >= 11, "deck should have at least twelve slides"
+    gov = (WEB / "governance.html").read_text(encoding="utf-8")
+    for phrase in ["Contestability", "non-transferable", "No entitlement is currently issued", "five Kenyan cooperatives"]:
+        assert phrase.lower() in gov.lower(), phrase
+    assert "Data Protection Act" in gov
+    business = (WEB / "for-business.html").read_text(encoding="utf-8")
+    assert "plot or plot-group geolocation" in business
+    assert "What you hold on day 90" in business
+    assert "Kenyan coffee cooperative" in business
+    methodology = (WEB / "methodology.html").read_text(encoding="utf-8")
+    assert "Attribution, assurance and time" in methodology
+    assert "four dimensions do not answer" in methodology.lower()
+    assert "Data protection, law and interoperability" in methodology
+    home = (WEB / "index.html").read_text(encoding="utf-8")
+    assert "governance.html" in home
+    assert "not a ladder" in home.lower()
+    assert "Why East Africa, why now" in home
+    assert "Nairobi" in home
+    assert "TAM: not estimated" in deck
+    assert "Kenya first" in deck
+    assert (ROOT / "docs" / "east-africa-context.md").exists()
 
 
 def test_brand_is_always_lowercase() -> None:
