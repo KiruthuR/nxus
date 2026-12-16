@@ -1,0 +1,79 @@
+[
+  {
+    "id": "src-wb-water",
+    "organisation": "World Bank",
+    "title": "Level of water stress: freshwater withdrawal as a proportion of available freshwater resources — World Development Indicators (ER.H2O.FWST.ZS)",
+    "url": "https://data.worldbank.org/indicator/ER.H2O.FWST.ZS",
+    "publication_date": "Rolling annual series",
+    "accessed_at": "2026-12-16",
+    "source_type": "official_statistics",
+    "methodology_description": "National indicator compiled from country reporting. Freshwater withdrawal is expressed as a proportion of available freshwater resources. Higher values indicate greater pressure on freshwater resources.",
+    "notes": "Latest available year per country retrieved from the World Bank API on 16 December 2026: Ethiopia 2022, India 2022, Ghana 2022."
+  },
+  {
+    "id": "src-wb-forest",
+    "organisation": "World Bank",
+    "title": "Forest area (% of land area) — World Development Indicators (AG.LND.FRST.ZS)",
+    "url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+    "publication_date": "Rolling annual series",
+    "accessed_at": "2026-12-16",
+    "source_type": "official_statistics",
+    "methodology_description": "Share of land area classified as forest, reported through national statistics and international compilation.",
+    "notes": "Latest available year (2024) retrieved for Ethiopia, India and Ghana on 16 December 2026."
+  },
+  {
+    "id": "src-wb-agri",
+    "organisation": "World Bank",
+    "title": "Agricultural land (% of land area) — World Development Indicators (AG.LND.AGRI.ZS)",
+    "url": "https://data.worldbank.org/indicator/AG.LND.AGRI.ZS",
+    "publication_date": "Rolling annual series",
+    "accessed_at": "2026-12-16",
+    "source_type": "official_statistics",
+    "methodology_description": "Share of land area classified as agricultural land, following the FAO definition (arable land, permanent crops and permanent pasture).",
+    "notes": "Latest available year (2024) retrieved for Ethiopia, India and Ghana on 16 December 2026."
+  },
+  {
+    "id": "src-wb-irrigated",
+    "organisation": "World Bank",
+    "title": "Agricultural irrigated land (% of total agricultural land) — World Development Indicators (AG.LND.IRIG.AG.ZS)",
+    "url": "https://data.worldbank.org/indicator/AG.LND.IRIG.AG.ZS",
+    "publication_date": "Rolling annual series",
+    "accessed_at": "2026-12-16",
+    "source_type": "official_statistics",
+    "methodology_description": "Share of total agricultural land that is reported as irrigated.",
+    "notes": "Latest available year per country retrieved on 16 December 2026: Ethiopia 2020; India 2024; Ghana 2024. The different years are why this indicator is not compared directly across all three products."
+  },
+  {
+    "id": "src-soilgrids-soc",
+    "organisation": "ISRIC — World Soil Information",
+    "title": "SoilGrids 2.0 — Soil organic carbon (soc), 0–5 cm depth, modelled mean at 250 m resolution",
+    "url": "https://soilgrids.org",
+    "publication_date": "2021 (SoilGrids 2.0; Poggio et al., SOIL 7, 217–240)",
+    "accessed_at": "2026-12-16",
+    "source_type": "modelled_dataset",
+    "methodology_description": "Global digital soil mapping using quantile random forest predictions over a 250 m grid. SoilGrids stores soil organic carbon in dg/kg; the conventional unit is g/kg, obtained by dividing by 10. Published prediction uncertainty is substantial: SoilGrids documentation reports that variation explained by the models is 30–70%.",
+    "notes": "The REST API was queried for the point 22.30°N, 71.50°E in Gujarat, India, on 16 December 2026. The returned 0–5 cm mean was 76 dg/kg = 7.6 g/kg. This is a modelled estimate at one coordinate, not a farm sample or a regional average; the same query returned no value for the coordinates used for Yirgacheffe and Ashanti."
+  },
+  {
+    "id": "src-brand-claim",
+    "organisation": "Illustrative producer profile",
+    "title": "Producer-reported shade-grown agroforestry claim (illustrative product profile)",
+    "url": "",
+    "publication_date": "2026-12-16",
+    "accessed_at": "2026-12-16",
+    "source_type": "producer_claim",
+    "methodology_description": "Self-report supplied by the illustrative brand. No independent verification, measurement method or third-party certification was supplied.",
+    "notes": "Included to demonstrate the REPORTED evidence class. The brand and product are fictional."
+  },
+  {
+    "id": "src-none",
+    "organisation": "No reviewed source",
+    "title": "No observation included",
+    "url": "",
+    "publication_date": "",
+    "accessed_at": "2026-12-16",
+    "source_type": "no_source",
+    "methodology_description": "No reviewed observation was included for this resource dimension.",
+    "notes": "An absence of information is not evidence of good or poor performance."
+  }
+]

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compare what is known — Nxus Product Lens</title>
+  <meta name="description" content="Compare available evidence for two illustrative products. Indicators are compared only where unit, source, scope and reporting year match; otherwise the page explains why not.">
+  <meta name="theme-color" content="#f7f5f0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b5e4f'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='21' font-weight='600' fill='%23f7f5f0' text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/tokens.css">
+  <link rel="stylesheet" href="assets/lens.css">
+  <script src="assets/lens-data.js" defer></script>
+  <script src="assets/compare-logic.js" defer></script>
+  <script src="assets/lens.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus <span class="brand__sub">Product Lens</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="explore.html">Explore</a>
+      <a href="compare.html" aria-current="page">Compare</a>
+      <a href="for-business.html">For business</a>
+      <a href="methodology.html">Methodology</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Product Lens · Compare</p>
+      <h1>Compare what is known — without forcing a score.</h1>
+      <p class="lede">Choose two illustrative products. The table shows what is known for each, and where an indicator cannot be compared it says why: different reporting years, a missing observation, or a producer claim instead of a measurement.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="compare-controls">
+        <div class="field">
+          <label for="product-a">First product</label>
+          <select id="product-a" name="product-a"></select>
+        </div>
+        <div class="field">
+          <label for="product-b">Second product</label>
+          <select id="product-b" name="product-b"></select>
+        </div>
+      </div>
+      <p class="small">Rows compare like-for-like indicators only where unit, source, geographic scope and reporting year match. Everything else is shown with its caveat. This is not a ranking.</p>
+      <div id="compare-output" class="compare-output" aria-live="polite">
+        <noscript>
+          <p class="callout">This comparison needs JavaScript. You can still read every value on the individual product pages: <a href="product-coffee.html">coffee</a>, <a href="product-cotton.html">cotton</a> and <a href="product-cocoa.html">cocoa</a>.</p>
+        </noscript>
+      </div>
+      <div class="callout" style="margin-top:1.4rem">
+        <strong>What “comparable” means here.</strong> Same indicator, unit, source, geographic scope and reporting year. The irrigated-land indicator is reported for 2020 for Ethiopia and 2024 for India and Ghana, so Ethiopia is not compared directly with the other two on that row. Soil has a reviewed estimate only for cotton, so it is not compared at all.
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tint" id="feedback">
+    <div class="wrap narrow">
+      <p class="eyebrow">Your turn</p>
+      <h2 class="section-title">What influenced your view?</h2>
+      <p>This is a research demo. It has no account and sends nothing to a server. Your response is built in your browser; you can download it as a JSON file and choose whether to share it with the research team.</p>
+      <form class="feedback js-feedback" novalidate>
+        <fieldset>
+          <legend>Which product did you prefer, if any?</legend>
+          <div class="field">
+            <label for="fb-preferred">Preferred product</label>
+            <select id="fb-preferred" name="preferred"></select>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>What influenced your view? (choose any)</legend>
+          <label><input type="checkbox" name="factor" value="water"> Water</label>
+          <label><input type="checkbox" name="factor" value="soil"> Soil</label>
+          <label><input type="checkbox" name="factor" value="land_ecosystems"> Land and ecosystems</label>
+          <label><input type="checkbox" name="factor" value="resilience"> Production resilience</label>
+          <label><input type="checkbox" name="factor" value="evidence"> Evidence and sources</label>
+          <label><input type="checkbox" name="factor" value="origin"> Origin</label>
+          <label><input type="checkbox" name="factor" value="product"> Product type or description</label>
+        </fieldset>
+        <fieldset>
+          <legend>Was this information useful?</legend>
+          <label><input type="radio" name="useful" value="yes"> Yes</label>
+          <label><input type="radio" name="useful" value="not_sure"> Not sure</label>
+          <label><input type="radio" name="useful" value="no"> No</label>
+        </fieldset>
+        <div class="field">
+          <label for="fb-text">What, if anything, would you want to know that this page does not tell you?</label>
+          <textarea id="fb-text" name="free_text"></textarea>
+        </div>
+        <p class="small">Please do not include personal information. Stated preferences do not prove purchasing behaviour.</p>
+        <button type="submit" class="btn">Create my response</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+        <div class="form-result" hidden>
+          <a class="btn btn--ghost js-feedback-download" download="nxus-lens-feedback.json" href="#">Download my response</a>
+        </div>
+      </form>
+      <p class="small" style="margin-top:1.2rem">Curious how we handle evidence? Read the <a href="methodology.html">methodology</a>.</p>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus <span class="brand__sub">Product Lens</span></a>
+      <p>An evidence-first way to see the resources behind everyday goods — and to see what is still unknown.</p>
+      <p class="footer__status">Illustrative product profiles · sourced regional indicators · no scores, no rankings</p>
+    </div>
+    <div class="footer__col">
+      <h2>Product Lens</h2>
+      <ul>
+        <li><a href="explore.html">Explore the products</a></li>
+        <li><a href="compare.html">Compare what is known</a></li>
+        <li><a href="for-business.html">For business</a></li>
+        <li><a href="methodology.html">Methodology and evidence</a></li>
+        <li><a href="about.html">About Nxus</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h2>Research</h2>
+      <ul>
+        <li><a href="lab.html">Valuation Lab</a></li>
+        <li><a href="app/">Public resource simulator</a></li>
+        <li><a href="deck.html">Pitch deck</a></li>
+        <li><a href="https://github.com/KiruthuR/nxus" rel="noopener noreferrer">Repository</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="mailto:mrkiruthu@gmail.com">mrkiruthu@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/ryan-kiruthu/" rel="noopener noreferrer">LinkedIn</a></li>
+        <li>Nairobi, Kenya</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <p>© 2026 Nxus. Code MIT; documentation and data CC BY 4.0. No external fonts, trackers or third-party scripts.</p>
+    <p>Product profiles are illustrative. Regional observations are sourced, dated and labelled; missing data is shown as missing.</p>
+  </div>
+</footer>
+</body>
+</html>

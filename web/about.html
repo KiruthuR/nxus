@@ -3,181 +3,140 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About the project — nxus</title>
-  <meta name="description" content="Who is building Nxus, why it explores resource-aware economic decisions, what the project can claim today, and how to reuse its work.">
+  <title>About Nxus — Product Lens</title>
+  <meta name="description" content="About Nxus and Product Lens: why the project exists, what stage it is at, who is building it, and how the open project is licensed.">
   <meta name="theme-color" content="#f7f5f0">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='6'%20fill='%231b5e4f'/%3E%3Ctext%20x='16'%20y='23'%20font-family='Georgia,serif'%20font-size='21'%20font-weight='600'%20fill='%23f7f5f0'%20text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="nxus">
-  <meta property="og:locale" content="en_GB">
-  <meta property="og:title" content="About the project — nxus">
-  <meta property="og:description" content="The builder behind Nxus, its project boundaries, contact details and licence.">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="About the project — nxus">
-  <meta name="twitter:description" content="The builder behind Nxus, its project boundaries, contact details and licence.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b5e4f'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='21' font-weight='600' fill='%23f7f5f0' text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/tokens.css">
-  <link rel="stylesheet" href="assets/site.css">
-  <script src="assets/site.js" defer></script>
+  <link rel="stylesheet" href="assets/lens.css">
+  <script src="assets/lens-data.js" defer></script>
+  <script src="assets/compare-logic.js" defer></script>
+  <script src="assets/lens.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
-
-  <header class="site-header">
-    <div class="wrap site-header__inner">
-      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus</a>
-      <nav class="site-nav" aria-label="Primary">
-        <a href="index.html">Overview</a>
-        <a href="method.html">Method</a>
-        <a href="application.html">Applications</a>
-        <a href="about.html" aria-current="page">About</a>
-        <a class="btn btn--ghost btn--small" href="app/">Public simulator</a>
-      </nav>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus <span class="brand__sub">Product Lens</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="explore.html">Explore</a>
+      <a href="compare.html">Compare</a>
+      <a href="for-business.html">For business</a>
+      <a href="methodology.html">Methodology</a>
+      <a href="about.html" aria-current="page">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <header class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Product Lens · About</p>
+      <h1>Making the resources behind products legible.</h1>
+      <p class="lede">Nxus is an emerging product intelligence project. Product Lens is its current public MVP: an evidence-first way to explore the water, soil and land behind everyday goods — and to see, honestly, what is still unknown.</p>
     </div>
   </header>
 
-  <main id="main" tabindex="-1">
-
-    <div class="wrap page-head">
-      <p class="eyebrow">About Nxus</p>
-      <h1>Who is building this, and what exists today.</h1>
-      <p class="lede">One person, one project, at concept stage. This page names the builder and separates the working public simulator from the commercial questions that remain untested.</p>
+  <section class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">What Nxus is testing</p>
+      <h2 class="section-title">A product's price tells us about its exchange. It does not tell us everything about what production depends on.</h2>
+      <p>Most product information is designed to help someone choose: brand, type, origin, price, certification. Very little of it says anything about the ecological conditions on which production rests — the water available where a crop is grown, the state of the soil, the character of the land around it.</p>
+      <p>Product Lens starts there. It brings together published regional indicators, attaches the evidence status and source to each one, and shows the gaps instead of hiding them. The longer-term question is whether making these relationships visible can change how products are evaluated, how value is measured, and how that value is shared.</p>
     </div>
+  </section>
 
-    <div class="wrap about-grid">
-      <aside class="about-grid__aside">
-        <div class="facts">
-          <h2 class="facts__title">At a glance</h2>
-          <dl>
-            <dt>Based in</dt>
-            <dd>Nairobi, Kenya</dd>
-            <dt>Stage</dt>
-            <dd>Concept stage. An open synthetic resource-and-allocation simulator is available as a working reference implementation.</dd>
-            <dt>Team</dt>
-            <dd>One person. No team, no partners, no users yet.</dd>
-            <dt>Fellowship application</dt>
-            <dd>Exploring a Mozilla Foundation Fellowship application</dd>
-            <dt>Contact</dt>
-            <dd><a href="mailto:mrkiruthu@gmail.com">mrkiruthu@gmail.com</a></dd>
-          </dl>
+  <section class="section section--tint">
+    <div class="wrap narrow">
+      <p class="eyebrow">Two parts, one direction</p>
+      <h2 class="section-title">Product Lens is the public way in. The Lab is the research.</h2>
+      <div class="grid-2">
+        <div class="panel">
+          <h3>Product Lens <span class="badge badge--illustrative">MVP</span></h3>
+          <p>An evidence-first explorer for consumers and commercial partners. Four resource dimensions, sourced regional observations, explicit gaps, and a comparison that refuses to compare what is not comparable. No scores, no rankings, no valuations.</p>
+          <p><a href="explore.html">Explore the products →</a></p>
         </div>
-      </aside>
-
-      <div>
-        <section aria-labelledby="builder-heading">
-          <h2 id="builder-heading">The builder</h2>
-          <div class="prose">
-            <p>Ryan Kiruthu is a Kenyan lawyer and builder. He holds an LLB First Class from the University of Essex and has worked on trade logistics at UNCTAD in Geneva. He also leads ATLAS, a continental symposium on AI governance and agentic law—the rules for AI systems that act with some autonomy.</p>
-            <p>Nxus grew from questions about how value is created, exchanged and shared. Its current direction asks how ecological conditions behind production can shape economic decisions, and how resulting modeled benefits could be shared.</p>
-          </div>
-        </section>
-
-        <section aria-labelledby="why-heading">
-          <h2 id="why-heading">Why: resource limits and shared benefits</h2>
-          <div class="prose">
-            <p>Production depends on resources and on people who sustain productive conditions. Yet a decision may account for saleable output while leaving resource limits and their effects outside the calculation.</p>
-            <p>Nxus asks whether those conditions can be made visible in economic decisions, and whether the assumptions and rules for sharing modeled benefits can be inspected and challenged.</p>
-            <p>The public simulator is a bounded research artifact: it exposes how a model responds to resource limits and how declared rules distribute a modeled outcome. It does not validate a market or prove a fair result.</p>
-          </div>
-        </section>
-
-        <section aria-labelledby="rules-heading">
-          <h2 id="rules-heading">What the project will not claim</h2>
-          <div class="prose">
-            <p>The project holds itself to one rule: nothing is claimed that cannot be opened, run or checked. In practice that means:</p>
-          </div>
-          <ul class="limits">
-            <li>
-              <h3>Concept stage, not a product</h3>
-              <p>The browser simulator is a working reference implementation. It is not a selected commercial product, and no commercial direction has been validated.</p>
-            </li>
-            <li>
-              <h3>Synthetic numbers, labelled</h3>
-              <p>Every number in the public digital-service scenario is invented and labelled synthetic. There is no provider, participant, pilot or measured resource data behind it.</p>
-            </li>
-            <li>
-              <h3>Model outputs, not measurements</h3>
-              <p>Marginal values are outputs of the model under stated assumptions. They are not measurements of resource use, intrinsic values or market prices.</p>
-            </li>
-            <li>
-              <h3>No token and no legal opinion</h3>
-              <p>There is no token, no stablecoin and no live settlement. No legal opinion has been obtained on the character of a claim.</p>
-            </li>
-          </ul>
-          <p class="note"><strong>The next step is evidence.</strong> The public simulator needs independent reproduction and critical review. Commercial research must identify an affected user, a resource-aware decision and a possible payer before selecting a product. No pilot or validated market exists.</p>
-        </section>
-
-        <section aria-labelledby="contact-heading">
-          <h2 id="contact-heading">Contact and licence</h2>
-          <ul class="contact-list">
-            <li>
-              <span class="label">Email</span>
-              <a href="mailto:mrkiruthu@gmail.com">mrkiruthu@gmail.com</a>
-            </li>
-            <li>
-              <span class="label">LinkedIn</span>
-              <a href="https://www.linkedin.com/in/ryan-kiruthu/" target="_blank" rel="noopener noreferrer">linkedin.com/in/ryan-kiruthu<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
-            </li>
-            <li>
-              <span class="label">Repository</span>
-              <a href="https://github.com/KiruthuR/nxus" target="_blank" rel="noopener noreferrer">github.com/KiruthuR/nxus<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
-            </li>
-            <li>
-              <span class="label">Location</span>
-              <span>Nairobi, Kenya</span>
-            </li>
-          </ul>
-
-          <div class="licence">
-            <h3 id="licence">Licence</h3>
-            <p>The code is licensed under <strong>MIT</strong>: it can be used, modified and redistributed with attribution. MIT includes no patent grant, and the software is provided &ldquo;as is&rdquo;, without warranty.</p>
-            <p>The documentation and data are licensed under <strong>CC BY 4.0</strong>: they can be reused and adapted with attribution. If you reuse a figure from the synthetic scenario, say that it is synthetic.</p>
-          </div>
-        </section>
-      </div>
-    </div>
-
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus</a>
-          <p>An open project exploring resource-aware economic decisions and shared benefits. Concept stage, with a working synthetic public simulator.</p>
-        </div>
-        <div class="footer-col">
-          <h2>Pages</h2>
-          <ul>
-            <li><a href="index.html">Overview</a></li>
-            <li><a href="method.html">Method</a></li>
-            <li><a href="application.html">Applications</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="app/">Public simulator</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h2>Project</h2>
-          <ul>
-            <li><a href="https://github.com/KiruthuR/nxus" target="_blank" rel="noopener noreferrer">Repository<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
-            <li><a href="mailto:mrkiruthu@gmail.com">mrkiruthu@gmail.com</a></li>
-            <li><a href="https://www.linkedin.com/in/ryan-kiruthu/" target="_blank" rel="noopener noreferrer">LinkedIn<span aria-hidden="true"> ↗</span><span class="visually-hidden"> (opens in a new tab)</span></a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h2>Licence</h2>
-          <ul>
-            <li>Code: MIT</li>
-            <li>Documentation and data: CC BY 4.0</li>
-            <li>Simulator inputs: synthetic</li>
-          </ul>
+        <div class="panel">
+          <h3>Valuation Lab <span class="tag">Research</span></h3>
+          <p>A separate research track: a synthetic model of how resource limits can become marginal values, and how allocation rules distribute modelled outcomes. It is deliberately not used to score or value products in Product Lens.</p>
+          <p><a href="lab.html">Visit the Valuation Lab →</a></p>
         </div>
       </div>
-      <div class="footer-bottom">
-        <p>nxus, Nairobi. This site fetches no external fonts, trackers or third-party scripts.</p>
-        <p>Simulator outputs are synthetic and labelled as such.</p>
-      </div>
+      <p class="small" style="margin-top:1.2rem">The project has evolved: it began with an agricultural shadow-price model, explored resource-aware exchange, and has now built Product Lens as the public MVP for showing the resource conditions behind products. Earlier work is retained in the Lab and in git history rather than being thrown away.</p>
     </div>
-  </footer>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">The builder</p>
+      <h2 class="section-title">Ryan Kiruthu</h2>
+      <p>Ryan is a Kenyan lawyer and builder based in Nairobi. He holds an LLB (First Class) from the University of Essex, studied public international law at Stockholm University, and is Project Lead of ATLAS, a continental symposium on AI governance and agentic law. He previously worked with UNCTAD in Geneva on trade logistics.</p>
+      <p>Nxus began as a question about why moving value across borders is harder than moving it within one country. It became a question about what the economic system refuses to count — and Product Lens is the current attempt to make some of what it refuses to count visible.</p>
+      <p><a href="mailto:mrkiruthu@gmail.com">mrkiruthu@gmail.com</a> · <a href="https://www.linkedin.com/in/ryan-kiruthu/" rel="noopener noreferrer">LinkedIn</a></p>
+    </div>
+  </section>
+
+  <section class="section section--tint">
+    <div class="wrap narrow">
+      <p class="eyebrow">Open project</p>
+      <h2 class="section-title">The working is open. Check it.</h2>
+      <p>Product Lens is an open project. The site, the data files, the generator, the tests and the method are in the public repository. Code is MIT-licensed; documentation and data are CC BY 4.0.</p>
+      <ul class="clean-list">
+        <li><a href="https://github.com/KiruthuR/nxus" rel="noopener noreferrer">Repository — github.com/KiruthuR/nxus</a></li>
+        <li><a href="methodology.html">Methodology and evidence</a></li>
+        <li><a href="deck.html">Pitch deck</a></li>
+        <li><a href="lab.html">Valuation Lab</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">Honest about the stage</p>
+      <h2 class="section-title">What this is — and is not.</h2>
+      <p>This is a concept-stage project with a working public explorer. The product profiles are fictional; the regional indicators are real, sourced and dated. There are no users, partners, pilots or customers yet, and no tested evidence yet that the information changes a decision. Those are the next things to find out.</p>
+      <p>Nothing here is a sustainability score, a certification, an audit, a valuation or financial advice. Product Lens deliberately offers a way to read evidence, not a verdict on a product.</p>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus <span class="brand__sub">Product Lens</span></a>
+      <p>An evidence-first way to see the resources behind everyday goods — and to see what is still unknown.</p>
+      <p class="footer__status">Illustrative product profiles · sourced regional indicators · no scores, no rankings</p>
+    </div>
+    <div class="footer__col">
+      <h2>Product Lens</h2>
+      <ul>
+        <li><a href="explore.html">Explore the products</a></li>
+        <li><a href="compare.html">Compare what is known</a></li>
+        <li><a href="for-business.html">For business</a></li>
+        <li><a href="methodology.html">Methodology and evidence</a></li>
+        <li><a href="about.html">About Nxus</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h2>Research</h2>
+      <ul>
+        <li><a href="lab.html">Valuation Lab</a></li>
+        <li><a href="app/">Public resource simulator</a></li>
+        <li><a href="deck.html">Pitch deck</a></li>
+        <li><a href="https://github.com/KiruthuR/nxus" rel="noopener noreferrer">Repository</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="mailto:mrkiruthu@gmail.com">mrkiruthu@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/ryan-kiruthu/" rel="noopener noreferrer">LinkedIn</a></li>
+        <li>Nairobi, Kenya</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <p>© 2026 Nxus. Code MIT; documentation and data CC BY 4.0. No external fonts, trackers or third-party scripts.</p>
+    <p>Product profiles are illustrative. Regional observations are sourced, dated and labelled; missing data is shown as missing.</p>
+  </div>
+</footer>
 </body>
 </html>

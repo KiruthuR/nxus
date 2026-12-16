@@ -1,69 +1,58 @@
-# Limitations and unresolved questions
+# Product Lens — limitations and open questions
 
-The public simulator is an open, synthetic research artifact. These limitations define what its results can and cannot support.
+This release is honest about what it cannot support. If a claim on the site is not backed by the data or code, the correction belongs here first.
 
-## What exists
+## 1. The products are fictional
 
-- A browser reference implementation that solves one synthetic, one-period resource-constrained allocation problem.
-- Two declared allocation rules applied to the modeled objective after optimization.
-- A method, data file, downloadable run record and tests for reproducibility.
-- A separate earlier synthetic agricultural reference, reserved for its focused demonstration video.
+The three profiles — Highland Roast (Buna Ridge Coffee), Field Cotton Tee (Plain Loom Apparel) and Dark Chocolate 70% (Cacao Meridian) — are invented. They are placed in real regions for illustration. There are no real brands, producers, farms, suppliers, certifications or prices, and no reader should infer anything about a real product from them.
 
-The public simulator is not a market, governance institution, ownership platform, financial product, payment system or validated decision tool.
+## 2. Regional indicators are not product measurements
 
-## Limitations
+Water stress, forest area, agricultural land and irrigated land are **national** indicators. They describe the country where a product is positioned, not a farm and not the product's footprint. The soil value is a **modelled point estimate** at one coordinate in Gujarat, not a sample from a field and not a regional average. Every product page says this beside each observation, but a careless reader could still over-read it — which is why the wording is repeated.
 
-### 1. Synthetic inputs, not observations
+## 3. Small and uneven evidence base
 
-The public scenario values are invented. No provider, user, community, actual service quality, energy use or water use is represented. Passing the baseline test confirms calculation parity, not truth.
+- Three products, one point in time (accessed 16 December 2026).
+- Soil has a reviewed value for one profile only; the other two are gaps.
+- One producer claim is fictional and included to demonstrate the REPORTED class. It is not evidence about real cocoa.
+- National statistics mask large within-country variation (for example between regions, farms or seasons).
+- One indicator per dimension is thin: water stress is not water use; irrigation share is not resilience; forest share is not biodiversity.
 
-### 2. One period and linear relationships
+## 4. SoilGrids uncertainty
 
-The model assumes fixed benefit and resource coefficients, divisible activity levels and one period. It omits uncertainty, timing, quality, capacity interactions, changing returns and impacts over time.
+SoilGrids 2.0 is a global model; its documentation reports variation explained of 30–70% for soil layers. The value is stored in dg/kg and converted to g/kg (76 → 7.6). It is a modelled estimate, not a measurement, and it is presented with that caveat.
 
-### 3. The objective is a choice
+## 5. No users, partners or pilot yet
 
-The coefficients 10 and 18 define a modeled objective in MVU. They are not revenue, social value, welfare, market prices or facts inferred from service users.
+There are no users, pilot partners, customers or funders. No evidence yet that Product Lens changes what people think, choose or ask for. The feedback form and local session events exist to begin testing that; stated preferences are not purchasing behaviour.
 
-### 4. Marginal values are local and conditional
+## 6. No scores, rankings, certification or valuation — by design
 
-The simulator computes a right-hand finite difference with `ε = 1e-4 × limit`. It reports the value of a small relaxation under the current inputs. Prices can change when a different constraint binds, and degeneracy can permit more than one valid marginal value. A shadow price is not an intrinsic resource value or market price.
+Product Lens does not score or rank products, audit suppliers, certify sustainability, estimate a price or value, or recommend a purchase. It deliberately refuses to compress evidence into a single number. The Valuation Lab's synthetic model is a separate research track and is not used here.
 
-### 5. Allocation rules are not fairness findings
+## 7. Comparability is deliberately strict
 
-The 80/20 and 50/50 splits are authored assumptions. The simulator cannot decide who deserves value or establish consent, ownership, legitimacy, entitlement or a real distributional effect.
+Comparison rows are only placed side by side where indicator, unit, type, source, scope and year match. This means many rows show “cannot compare”, which may frustrate a reader expecting a league table. That is the intended behaviour: a comparison that hides its incomparabilities would be worse than none.
 
-### 6. Rule authority is placeholder metadata
+## 8. Research data capture is local only
 
-The fixture records “Scenario author”, version 1, and a contest question. That label does not represent a legitimate authority. Affected-user review has not taken place.
+Session events and feedback stay in the browser until a visitor chooses to download and share them. This means aggregate research data is not automatic. It was chosen to avoid third-party analytics and silent tracking. A visitor using a browser with session storage disabled will not have events recorded; the page still works.
 
-### 7. A reproducible run is not a verified input
+## 9. No server, no database
 
-The downloaded JSON records inputs and outputs for repetition. It does not independently validate the source, authenticate a participant or prove that a real resource was used.
+The site is static; there is no API, account, login or persistence. Supplier data or a real product catalogue would need a backend, consent and governance; that is future work.
 
-### 8. No commercial direction has been selected
+## 10. What would change the design
 
-Nxus has no selected commercial problem, user, payer, partner, data access, pilot or willingness-to-pay evidence. Loyalty conversion remains a separate candidate from earlier exploration, not the current Nxus wedge. No business outcome is guaranteed.
+- A credible, higher-coverage soil data source for more regions.
+- A partner able to supply product-level or farm-level data with consent.
+- User research showing which dimensions are understood and which are noise.
+- Evidence that a business decision — sourcing, communication or supplier question — actually changes because of the evidence.
 
-### 9. The interface is a demonstration
+## Open questions
 
-The page runs locally and has automated tests. It has not been evaluated with independent reviewers or affected users. Its usability and public benefit remain to be tested.
-
-### 10. No live transactions or legal mechanism
-
-There are no accounts, live points balances, conversion, token, wallet, exchange, ownership registry, payment or settlement in Nxus. No legal opinion establishes rights or financial treatment.
-
-## Questions that could change the design
-
-1. **Who can set and challenge a rule?** The simulator exposes a placeholder authority and contest question but does not provide a process.
-2. **Which assumptions would affected users reject?** No user review has identified exclusions, missing roles or harmful outcomes yet.
-3. **Can independent readers reproduce the public case?** Tests cover implementation consistency; external reproduction remains outstanding.
-4. **Which resource-aware decision matters to a user and payer?** No affected user or payer has validated a commercial problem.
-5. **What evidence would justify any live use?** Data permissions, legal analysis, security, fraud controls, operations and a governance route remain unaddressed.
-6. **When should the project stop?** If public review finds the simulator misleading or discovery fails to identify an affected user and payer for a consequential problem, publish that finding rather than expand by default.
-
-## How to challenge the work
-
-Open a repository issue with the scenario version, input or rule you changed, the result you reproduced and the limitation or omission you identified. Do not include personal data, private account records, credentials or unconsented data.
-
-The older agricultural example has separate assumptions and limits; its video-only presentation boundary is documented in [`farmer-video-use-case.md`](farmer-video-use-case.md).
+1. Which of the four dimensions do readers find meaningful, and which are confusing?
+2. Can a reader reliably tell a verified source from a reported claim and an explicit gap?
+3. Does the evidence change what someone says or asks for, and if so how?
+4. What would make a commercial partner take a first conversation, and what decision would it serve?
+5. What is the right scope for farm-level data — and who governs it?

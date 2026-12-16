@@ -1,78 +1,35 @@
-# Data governance and rule authority
+# Product Lens — data governance
 
-Data governance is a design constraint, not a statement that Nxus currently holds or processes
-real participant data. The public simulator uses only a published synthetic scenario. The
-commercial direction is not selected and no commercial system or dataset exists.
+Product Lens uses public regional statistics for illustrative product profiles. It does not yet hold any personal, farm-level or supplier data. This document sets out the principles that govern what is shown now and what would be required before real producer data is added.
 
-## Principles for any future real-data work
+## Data used in this release
 
-### Purpose-specific permission
+- **Public statistics.** World Bank World Development Indicators (national water stress, forest area, agricultural land, irrigated land) and one ISRIC SoilGrids 2.0 modelled estimate. Each is cited with organisation, title, URL, method, period, scope and access date. Attribution is given in `data/lens/sources.json` and on the product pages.
+- **Illustrative profiles.** Brand names, product names, formats and the producer-reported shade-grown claim are fictional. They are labelled "illustrative" wherever shown.
+- **No personal data.** No name, email, location or account is collected. The feedback form explicitly asks visitors not to enter personal information.
 
-Before using real records, identify the data source, purpose, authorized users, retention period,
-sharing scope, withdrawal or correction route, and applicable legal basis. Permission for one
-purpose does not authorize use for a different decision. Records from unrelated domains must not
-be merged without an agreed purpose and governance process.
+## Research data (events and feedback)
 
-### Keep participants in control
+- Interaction events are stored in `sessionStorage` only for the current browser session. No cookies, no third-party scripts, no network requests, no server database.
+- Feedback is assembled in the browser and offered as a JSON download. Nothing is sent automatically. The visitor decides whether to share the file with the research team.
+- No claim is made that these events constitute representative analytics. They support a first round of qualitative research.
 
-The project should not claim to own a participant's source records or silently make them portable.
-Any future system would need to define control, access, correction, export, deletion, retention and
-dispute rights with affected participants and legal advice before collecting data.
+## Principles for any future farm, supplier or producer data
 
-### Name rule authority and versions
+1. **The producer owns the record.** Observations taken on a producer's land are theirs; the project holds and verifies them only under their instruction.
+2. **Consent is scoped, not blanket.** Purpose, counterparty, geographic scope and period are stated. A producer can withdraw future sharing.
+3. **Least intrusive verification.** Use existing records, sampling, attestation and aggregate remote sensing before surveillance. No continuous individual tracking by default.
+4. **Missing data stays missing.** Absence of an observation is not a pass or a warning, and it is not imputed to flatter a product.
+5. **Evidence status is explicit.** Any future reported, verified, illustrative or modelled value must carry its status and provenance in the same way as the public statistics do now.
+6. **No sale of raw producer data.** Aggregate or de-identified findings may support research; individual records are not a product.
+7. **Attribution and open formats.** Published sources keep their attribution and terms; exported records use documented open fields.
+8. **Disclose limits.** Any pilot would document what was and was not verified, and who validated it.
 
-Every limit and allocation rule should state who set it, which version applies, its review date or
-cycle, and how affected people can contest it. A label such as “Scenario author” is illustrative
-metadata, not a legitimate authority. A calculation does not make its rule neutral.
+## Unresolved
 
-### Carry status with outputs
+- Which data-protection regime applies to a future Kenyan pilot, and who is the controller.
+- How a claim would be independently verified, and who would be liable for an error.
+- What aggregation threshold prevents re-identification in a small cooperative.
+- How a producer contests an observation or valuation made about their land.
 
-Every result should state whether its inputs are synthetic or real, whether they were validated,
-and which model and rule versions produced it. A shadow price is a conditional model output, not a
-measurement or market price. Reproducibility does not prove source truth.
-
-### Minimize collection and exposure
-
-If a future test uses real records, collect only fields needed for the approved purpose; avoid
-credentials and unnecessary identifiers; define access, retention and deletion; and assess
-re-identification, fraud and misuse risks before the test. Do not build storage, accounts or
-integrations without a specific approved operational need.
-
-### Open formats and licences
-
-The source code is MIT-licensed; documentation and data are CC BY 4.0. Open formats and field
-definitions support inspection, but openness does not replace participant consent or privacy
-protection.
-
-## Current data status
-
-- The public simulator's digital-service values are synthetic and publicly downloadable.
-- No personal data, private points balances, account credentials or production records are used.
-- The browser simulator runs locally; it has no account, storage, analytics or network data request.
-- The download contains the selected synthetic inputs and model outputs, not a user identity or
-  cryptographic claim of truth.
-- The separate legacy agricultural example uses synthetic files and is reserved for its video
-  explanation; it is not used in the public simulator.
-
-## Unresolved questions before any live use
-
-1. Who would act as data controller, processor or custodian in a named jurisdiction?
-2. Which legal, contractual and institutional rules apply to a specific future use?
-3. How can permission remain meaningful where one party controls access to a market or service?
-4. Who is liable for an incorrect input, rule, calculation or verification?
-5. Which records must be retained for audit, and when should they be deleted?
-6. What appeal route can challenge an authority, eligibility decision or allocation rule?
-7. What security, fraud, access-control and incident-response measures are required for a real
-   operator?
-
-These questions are unresolved. The project has no legal opinion, live data-sharing agreement or
-production governance institution.
-
-## What the project will not do
-
-- Use real records without purpose-specific permission and a defined governance process.
-- Present synthetic model outputs as measurements, market prices, fair allocations or guaranteed
-  outcomes.
-- Collect credentials, private keys, bank details or unnecessary personal data for the public
-  simulator.
-- Claim legal compliance or participant rights that have not been assessed and agreed.
+The current release makes none of these decisions; it only tries not to do harm while showing what public evidence already exists.

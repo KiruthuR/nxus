@@ -1,0 +1,44 @@
+[
+  {
+    "id": "product-coffee-01",
+    "slug": "coffee",
+    "name": "Highland Roast",
+    "brand_name": "Buna Ridge Coffee (illustrative)",
+    "product_type": "Roasted coffee · 250 g",
+    "category": "Coffee",
+    "description": "An illustrative washed coffee, positioned as if grown in Yirgacheffe, southern Ethiopia. The brand and product are fictional; the regional observations are published indicators and the soil dimension is a genuine gap.",
+    "origin_region_id": "region-eth-yirgacheffe",
+    "data_status": "illustrative",
+    "data_note": "Fictional brand and product. Regional observations are published national indicators, cited and dated in the evidence section.",
+    "order": 1,
+    "summary": "An illustrative coffee profile set in Yirgacheffe, southern Ethiopia — real national water, land and irrigation indicators, and a genuine soil gap."
+  },
+  {
+    "id": "product-cotton-01",
+    "slug": "cotton",
+    "name": "Field Cotton Tee",
+    "brand_name": "Plain Loom Apparel (illustrative)",
+    "product_type": "Cotton T-shirt · 180 g",
+    "category": "Cotton apparel",
+    "description": "An illustrative cotton T-shirt, positioned as made from cotton grown in Gujarat, India. The brand and product are fictional; the regional observations are published indicators, with one modelled soil point.",
+    "origin_region_id": "region-ind-gujarat",
+    "data_status": "illustrative",
+    "data_note": "Fictional brand and product. Regional observations are published national indicators plus one modelled SoilGrids point estimate, cited and dated in the evidence section.",
+    "order": 2,
+    "summary": "An illustrative cotton T-shirt set in Gujarat, India — national indicators plus the one reviewed soil estimate in this set."
+  },
+  {
+    "id": "product-cocoa-01",
+    "slug": "cocoa",
+    "name": "Dark Chocolate 70%",
+    "brand_name": "Cacao Meridian (illustrative)",
+    "product_type": "Chocolate bar · 90 g",
+    "category": "Cocoa and chocolate",
+    "description": "An illustrative dark chocolate bar, positioned as made from cocoa grown in Ashanti, Ghana. The brand and product are fictional; the regional observations are published indicators, and one producer claim is shown as reported, not verified.",
+    "origin_region_id": "region-gha-ashanti",
+    "data_status": "illustrative",
+    "data_note": "Fictional brand and product. Regional observations are published national indicators, cited and dated in the evidence section; one producer claim is labelled as reported.",
+    "order": 3,
+    "summary": "An illustrative chocolate bar set in Ashanti, Ghana — national indicators, a soil gap, and one producer claim marked as reported."
+  }
+]

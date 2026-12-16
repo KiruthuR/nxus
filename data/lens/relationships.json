@@ -1,0 +1,130 @@
+[
+  {
+    "id": "rel-coffee-obs-eth-water",
+    "product_id": "product-coffee-01",
+    "observation_id": "obs-eth-water",
+    "relationship_description": "Country-level context for the country where this product is positioned; not a product-level measurement.",
+    "relationship_scope": "country_context",
+    "confidence_note": "National statistic; illustrative of the production environment, not the product."
+  },
+  {
+    "id": "rel-coffee-obs-eth-soil",
+    "product_id": "product-coffee-01",
+    "observation_id": "obs-eth-soil",
+    "relationship_description": "No observation available; the dimension is recorded as an explicit gap for this product profile.",
+    "relationship_scope": "gap",
+    "confidence_note": "A gap is not a performance signal."
+  },
+  {
+    "id": "rel-coffee-obs-eth-forest",
+    "product_id": "product-coffee-01",
+    "observation_id": "obs-eth-forest",
+    "relationship_description": "Country-level context for the country where this product is positioned; not a product-level measurement.",
+    "relationship_scope": "country_context",
+    "confidence_note": "National statistic; illustrative of the production environment, not the product."
+  },
+  {
+    "id": "rel-coffee-obs-eth-agri",
+    "product_id": "product-coffee-01",
+    "observation_id": "obs-eth-agri",
+    "relationship_description": "Country-level context for the country where this product is positioned; not a product-level measurement.",
+    "relationship_scope": "country_context",
+    "confidence_note": "National statistic; illustrative of the production environment, not the product."
+  },
+  {
+    "id": "rel-coffee-obs-eth-irrigated",
+    "product_id": "product-coffee-01",
+    "observation_id": "obs-eth-irrigated",
+    "relationship_description": "Country-level context for the country where this product is positioned; not a product-level measurement.",
+    "relationship_scope": "country_context",
+    "confidence_note": "National statistic; illustrative of the production environment, not the product."
+  },
+  {
+    "id": "rel-cotton-obs-ind-water",
+    "product_id": "product-cotton-01",
+    "observation_id": "obs-ind-water",
+    "relationship_description": "Country-level context for the country where this product is positioned; not a product-level measurement.",
+    "relationship_scope": "country_context",
+    "confidence_note": "National statistic; illustrative of the production environment, not the product."
+  },
+  {
+    "id": "rel-cotton-obs-ind-soil",
+    "product_id": "product-cotton-01",
+    "observation_id": "obs-ind-soil",
+    "relationship_description": "Modelled soil context at one coordinate within the production region; not a farm measurement.",
+    "relationship_scope": "regional_point_context",
+    "confidence_note": "Point estimate from a global soil model; use with its limitation."
+  },
+  {
+    "id": "rel-cotton-obs-ind-forest",
+    "product_id": "product-cotton-01",
+    "observation_id": "obs-ind-forest",
+    "relationship_description": "Country-level context for the country where this product is positioned; not a product-level measurement.",
+    "relationship_scope": "country_context",
+    "confidence_note": "National statistic; illustrative of the production environment, not the product."
+  },
+  {
+    "id": "rel-cotton-obs-ind-agri",
+    "product_id": "product-cotton-01",
+    "observation_id": "obs-ind-agri",
+    "relationship_description": "Country-level context for the country where this product is positioned; not a product-level measurement.",
+    "relationship_scope": "country_context",
+    "confidence_note": "National statistic; illustrative of the production environment, not the product."
+  },
+  {
+    "id": "rel-cotton-obs-ind-irrigated",
+    "product_id": "product-cotton-01",
+    "observation_id": "obs-ind-irrigated",
+    "relationship_description": "Country-level context for the country where this product is positioned; not a product-level measurement.",
+    "relationship_scope": "country_context",
+    "confidence_note": "National statistic; illustrative of the production environment, not the product."
+  },
+  {
+    "id": "rel-cocoa-obs-gha-water",
+    "product_id": "product-cocoa-01",
+    "observation_id": "obs-gha-water",
+    "relationship_description": "Country-level context for the country where this product is positioned; not a product-level measurement.",
+    "relationship_scope": "country_context",
+    "confidence_note": "National statistic; illustrative of the production environment, not the product."
+  },
+  {
+    "id": "rel-cocoa-obs-gha-soil",
+    "product_id": "product-cocoa-01",
+    "observation_id": "obs-gha-soil",
+    "relationship_description": "No observation available; the dimension is recorded as an explicit gap for this product profile.",
+    "relationship_scope": "gap",
+    "confidence_note": "A gap is not a performance signal."
+  },
+  {
+    "id": "rel-cocoa-obs-gha-forest",
+    "product_id": "product-cocoa-01",
+    "observation_id": "obs-gha-forest",
+    "relationship_description": "Country-level context for the country where this product is positioned; not a product-level measurement.",
+    "relationship_scope": "country_context",
+    "confidence_note": "National statistic; illustrative of the production environment, not the product."
+  },
+  {
+    "id": "rel-cocoa-obs-gha-agri",
+    "product_id": "product-cocoa-01",
+    "observation_id": "obs-gha-agri",
+    "relationship_description": "Country-level context for the country where this product is positioned; not a product-level measurement.",
+    "relationship_scope": "country_context",
+    "confidence_note": "National statistic; illustrative of the production environment, not the product."
+  },
+  {
+    "id": "rel-cocoa-obs-gha-irrigated",
+    "product_id": "product-cocoa-01",
+    "observation_id": "obs-gha-irrigated",
+    "relationship_description": "Country-level context for the country where this product is positioned; not a product-level measurement.",
+    "relationship_scope": "country_context",
+    "confidence_note": "National statistic; illustrative of the production environment, not the product."
+  },
+  {
+    "id": "rel-cocoa-obs-gha-shade",
+    "product_id": "product-cocoa-01",
+    "observation_id": "obs-gha-shade",
+    "relationship_description": "A claim supplied by the illustrative producer; not independently verified.",
+    "relationship_scope": "producer_claim",
+    "confidence_note": "Treat as a claim, not a measurement."
+  }
+]

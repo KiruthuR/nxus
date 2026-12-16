@@ -1,147 +1,142 @@
-# nxus
+# nxus — Product Lens
 
-**Nxus explores a resource-aware economic architecture that makes ecological conditions behind production visible in economic decisions—and makes explicit how resulting value and benefits are shared.**
+**An evidence-first explorer for the water, soil and land behind everyday goods — and for what is still unknown.**
 
-**Concept stage · working public reference simulator · synthetic data · no pilot or customer**
+Concept-stage MVP · illustrative product profiles · sourced regional indicators · no scores, no rankings · no users, partners or pilots yet
+
+Live: **https://nxus-pi.vercel.app** · Repository: **https://github.com/KiruthuR/nxus**
 
 ---
 
-## What Nxus is testing
+## What Product Lens is
 
-Production decisions may account for saleable output while leaving ecological conditions behind it outside the decision. Nxus asks what changes when resource limits and assumptions are made visible, and when the rules for sharing modeled benefits can be inspected and challenged.
+Most product information helps someone choose: brand, type, origin, price, certification. It rarely says anything about the ecological conditions on which production rests.
 
-This is a research and product direction, not a validated market finding, proven differentiator or claim of user demand. The current project contains an open public simulator; it does not contain a selected commercial product or payer.
+Product Lens starts with a small set of everyday goods — one drink, one garment, one food — and asks four questions about each:
 
-### Two distinct tests
+| Dimension | What it examines | What it cannot tell you |
+|---|---|---|
+| **Water** | Freshwater pressure in the country of production (national water-stress indicator) | The water this product used |
+| **Soil** | Soil organic carbon, where a measured or modelled estimate exists | Whether this product's farming changed the soil |
+| **Land and ecosystems** | National forest and agricultural land shares | The land footprint of this product |
+| **Production resilience** | Share of agricultural land reported as irrigated | Whether this product or farm is resilient to shocks |
 
-| Track | Intended audience | Candidate work | Evidence still needed |
-|---|---|---|---|
-| **Commercial direction** | Not selected. Producers, producer organisations, communities, buyers, lenders, insurers, public programmes or resource-intensive operators may be research participants—not validated users or customers. | First identify a resource-aware decision, affected participants, payer and evidence needs. Loyalty conversion remains a separate candidate from earlier exploration, not the current Nxus wedge. | A specific problem and payer, permitted evidence, rule authority and credible next-step signal. None exists yet. |
-| **Public-interest demonstrator** | Researchers, developers, educators, public-interest technologists, community organisations and people affected by allocation rules | An open, interactive simulator showing how resource limits and two declared allocation rules affect a synthetic modeled outcome | Independent reproduction and critical review, including affected-user feedback where feasible. External review has not happened yet. |
+Each observation carries an **evidence status**, a source, geographic scope, reporting period, method and stated limitations. Where there is no reviewed observation, the page shows an explicit gap. There is no score, no ranking and no valuation.
 
-The public demonstrator tests whether a small resource-constrained model and its allocation rules can be inspected and reproduced. Its users and synthetic data do not validate a commercial direction.
+## The problem in one paragraph
 
-## What exists today
+A price tells you what you pay. It does not tell you what production depends on. Water, soil and land conditions are rarely visible in a product decision; where data exists it is scattered across statistical agencies and models with different scopes, units and years; and the usual fix — compressing everything into a sustainability rating — hides both the evidence and its gaps. Product Lens tries the opposite: make a small amount of evidence legible, cited, comparable only where comparison is valid, and honest about what is missing.
 
-- A static project site and an interactive browser simulator at `web/app/`.
-- One synthetic, one-period digital-service scenario with two activity options, energy and water constraints, and two allocation rules.
-- A dependency-free browser optimizer that recalculates the activity mix and right-hand finite-difference marginal values when a limit changes.
-- A downloadable run record containing the selected inputs, model outputs, allocation rules and marginal-value arithmetic.
-- A test that compares the public JSON data, its static-host copy and the embedded browser scenario.
-- Open repository documentation, source, fixtures and tests.
+## What exists in this release
 
-Nothing here represents a real service provider, participant, community, resource use, payment, ownership right or fair outcome. There is no selected payer, customer, partner, pilot, production account, token or settlement.
+- **Three illustrative product profiles** across three categories: coffee (`web/product-coffee.html`), cotton apparel (`web/product-cotton.html`) and cocoa/chocolate (`web/product-cocoa.html`). The framework is general; these are the first demonstrations.
+- **Four resource dimensions** per profile, shown as components: observation, evidence badge, plain-language meaning, source drawer, and “what this does not tell you”.
+- **16 observations** in `data/lens/observations.json`: **13 verified** (World Bank World Development Indicators and one ISRIC SoilGrids estimate), **1 reported** (an illustrative producer claim), **2 explicit gaps** (soil for Ethiopia and Ghana), all retrieved and accessed on **16 December 2026**.
+- **A working comparison** (`web/compare.html`) that places numeric indicators side by side only when unit, source, geographic scope and reporting year agree, and explains why when they do not.
+- **Local research capture**: feedback and session events stay in the browser; nothing is sent to a server. See `docs/evidence-model.md`.
+- **A public resource simulator** (`web/app/`), retained as the **Valuation Lab** research track — synthetic, separate from Product Lens and not used to score or value products.
+- **Open repository**: data, generator, tests, licence.
 
-The repository also retains an earlier synthetic agricultural reference implementation, kept separate from the general project narrative and reserved for a focused demonstration video. It is not the website's example and is not used by the public simulator. See [`docs/farmer-video-use-case.md`](docs/farmer-video-use-case.md) for its presentation boundary.
+## What is real, and what is fictional
 
-## Public simulator: data and worked result
+| | Status |
+|---|---|
+| Three product profiles (brands, product names, formats) | **Fictional / illustrative** — deliberately not real brands, farms, producers or certifications |
+| Regions (Yirgacheffe, Gujarat, Ashanti) | Real places, used as approximate positioning for the illustrative profiles |
+| Water stress, forest area, agricultural land, irrigated land | **Real**: World Bank WDI national indicators, values and years stated per observation, accessed 16 Dec 2026 |
+| Soil organic carbon (cotton profile only) | **Real modelled estimate**: ISRIC SoilGrids 2.0, 0–5 cm mean at 22.30°N 71.50°E, 76 dg/kg → 7.6 g/kg; not a farm sample |
+| Soil for Ethiopia and Ghana | **Gap** — no reviewed observation included |
+| Shade-grown claim (cocoa profile) | **Fictional producer claim**, shown as REPORTED, not verified |
+| Farm-level measurements, users, partners, pilots, customers | **Do not exist** |
+| Scores, rankings, prices, valuations | **Not produced by Product Lens** |
 
-The canonical scenario is [`data/public-scenario.json`](data/public-scenario.json). Its hosted copy is [`web/app/scenario-data.json`](web/app/scenario-data.json); the public simulator test checks that both match the embedded browser inputs exactly.
-
-All values below are **synthetic assumptions and conditional model outputs**, not measurements:
-
-| Input or output | Published baseline |
-|---|---:|
-| Basic service | 10 MVU benefit; 2 kWh and 1 L per unit; maximum 100 units |
-| High-compute service | 18 MVU benefit; 5 kWh and 3 L per unit; maximum 100 units |
-| Energy limit | 300 kWh |
-| Water limit | 180 L |
-| Optimized mix | 100 basic-service units and 20 high-compute units |
-| Modeled objective | 1,360 MVU |
-| Energy | 300 / 300 kWh, binding; marginal value 3.6 MVU/kWh |
-| Water | 160 / 180 L, 20 L headroom; marginal value 0 MVU/L |
-
-**MVU means “modeled value unit”; it is not currency, revenue, social value or a market price.** The objective maximizes the stated coefficients inside the stated constraints; it does not identify a real-world optimum.
-
-After optimization, two declared allocation rules are applied to the same 1,360 MVU:
-
-| Allocation rule | Operator | Contributors |
-|---|---:|---:|
-| 80% / 20% | 1,088 MVU | 272 MVU |
-| 50% / 50% | 680 MVU | 680 MVU |
-
-The shares are scenario-author assumptions, not a fairness finding, ownership record, entitlement or payment. The scenario names its authority as “Scenario author”, version 1, and states that affected users have not reviewed it.
-
-### Calculation
-
-Let `x_b` be basic-service units and `x_h` high-compute units. The simulator maximizes:
-
-```text
-10 x_b + 18 x_h
-
-subject to:
-  2 x_b + 5 x_h <= energy limit
-  x_b + 3 x_h <= water limit
-  0 <= x_b, x_h <= 100
-```
-
-At the baseline, the basic-service upper bound is 100. This uses 200 kWh and 100 L. The remaining 100 kWh permits 20 high-compute units, using another 100 kWh and 60 L. The modeled total is `100 × 10 + 20 × 18 = 1,360 MVU`.
-
-For each resource constraint `r`, the simulator raises only that limit by `ε` and resolves:
-
-```text
-shadow_price_r = ( V(b + ε e_r) − V(b) ) / ε
-ε = 0.0001 × limit
-```
-
-One additional kWh permits `18 / 5 = 3.6` MVU in the baseline regime. Water has headroom, so its small relaxation does not change the objective and its marginal value is zero. Both results depend on the current coefficients, limits and solver; neither is a market price.
-
-The full record contract is in [`docs/initial-data-model.md`](docs/initial-data-model.md). The worked baseline and its caveats are in [`docs/worked-calculation.md`](docs/worked-calculation.md).
-
-## Assumptions and limitations
-
-1. **Synthetic inputs only.** No real service, user, community, operator or resource use is represented.
-2. **One period, linear and static.** Benefits and resource use are fixed per unit; modeled activity levels can be fractional. The simulator omits uncertainty, time, quality and interactions between periods.
-3. **The objective is a choice.** The benefit coefficients are invented. MVU is not money, a market price or a measure of public value.
-4. **Marginal values are local model outputs.** A finite difference can change when the active constraints change. Degeneracy can permit multiple valid marginal values.
-5. **Allocation shares are assumptions.** The simulator compares consequences of authored rules; it cannot establish fairness, legitimacy, consent, ownership or entitlement.
-6. **Authority metadata is not governance.** The fixture records a named author and version, but no affected-user review or legitimate governing institution exists.
-7. **No live transactions.** The simulator does not connect to accounts, convert loyalty points, issue claims, move funds or settle obligations.
-8. **No independent review yet.** Tests demonstrate reproducibility of the implementation, not truth of assumptions or usefulness to real users.
-
-See [`docs/limitations.md`](docs/limitations.md) and [`docs/data-governance.md`](docs/data-governance.md) for the wider project boundaries.
-
-## Run and test
-
-The static site and public simulator have no build step, external fonts, CDN assets, analytics or network data requests.
+## Try it locally
 
 ```bash
-# Open the site and simulator directly, or serve the static web directory:
-python3 -m http.server 8000 --directory web
-# Visit http://localhost:8000/ and http://localhost:8000/app/
-
-# Public simulator scenario, baseline and sensitivity tests:
-node web/app/tests/public-simulator.test.js
-
-# Retained earlier reference-engine and browser parity tests:
-python3 engine/tests/test_lp.py
-python3 engine/tests/test_engine.py
-python3 models/resource_accounting.py
-python3 models/shadow_price_model.py
-python3 tests/test_models.py
-node web/app/tests/lp.test.js
-
-# Regenerate the presentation deck:
-npm install
-npm run build:deck
+python -m http.server 8080 --directory web
+# open http://localhost:8080/          (Product Lens home)
+#      http://localhost:8080/explore.html
+#      http://localhost:8080/compare.html
+#      http://localhost:8080/app/       (Valuation Lab simulator)
 ```
 
-The public simulator uses `web/app/lp.js` and `web/app/simulator.js`; it runs locally in the browser. Its test covers JSON parity, the 1,360 MVU baseline, activity levels, feasibility, energy and water marginal values, both allocation calculations and a changed-limit result.
+No build step is needed to view the site; the Python standard library is the only requirement. The pages also open directly from `file://`.
 
-The retained earlier engine uses the synthetic agricultural scenario in `data/scenario.json`. Its plot-level data and optimizer coefficients are separate illustrations, not a reconciled dataset. They are not loaded by the public simulator. Keep that example confined to the demonstration video and its supporting repository notes.
+## Evidence model in brief
 
-## Website hosting and release boundary
+- **Verified source** — a documented dataset or statistic reviewed and cited by us, with scope, period and limitation.
+- **Reported claim** — supplied by a producer or brand, not independently verified.
+- **Illustrative** — a fictional profile used to demonstrate the method.
+- **Not known** — no reviewed observation included; shown as a gap, never as good or poor performance.
 
-[`vercel.json`](vercel.json) configures a static deployment: `web/` is the output directory, there is no build command, clean URLs are enabled, and response headers set `X-Content-Type-Options` and `Referrer-Policy`. Internal site links and assets are relative. The published routes include `/`, `/method`, `/application`, `/about` and `/app/`.
+**Comparability rules:** same indicator, unit, observation type, source/method family, geographic scope level and reporting year. Otherwise the comparison says why — for example irrigated land is 2020 for Ethiopia and 2024 for India and Ghana, so Ethiopia is not compared directly on that row; and soil is reviewed only for cotton, so it is not compared across products.
 
-The Vercel configuration and local routes have been checked for this task. **No deployment has been made or approved.** Before a future release, review the checklist in [`docs/deployment-checklist.md`](docs/deployment-checklist.md), confirm the intended production domain and account, and approve the release separately.
+Full details: `docs/evidence-model.md` and the read-only `web/methodology.html`.
 
-## Pitch deck
+## Repository map
 
-The PowerPoint is `decks/nxus_Deck_2026-12-13.pptx`. Its source is [`scripts/build-deck.js`](scripts/build-deck.js); it follows the site's paper, ink, green and rust palette and uses the same project status labels and public simulator baseline.
+```
+nxus/
+├── README.md · LICENSE · CONTRIBUTING.md · vercel.json
+├── web/                      Product Lens site (static, no build step)
+│   ├── index.html            home
+│   ├── explore.html          catalogue (generated)
+│   ├── product-*.html        three profiles (generated)
+│   ├── compare.html          comparison + feedback
+│   ├── for-business.html     commercial use and pilot enquiry
+│   ├── methodology.html      evidence, comparability, sources, limitations
+│   ├── about.html · lab.html · deck.html
+│   ├── assets/               tokens.css · lens.css · lens.js · compare-logic.js · lens-data.js (generated)
+│   └── app/                  public resource simulator (Valuation Lab)
+├── data/
+│   ├── lens/                 products · regions · dimensions · observations · relationships · sources
+│   └── …                     synthetic fixtures for the simulator and value model
+├── scripts/build_lens.py     generates explore.html, product-*.html, lens-data.js, relationships.json
+├── docs/                     evidence-model · data-model · 02-model (Lab) · limitations · decisions · data-governance · research-foundations
+├── engine/ · models/ · tests/  the Valuation Lab value model and its tests
+└── web/assets/tests/         Node tests for the comparability rules
+```
 
-## Licences
+## How the data works
 
-- Source code: MIT.
-- Documentation and data: CC BY 4.0.
-- All simulator figures: synthetic assumptions and model outputs; label them as such if reused.
+`data/lens/*.json` is the single source of truth for Product Lens. Run the generator after editing data:
+
+```bash
+python scripts/build_lens.py
+```
+
+It writes `data/lens/relationships.json` (explicit product–observation links), `web/explore.html`, the three `web/product-*.html` pages, and `web/assets/lens-data.js` used by the comparison and feedback UI. `docs/data-model.md` documents every field and the update workflow.
+
+## Tests
+
+```bash
+python tests/test_lens_data.py        # 6 tests: data integrity, evidence rules, retrieved values, pages
+node web/assets/tests/compare-logic.test.js   # 13 checks: comparability rules
+python tests/test_models.py           # 13 tests: Valuation Lab models layer
+python engine/tests/test_lp.py        # 5 tests: simplex optimiser
+python engine/tests/test_engine.py    # 7 tests: model, claims, clearing
+node web/app/tests/lp.test.js         # 11 tests: simulator optimiser
+node web/app/tests/public-simulator.test.js
+```
+
+## Valuation Lab (separate research track)
+
+The Lab is a synthetic, one-period model of how a resource limit can become a marginal value: two digital-service activities, energy and water limits, an optimum of 1,360 MVU, a binding energy limit worth 3.6 MVU/kWh, and two explicit allocation rules (80/20 and 50/50). MVU is a modelled comparison unit, not money. It is **not** used to score, rank or value products in Product Lens.
+
+- Open the simulator: `web/app/`
+- Read the model: `docs/02-model.md`
+
+## What this is not
+
+Not a sustainability score, ranking, certification, audit, valuation or financial advice. Not a measurement of any particular farm. Not a real product catalogue: the brands are fictional. Not a claim that user research has happened — there are no users, partners or pilots yet.
+
+## Next
+
+1. User research: can a reader distinguish a verified source from a reported claim and explain one thing they learned? Do the four dimensions feel relevant?
+2. Deepen the evidence: better soil coverage, more regional sources and (later, with consent and governance) farm-level data.
+3. Test a commercial use case with one category and one region, and only then consider valuation or exchange work in the Lab.
+
+## Licence and contact
+
+Code: MIT. Documentation and data: CC BY 4.0. No external fonts, trackers or third-party scripts.
+Nxus, Nairobi · mrkiruthu@gmail.com · https://www.linkedin.com/in/ryan-kiruthu/

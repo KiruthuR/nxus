@@ -2,10 +2,10 @@
 
 Synthetic video example · reference implementation notes · version 0.2 · 13 December 2026
 
-> **Scope:** this is a synthetic agricultural example retained for its focused demonstration
-> video and supporting repository documentation. It is not the public simulator's scenario, the
-> website's general Nxus story or evidence about a real producer, field or outcome. See
-> [`worked-calculation.md`](worked-calculation.md) for the current digital-service simulator.
+> **Scope:** this is a synthetic agricultural example retained for the Valuation Lab. It is not
+> the Product Lens evidence base, the public simulator's scenario, or evidence about a real
+> producer, field or outcome. The public simulator is at `web/app/`; the Product Lens data model
+> is described in [`evidence-model.md`](evidence-model.md) and [`data-model.md`](data-model.md).
 
 This document describes the model in [`engine/`](../engine/shadow_price.py): a linear program,
 a finite-difference shadow-price routine, a claim function and a netting

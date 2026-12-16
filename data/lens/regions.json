@@ -1,0 +1,35 @@
+[
+  {
+    "id": "region-eth-yirgacheffe",
+    "name": "Yirgacheffe",
+    "country": "Ethiopia",
+    "country_code": "ETH",
+    "region": "Gedeo Zone, southern Ethiopia",
+    "latitude": 6.16,
+    "longitude": 38.2,
+    "geographic_precision": "approximate regional centre",
+    "description": "A coffee-growing area in southern Ethiopia. The product is positioned here for an illustrative profile; the resource observations that follow are country-level indicators for Ethiopia."
+  },
+  {
+    "id": "region-ind-gujarat",
+    "name": "Gujarat",
+    "country": "India",
+    "country_code": "IND",
+    "region": "Gujarat, western India",
+    "latitude": 22.3,
+    "longitude": 71.5,
+    "geographic_precision": "approximate state centre",
+    "description": "A cotton-growing state in western India. The product is positioned here for an illustrative profile; the resource observations that follow are country-level indicators for India, except the soil estimate, which is a modelled point value within Gujarat."
+  },
+  {
+    "id": "region-gha-ashanti",
+    "name": "Ashanti",
+    "country": "Ghana",
+    "country_code": "GHA",
+    "region": "Ashanti Region, southern Ghana",
+    "latitude": 6.69,
+    "longitude": -1.62,
+    "geographic_precision": "approximate regional centre",
+    "description": "A cocoa-growing region in southern Ghana. The product is positioned here for an illustrative profile; the resource observations that follow are country-level indicators for Ghana."
+  }
+]

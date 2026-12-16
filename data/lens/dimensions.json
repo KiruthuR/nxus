@@ -1,0 +1,42 @@
+[
+  {
+    "id": "water",
+    "slug": "water",
+    "name": "Water",
+    "short": "Freshwater pressure",
+    "unit": "%",
+    "description": "The availability of freshwater relative to how much is withdrawn in the country where a product is made.",
+    "interpretation_guidance": "A national water-stress indicator describes pressure on a country's freshwater resources. It is context for where a product is produced. It is not the water used to make this product.",
+    "does_not_tell_you": "It does not measure the water consumed or polluted in producing this product, or whether the producer uses water efficiently."
+  },
+  {
+    "id": "soil",
+    "slug": "soil",
+    "name": "Soil",
+    "short": "Soil organic carbon",
+    "unit": "g/kg",
+    "description": "The condition of soils where a product is grown, with soil organic carbon as the first indicator.",
+    "interpretation_guidance": "Soil organic carbon is a property of a place, measured or modelled. It does not by itself show whether this product's farming improved or degraded the soil.",
+    "does_not_tell_you": "It does not tell you how this product's production changed the soil, or whether the soil is healthy in other respects."
+  },
+  {
+    "id": "land_ecosystems",
+    "slug": "land-ecosystems",
+    "name": "Land and ecosystems",
+    "short": "Land cover",
+    "unit": "% of land area",
+    "description": "Land cover and the wider ecosystem context around production: how much land is forest, how much is agricultural.",
+    "interpretation_guidance": "National land-cover shares describe the landscape of a country. They do not show the land footprint of this product, or whether its own production expanded or spared forest.",
+    "does_not_tell_you": "It does not measure biodiversity, habitat loss attributable to this product, or the condition of a particular farm."
+  },
+  {
+    "id": "resilience",
+    "slug": "resilience",
+    "name": "Production resilience",
+    "short": "Irrigation context",
+    "unit": "% of agricultural land",
+    "description": "Structural factors that shape how exposed production is to environmental change and shocks. The first indicator is the share of agricultural land reported as irrigated.",
+    "interpretation_guidance": "Irrigation share is a structural indicator of how agricultural production depends on infrastructure or rainfall. It is a context factor, not a prediction of resilience, yield or risk for this product.",
+    "does_not_tell_you": "It does not predict whether this product will thrive or fail under climate change, or measure the resilience of a particular farm."
+  }
+]
