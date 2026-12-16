@@ -172,6 +172,8 @@ The redesigned site is built and reviewed on the preview branch first. The found
 *Why:* founder instruction and the project's publication rule.
 
 **D-43 · Unmerged experience branches are not authoritative.** · 17 Dec 2026
-The remote branches `experience/economic-system-explorer` and `experience/interactive-treatise` remain unmerged experimental work. They are not part of this preview and are not authoritative. Their use of external Google Fonts is not adopted.
+The remote branches `experience/economic-system-explorer` and `experience/interactive-treatise` were unmerged experimental work when the Field preview branch was created. They are not part of this preview and are not authoritative. Their use of external Google Fonts is not adopted.
 *Why:* canonical-branch discipline; a different visual system and external font dependencies are not part of the approved Field/Instrument direction.
+
+*Subsequent event (16 December 2026, 23:43 UTC):* The owner merged PR #1 (`experience/economic-system-explorer`) into `main` at `04e0360` while the Field preview was in progress. `main` now adds `/experience.html`, `/research.html`, and `web/assets/experience.css` and `.js` in a separate visual system. The Field preview was cut from the prior `main` and has Field pages at the same routes. This overlap requires founder direction before the preview is merged or published. The `experience/interactive-treatise` branch remains unmerged. See `AUTHORITATIVE-SOURCES.md` §§2 and 7.
 

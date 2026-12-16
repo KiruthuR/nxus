@@ -2,11 +2,13 @@
 
 **Purpose.** This file is the single index of authoritative sources for the nxus project. It records which version, document and branch governs a decision. Where sources conflict, the conflict is recorded rather than silently resolved.
 
-**Last verified:** 17 December 2026  
+**Last verified:** 17 December 2026 (the canonical repository was rechecked during preview work)  
 **Canonical repository:** https://github.com/KiruthuR/nxus  
 **Canonical branch:** `main`  
-**Canonical commit at last verification:** `6762132ee4e55d476efd88e6226aa7e9fcfbc9c3`  
+**Canonical commit at last verification:** `04e03604c74197e72211cc6b66931592b2f7b07a`  
 **Working preview branch:** `preview/field-compass` (not canonical until merged)
+
+**Canonical movement:** `main` advanced during the Field preview build. PR #1 merged `experience/economic-system-explorer` into `main` at 16 December 2026, 23:43 UTC (commit `04e0360`). The preview branch was cut from the previous `main` (`6762132`) and does not yet contain that merge. The route overlap is recorded in sections 2 and 7; the preview must not be merged until it is resolved.
 
 ## 1. Authority order
 
@@ -24,11 +26,9 @@
 
 - The local folder `C:\Users\HomePC\Documents\deepseek-harness\default-workspace\nxus` is **not canonical**. It is an older, pre-Product-Lens snapshot without git history. Preserve it as historical reference.
 - The public website is built from `main`. A preview branch is never authoritative until it is merged.
-- The following remote branches exist but are **not merged or authoritative**:
-  - `experience/economic-system-explorer`
-  - `experience/interactive-treatise`
-  These were exploratory implementations. They use external Google Fonts and a separate visual system; do not merge or publish them without review. They are not part of the current preview unless explicitly approved.
-- The `preview/field-compass` branch contains the current preview work, including the founder-approved inclusion of the pending review and East Africa changes. It is not canonical until merged into `main`.
+- `experience/economic-system-explorer` was merged into `main` through PR #1 on 16 December 2026 (merge commit `04e0360`). It is now part of canonical `main` and adds a system explorer at `/experience.html`, a research framework at `/research.html`, and `web/assets/experience.css` and `web/assets/experience.js`. It uses a separate visual system; its stylesheet still imports Google Fonts and its copy uses the brand name with an initial capital in places. Those conflicts with current project rules are unresolved if the merged work is retained.
+- `experience/interactive-treatise` remains unmerged and is not authoritative.
+- The `preview/field-compass` branch contains the current Field preview work, including the founder-approved inclusion of the pending review and East Africa changes. It was cut from `6762132` and does not yet contain PR #1. It has Field pages at `/experience.html` and `/research.html` that overlap with the merged main pages. It is not canonical until merged.
 
 ## 3. Founder-approved source decisions
 
@@ -72,6 +72,7 @@
 ## 6. Maintenance
 
 - Update the canonical commit in this file when `main` changes in a way that matters to the current work.
+- Re-check `main` before merging a preview. If it has advanced, fetch and compare the new commits; record overlapping routes and merged contributions before rebasing.
 - Record new founder instructions in `docs/decisions.md` and, where relevant, in this index.
 - Do not put secrets, credentials or personal sensitive data in this repository.
 - If a source is not present, request it rather than reconstructing it from memory or speculation.
@@ -80,7 +81,7 @@
 
 - **Stakeholder-right scope.** The earlier working-copy governance page is producer-first, non-transferable and excludes consumers. The later mandatory concept note includes producers, supply-chain participants, commercial customers, consumers and research/institutional participants, and leaves fungibility/transferability open. This preview uses the later note for the proposition and public explanation. The old page is retained only for history and redirects to the stakeholder-rights page.
 - **Compass vocabulary.** Earlier pages use Data, Assessment, Valuation and Exchange. The current public framing uses Source, Weigh, Navigate and Exchange, with the older names retained only where referring to the treatise or the historical product architecture.
-- **Preview branches.** The two `experience/*` branches use a different visual system and external Google Fonts. They are not merged or authoritative.
+- **Main advanced during the preview; routes overlap.** PR #1 merged `experience/economic-system-explorer` into `main` at 16 December 2026, 23:43 UTC (commit `04e0360`). Main now serves a system explorer at `/experience.html` and a research framework at `/research.html` in a separate visual system; the Field preview also has different pages at those routes. Do not merge or publish the preview until the founder resolves this. The merged page's external Google Fonts import, capitalised brand copy and older terminology also conflict with current project rules. The other branch, `experience/interactive-treatise`, remains unmerged.
 - **Old local root.** The folder `default-workspace/nxus` is not the repository; it is an archive.
 - **Scenario checksum.** The canonical root and working line have identical parsed scenario values but different byte hashes. Fixture integrity is unchanged. See `docs/data-governance.md` and the protected-assets inventory from the Phase 1 audit.
 
