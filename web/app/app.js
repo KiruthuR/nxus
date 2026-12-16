@@ -5,7 +5,7 @@
    nothing is fetched, stored or hardcoded. The page works from file://.
 
    This file also exposes its pure functions (buildProblem, computeClaim,
-   computeClearing, evaluate, formatters) as window.NXUS.app in the browser and
+   computeClearing, evaluate, formatters) as window.nxus.app in the browser and
    as module.exports under Node, so tests/lp.test.js exercises exactly the code
    the dashboard runs. DOM work only starts when a document exists.
 */
@@ -795,7 +795,7 @@
   }
 
   function init() {
-    var nxus = root.NXUS || {};
+    var nxus = root.nxus || {};
     var scenario = nxus.scenario;
     var lp = nxus.lp;
 
@@ -847,8 +847,8 @@
   if (typeof module === "object" && module.exports) {
     module.exports = api;
   } else {
-    root.NXUS = root.NXUS || {};
-    root.NXUS.app = api;
+    root.nxus = root.nxus || {};
+    root.nxus.app = api;
   }
 
   if (typeof document !== "undefined") {

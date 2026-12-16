@@ -1,142 +1,128 @@
-# nxus — Product Lens
+# nxus
 
-**An evidence-first explorer for the water, soil and land behind everyday goods — and for what is still unknown.**
+**Open economic intelligence for the value behind every product.**
 
-Concept-stage MVP · illustrative product profiles · sourced regional indicators · no scores, no rankings · no users, partners or pilots yet
+nxus is building open economic intelligence infrastructure that connects the ecological and productive foundations of goods to how they are measured, assessed, valued and exchanged.
 
-Live: **https://nxus-pi.vercel.app** · Repository: **https://github.com/KiruthuR/nxus**
+**Stage:** early-stage venture with a working demonstrator. The current demonstrator covers the evidence and comparison layer for three illustrative product profiles using sourced public indicators. Product-level measurement, assessment scoring, valuation and QR-linked identity are in development or designed. No customers, pilots or partners yet.
+
+**Live demonstrator:** https://nxus-pi.vercel.app · **Repository:** https://github.com/KiruthuR/nxus
 
 ---
 
-## What Product Lens is
+## The proposition
 
-Most product information helps someone choose: brand, type, origin, price, certification. It rarely says anything about the ecological conditions on which production rests.
+A product has a price, but that price rarely tells us what it actually takes to produce it, what ecological conditions make it possible, or who receives the value created along the way. nxus is building the infrastructure to make those relationships visible and economically consequential.
 
-Product Lens starts with a small set of everyday goods — one drink, one garment, one food — and asks four questions about each:
+The platform has four connected capabilities:
 
-| Dimension | What it examines | What it cannot tell you |
-|---|---|---|
-| **Water** | Freshwater pressure in the country of production (national water-stress indicator) | The water this product used |
-| **Soil** | Soil organic carbon, where a measured or modelled estimate exists | Whether this product's farming changed the soil |
-| **Land and ecosystems** | National forest and agricultural land shares | The land footprint of this product |
-| **Production resilience** | Share of agricultural land reported as irrigated | Whether this product or farm is resilient to shocks |
+| Layer | Capability | What it does | Status |
+|---|---|---|---|
+| **nxus Data** | Measure | Water, soil, land, energy, practices, origin and supply-chain information — direct measurement, remote sensing, models, producer reports, public statistics | Public regional indicators and evidence records in the demonstrator; product and producer records in development |
+| **nxus Assessment** | Evaluate | Product and producer profiles, dimension-specific scoring, benchmarking, confidence, transparent assessment records | Designed and in development; no published score yet |
+| **nxus Valuation** | Value | Environmental cost estimation, scarcity signals, shadow prices, resource-adjusted valuation, scenario analysis | Synthetic shadow-price simulator and open value model exist; product-level valuation in development |
+| **nxus Exchange** | Participate | How measurement and valuation inform exchange, allocation, producer participation, ownership and governance | Designed and proposed; no live currency, token or settlement |
 
-Each observation carries an **evidence status**, a source, geographic scope, reporting period, method and stated limitations. Where there is no reviewed observation, the page shows an explicit gap. There is no score, no ranking and no valuation.
+## Why now
 
-## The problem in one paragraph
+- **EU deforestation rules apply to coffee.** From 30 December 2026, medium and large operators placing coffee and other listed commodities on the EU market must meet due-diligence obligations; micro and small operators follow on 30 June 2027 ([European Commission Access2Markets, 28 Jan 2026](https://trade.ec.europa.eu/access-to-markets/en/news/delay-until-december-2026-and-other-developments-implementation-eudr-regulation)).
+- **Digital Product Passports are coming product by product.** The ESPR delegated act for textiles, carrying textile-specific DPP requirements, is planned for adoption in Q4 2027 ([European Commission DG GROW, accessed 16 Dec 2026](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/textile-apparel_en)).
+- **Corporate reporting is being phased in.** CSRD reporting starts for FY2027 for EU companies with 1,000+ employees and €450m+ turnover; the simplified CSDDD applies from 26 July 2029 to very large companies ([Covington & Burling on Directive (EU) 2026/470, 27 Feb 2026](https://www.cov.com/en/news-and-insights/insights/2026/02/eu-csddd-csrd-omnibus-published-in-official-journal-transposition-delegated-acts-and-guidelines-are-next)).
+- **The market is forming.** Digital Product Passport platforms are estimated at $0.27bn in 2025, projected to $1.8bn by 2030 (about 46% CAGR), while few companies have begun preparation ([Policy2050 via Research and Markets, Mar 2026](https://www.researchandmarkets.com/reports/6233902/digital-product-passport-dpp-platforms)).
+- **The origin is here.** Ethiopia exported a record $3bn of coffee in FY2025/26, produced by more than four million smallholder farmers ([Ethiopian News Agency via AllAfrica, 3 Jul 2026](https://allafrica.com/stories/202607030377.html)).
 
-A price tells you what you pay. It does not tell you what production depends on. Water, soil and land conditions are rarely visible in a product decision; where data exists it is scattered across statistical agencies and models with different scopes, units and years; and the usual fix — compressing everything into a sustainability rating — hides both the evidence and its gaps. Product Lens tries the opposite: make a small amount of evidence legible, cited, comparable only where comparison is valid, and honest about what is missing.
+## What works today
 
-## What exists in this release
+The public demonstrator at `/explore` contains:
 
-- **Three illustrative product profiles** across three categories: coffee (`web/product-coffee.html`), cotton apparel (`web/product-cotton.html`) and cocoa/chocolate (`web/product-cocoa.html`). The framework is general; these are the first demonstrations.
-- **Four resource dimensions** per profile, shown as components: observation, evidence badge, plain-language meaning, source drawer, and “what this does not tell you”.
-- **16 observations** in `data/lens/observations.json`: **13 verified** (World Bank World Development Indicators and one ISRIC SoilGrids estimate), **1 reported** (an illustrative producer claim), **2 explicit gaps** (soil for Ethiopia and Ghana), all retrieved and accessed on **16 December 2026**.
-- **A working comparison** (`web/compare.html`) that places numeric indicators side by side only when unit, source, geographic scope and reporting year agree, and explains why when they do not.
-- **Local research capture**: feedback and session events stay in the browser; nothing is sent to a server. See `docs/evidence-model.md`.
-- **A public resource simulator** (`web/app/`), retained as the **Valuation Lab** research track — synthetic, separate from Product Lens and not used to score or value products.
-- **Open repository**: data, generator, tests, licence.
+- **Three illustrative product profiles** — coffee (Highland Roast), cotton apparel (Field Cotton Tee), cocoa (Dark Chocolate 70%). Brands and products are fictional; they are placed in real producing regions: Yirgacheffe (Ethiopia), Gujarat (India), Ashanti (Ghana).
+- **Four resource dimensions** per profile: water, soil, land and ecosystems, production resilience.
+- **16 observations** in `data/lens/observations.json`: **13 verified** sourced indicators (World Bank World Development Indicators; one ISRIC SoilGrids 2.0 modelled estimate), **1 reported** producer claim (illustrative) and **2 explicit gaps** (soil for Ethiopia and Ghana), all accessed 16 December 2026.
+- **Evidence badges, provenance, limitations and plain-language meaning** beside every observation; a "what we do not know" section on every profile.
+- **Comparison** (`/compare`) that places numeric indicators side by side only when indicator, unit, observation type, source, scope and reporting year match — and explains refusals.
+- **Local research capture**: feedback and session events remain in the browser; nothing is sent to a server automatically.
+- **A synthetic shadow-price simulator** (`/app/`) and open linear value model (`engine/`, `models/`, `docs/02-model.md`).
+- **This repository**: data, generator, tests, licence.
 
-## What is real, and what is fictional
+**Not in the demonstrator:** product-level measurements, supplier data, assessment scores, product valuation, QR-linked identity, users, customers or pilots. See the status table on the [platform page](https://nxus-pi.vercel.app/platform).
+
+## What is real, illustrative or in development
 
 | | Status |
 |---|---|
-| Three product profiles (brands, product names, formats) | **Fictional / illustrative** — deliberately not real brands, farms, producers or certifications |
-| Regions (Yirgacheffe, Gujarat, Ashanti) | Real places, used as approximate positioning for the illustrative profiles |
-| Water stress, forest area, agricultural land, irrigated land | **Real**: World Bank WDI national indicators, values and years stated per observation, accessed 16 Dec 2026 |
-| Soil organic carbon (cotton profile only) | **Real modelled estimate**: ISRIC SoilGrids 2.0, 0–5 cm mean at 22.30°N 71.50°E, 76 dg/kg → 7.6 g/kg; not a farm sample |
-| Soil for Ethiopia and Ghana | **Gap** — no reviewed observation included |
-| Shade-grown claim (cocoa profile) | **Fictional producer claim**, shown as REPORTED, not verified |
-| Farm-level measurements, users, partners, pilots, customers | **Do not exist** |
-| Scores, rankings, prices, valuations | **Not produced by Product Lens** |
+| World Bank indicators (water stress, forest area, agricultural land, irrigated land) | **Verified source**: national statistics, years stated per observation, accessed 16 Dec 2026 |
+| Soil organic carbon (cotton profile) | **Verified source**: ISRIC SoilGrids 2.0 modelled point, 22.30°N 71.50°E, 76 dg/kg → 7.6 g/kg; not a farm sample |
+| Soil (coffee, cocoa profiles) | **Explicit gap** — no reviewed observation included |
+| Cascades: products, brands, shade-grown claim | **Illustrative** (fictional) — no real brand, farm or certification is represented |
+| Product-level measurement, assessment scoring, QR identity, valuation | **In development / designed** — described, not claimed as implemented |
+| Users, customers, partners, revenue | **None yet** |
 
-## Try it locally
+## Business model and first go-to-market
 
-```bash
-python -m http.server 8080 --directory web
-# open http://localhost:8080/          (Product Lens home)
-#      http://localhost:8080/explore.html
-#      http://localhost:8080/compare.html
-#      http://localhost:8080/app/       (Valuation Lab simulator)
-```
+Consumers would use the QR-linked product identity free. Commercial customers — exporters, brands, manufacturers, retailers, importers, lenders and insurers — would pay for product and supplier assessment, data integration, benchmarking, reporting and access to the platform. Producers are not charged for access to their own data, and participation is not conditional on surrendering data rights.
 
-No build step is needed to view the site; the Python standard library is the only requirement. The pages also open directly from `file://`.
-
-## Evidence model in brief
-
-- **Verified source** — a documented dataset or statistic reviewed and cited by us, with scope, period and limitation.
-- **Reported claim** — supplied by a producer or brand, not independently verified.
-- **Illustrative** — a fictional profile used to demonstrate the method.
-- **Not known** — no reviewed observation included; shown as a gap, never as good or poor performance.
-
-**Comparability rules:** same indicator, unit, observation type, source/method family, geographic scope level and reporting year. Otherwise the comparison says why — for example irrigated land is 2020 for Ethiopia and 2024 for India and Ghana, so Ethiopia is not compared directly on that row; and soil is reviewed only for cotton, so it is not compared across products.
-
-Full details: `docs/evidence-model.md` and the read-only `web/methodology.html`.
+The first market is **coffee**: East African exporters, processors and cooperatives selling into the EU, and the EU buyers, roasters and importers who need due-diligence evidence. The first offer is a fixed-fee, 90-day paid pilot on one product line and one region. Pricing hypotheses are being tested with early partners and are not published as a rate card.
 
 ## Repository map
 
 ```
 nxus/
 ├── README.md · LICENSE · CONTRIBUTING.md · vercel.json
-├── web/                      Product Lens site (static, no build step)
-│   ├── index.html            home
-│   ├── explore.html          catalogue (generated)
-│   ├── product-*.html        three profiles (generated)
-│   ├── compare.html          comparison + feedback
-│   ├── for-business.html     commercial use and pilot enquiry
-│   ├── methodology.html      evidence, comparability, sources, limitations
-│   ├── about.html · lab.html · deck.html
-│   ├── assets/               tokens.css · lens.css · lens.js · compare-logic.js · lens-data.js (generated)
-│   └── app/                  public resource simulator (Valuation Lab)
-├── data/
-│   ├── lens/                 products · regions · dimensions · observations · relationships · sources
-│   └── …                     synthetic fixtures for the simulator and value model
-├── scripts/build_lens.py     generates explore.html, product-*.html, lens-data.js, relationships.json
-├── docs/                     evidence-model · data-model · 02-model (Lab) · limitations · decisions · data-governance · research-foundations
-├── engine/ · models/ · tests/  the Valuation Lab value model and its tests
-└── web/assets/tests/         Node tests for the comparability rules
+├── web/                       static site, no build step
+│   ├── index.html             home: problem, why now, platform, journey, stage
+│   ├── platform.html          Measure → Assess → Value → Exchange architecture
+│   ├── explore.html           demonstrator catalogue (generated)
+│   ├── product-*.html         three evidence profiles (generated)
+│   ├── passport-coffee.html   concept QR-linked product identity
+│   ├── compare.html           evidence comparison and feedback
+│   ├── for-business.html      customer problems, pilot process
+│   ├── methodology.html       evidence, assessment and valuation method
+│   ├── valuation.html         valuation layer and synthetic simulator
+│   ├── about.html · contact.html · deck.html · lab.html (redirect)
+│   ├── assets/                tokens.css · lens.css · lens.js · compare-logic.js · lens-data.js (generated) · img/ (deck screenshots)
+│   └── app/                   synthetic valuation simulator
+├── data/lens/                 products, regions, dimensions, observations, relationships, sources
+├── data/                      synthetic fixtures for the simulator and value model
+├── scripts/                   build_site.py · build_lens.py · check_links.py
+├── docs/                      evidence-model · data-model · market-and-competition · roadmap · limitations · decisions · data-governance · 02-model · research-foundations
+├── engine/ · models/ · tests/  value model and tests
+└── web/assets/tests/          comparability tests
 ```
 
-## How the data works
-
-`data/lens/*.json` is the single source of truth for Product Lens. Run the generator after editing data:
+## Run, build and test
 
 ```bash
+# view the site
+python -m http.server 8080 --directory web
+
+# regenerate the hand-written pages and the data-driven pages
+python scripts/build_site.py
 python scripts/build_lens.py
-```
 
-It writes `data/lens/relationships.json` (explicit product–observation links), `web/explore.html`, the three `web/product-*.html` pages, and `web/assets/lens-data.js` used by the comparison and feedback UI. `docs/data-model.md` documents every field and the update workflow.
-
-## Tests
-
-```bash
-python tests/test_lens_data.py        # 6 tests: data integrity, evidence rules, retrieved values, pages
-node web/assets/tests/compare-logic.test.js   # 13 checks: comparability rules
-python tests/test_models.py           # 13 tests: Valuation Lab models layer
-python engine/tests/test_lp.py        # 5 tests: simplex optimiser
-python engine/tests/test_engine.py    # 7 tests: model, claims, clearing
-node web/app/tests/lp.test.js         # 11 tests: simulator optimiser
+# tests
+python tests/test_lens_data.py                 # 8 tests: data, evidence rules, pages, brand lower-case
+node web/assets/tests/compare-logic.test.js    # 13 checks: comparability rules
+python tests/test_models.py                    # 13 tests
+python engine/tests/test_lp.py                 # 5 tests
+python engine/tests/test_engine.py             # 7 tests
+node web/app/tests/lp.test.js                  # 11 tests
 node web/app/tests/public-simulator.test.js
+python scripts/check_links.py                  # all local links resolve
 ```
 
-## Valuation Lab (separate research track)
+Python uses the standard library only. The site uses no frameworks, build step, CDN or third-party trackers.
 
-The Lab is a synthetic, one-period model of how a resource limit can become a marginal value: two digital-service activities, energy and water limits, an optimum of 1,360 MVU, a binding energy limit worth 3.6 MVU/kWh, and two explicit allocation rules (80/20 and 50/50). MVU is a modelled comparison unit, not money. It is **not** used to score, rank or value products in Product Lens.
+## Documentation
 
-- Open the simulator: `web/app/`
-- Read the model: `docs/02-model.md`
-
-## What this is not
-
-Not a sustainability score, ranking, certification, audit, valuation or financial advice. Not a measurement of any particular farm. Not a real product catalogue: the brands are fictional. Not a claim that user research has happened — there are no users, partners or pilots yet.
-
-## Next
-
-1. User research: can a reader distinguish a verified source from a reported claim and explain one thing they learned? Do the four dimensions feel relevant?
-2. Deepen the evidence: better soil coverage, more regional sources and (later, with consent and governance) farm-level data.
-3. Test a commercial use case with one category and one region, and only then consider valuation or exchange work in the Lab.
+- [docs/market-and-competition.md](docs/market-and-competition.md) — regulatory context, market sizing (TAM/SAM/SOM with assumptions), competitor landscape, moat.
+- [docs/roadmap.md](docs/roadmap.md) — the 12-month plan and near-term priorities.
+- [docs/evidence-model.md](docs/evidence-model.md) — evidence classes, comparability rules, sources and retrieved values.
+- [docs/data-model.md](docs/data-model.md) — entities, fields and update workflow.
+- [docs/limitations.md](docs/limitations.md) — what the current release cannot support and open questions.
+- [docs/decisions.md](docs/decisions.md) — decision log, including the December 2026 repositioning.
+- [docs/02-model.md](docs/02-model.md) — the value model behind the valuation layer.
 
 ## Licence and contact
 
-Code: MIT. Documentation and data: CC BY 4.0. No external fonts, trackers or third-party scripts.
-Nxus, Nairobi · mrkiruthu@gmail.com · https://www.linkedin.com/in/ryan-kiruthu/
+Code MIT; documentation and data CC BY 4.0. Source statistics retain their originating terms and attribution.
+nxus, Nairobi · mrkiruthu@gmail.com · https://www.linkedin.com/in/ryan-kiruthu/

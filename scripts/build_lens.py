@@ -1,4 +1,4 @@
-"""Build the Nxus Product Lens pages, data bundle and relationship records.
+"""Build the nxus pages, data bundle and relationship records.
 
 Single source of truth: data/lens/*.json. This script regenerates:
   data/lens/relationships.json   explicit product <-> observation links
@@ -135,14 +135,16 @@ def head(title: str, description: str, active: str = "") -> str:
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="topbar">
   <div class="wrap topbar__inner">
-    <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus <span class="brand__sub">Product Lens</span></a>
+    <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus <span class="brand__sub">open economic intelligence</span></a>
     <nav class="nav" aria-label="Primary">
+      <a href="platform.html"{' aria-current="page"' if active == 'platform' else ''}>Platform</a>
       <a href="explore.html"{' aria-current="page"' if active == 'explore' else ''}>Explore</a>
-      <a href="compare.html"{' aria-current="page"' if active == 'compare' else ''}>Compare</a>
       <a href="for-business.html"{' aria-current="page"' if active == 'business' else ''}>For business</a>
       <a href="methodology.html"{' aria-current="page"' if active == 'methodology' else ''}>Methodology</a>
+      <a href="valuation.html"{' aria-current="page"' if active == 'valuation' else ''}>Valuation</a>
       <a href="about.html"{' aria-current="page"' if active == 'about' else ''}>About</a>
     </nav>
+    <a class="navcta" href="contact.html">Start a pilot</a>
   </div>
 </header>
 <main id="main">
@@ -154,25 +156,26 @@ def foot() -> str:
 <footer class="footer">
   <div class="wrap footer__grid">
     <div class="footer__brand">
-      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus <span class="brand__sub">Product Lens</span></a>
-      <p>An evidence-first way to see the resources behind everyday goods — and to see what is still unknown.</p>
-      <p class="footer__status">Illustrative product profiles · sourced regional indicators · no scores, no rankings</p>
+      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus <span class="brand__sub">open economic intelligence</span></a>
+      <p>Open economic intelligence for the value behind every product.</p>
+      <p class="footer__status">Current demonstrator: evidence and comparison. Product-level assessment, valuation and QR-linked identity are in development.</p>
     </div>
     <div class="footer__col">
-      <h2>Product Lens</h2>
+      <h2>Platform</h2>
       <ul>
-        <li><a href="explore.html">Explore the products</a></li>
-        <li><a href="compare.html">Compare what is known</a></li>
-        <li><a href="for-business.html">For business</a></li>
-        <li><a href="methodology.html">Methodology and evidence</a></li>
-        <li><a href="about.html">About Nxus</a></li>
+        <li><a href="platform.html">Platform overview</a></li>
+        <li><a href="explore.html">Explore the demonstrator</a></li>
+        <li><a href="compare.html">Compare evidence</a></li>
+        <li><a href="valuation.html">Valuation</a></li>
+        <li><a href="methodology.html">Methodology</a></li>
       </ul>
     </div>
     <div class="footer__col">
-      <h2>Research</h2>
+      <h2>Company</h2>
       <ul>
-        <li><a href="lab.html">Valuation Lab</a></li>
-        <li><a href="app/">Public resource simulator</a></li>
+        <li><a href="for-business.html">For business</a></li>
+        <li><a href="contact.html">Contact and pilots</a></li>
+        <li><a href="about.html">About nxus</a></li>
         <li><a href="deck.html">Pitch deck</a></li>
         <li><a href="https://github.com/KiruthuR/nxus" rel="noopener noreferrer">Repository</a></li>
       </ul>
@@ -182,18 +185,19 @@ def foot() -> str:
       <ul>
         <li><a href="mailto:mrkiruthu@gmail.com">mrkiruthu@gmail.com</a></li>
         <li><a href="https://www.linkedin.com/in/ryan-kiruthu/" rel="noopener noreferrer">LinkedIn</a></li>
-        <li>Nairobi, Kenya</li>
+        <li>Nairobi, Kenya · UTC+3</li>
       </ul>
     </div>
   </div>
   <div class="wrap footer__bottom">
-    <p>© 2026 Nxus. Code MIT; documentation and data CC BY 4.0. No external fonts, trackers or third-party scripts.</p>
-    <p>Product profiles are illustrative. Regional observations are sourced, dated and labelled; missing data is shown as missing.</p>
+    <p>© 2026 nxus. Code MIT; documentation and data CC BY 4.0. No external fonts, trackers or third-party scripts.</p>
+    <p>Current demonstrator: illustrative product profiles and sourced public indicators. Assessment, valuation and exchange capabilities are in development or proposed unless stated otherwise.</p>
   </div>
 </footer>
 </body>
 </html>
 """
+
 
 
 def build_relationships(products, observations) -> list[dict]:
@@ -276,7 +280,7 @@ def render_explore(products, regions, observations, relationships) -> str:
     legend = " ".join(badge(s) for s in ["verified", "reported", "illustrative", "unknown"])
     body = f"""  <header class="page-head">
     <div class="wrap">
-      <p class="eyebrow">Product Lens · Explore</p>
+      <p class="eyebrow">nxus · Explore</p>
       <h1>Three everyday goods, read through the same lens.</h1>
       <p class="lede">Each profile below is a fictional brand and product placed in a real producing region. The resource observations beside them are published indicators where we could source and cite them. Where we could not, the page says so.</p>
     </div>
@@ -295,13 +299,13 @@ def render_explore(products, regions, observations, relationships) -> str:
   <section class="section section--tint">
     <div class="wrap narrow">
       <h2 class="section-title">Why these three?</h2>
-      <p>Coffee, cotton and cocoa are different kinds of goods — a drink, a garment and a food — that all depend on land, water and soil. Showing one method across them is the point: Product Lens is a general way to read the resource conditions behind a product, not a coffee-only idea.</p>
+      <p>Coffee, cotton and cocoa are different kinds of goods — a drink, a garment and a food — that all depend on land, water and soil. Showing one method across them is the point: nxus is a general way to read the resource conditions behind a product, not a coffee-only idea.</p>
       <p class="small">The same five fields — product, region, resource dimension, observation, source — can hold any product that depends on land and water. The first three are illustrative examples chosen to show different evidence situations: a complete profile, one with a clear gap, and one with a producer claim beside sourced data.</p>
       <p><a class="btn btn--ghost btn--small" href="methodology.html">Read the methodology</a></p>
     </div>
   </section>
 """
-    return head("Explore the products — Nxus Product Lens", "Three illustrative everyday products — coffee, cotton and cocoa — with sourced regional resource observations and explicit gaps.", "explore") + body + foot()
+    return head("Explore the demonstrator — nxus", "Three illustrative everyday products — coffee, cotton and cocoa — with sourced regional resource observations and explicit gaps.", "explore") + body + foot()
 
 
 def source_cell(s: dict | None) -> str:
@@ -491,12 +495,12 @@ def render_product(product, region, dims, product_obs, sources, relationships) -
     <div class="wrap narrow">
       <p class="eyebrow">06 · Compare</p>
       <h2 class="section-title">See this profile beside another.</h2>
-      <p>Comparison shows numeric indicators only where units, scope, method and period are compatible, and explains where they are not.</p>
+      <p>Comparison shows numeric indicators only where units, scope, method and period are compatible, and explains where they are not. Assessment and valuation layers are in development; this demonstrator covers evidence and comparison only.</p>
       <p><a class="btn" href="compare.html?product={esc(product['slug'])}">Compare {esc(product['name'])}</a> <a class="btn btn--ghost" href="explore.html">Explore all products</a></p>
     </div>
   </section>
 """
-    return head(f"{product['name']} — Nxus Product Lens", f"Illustrative {product['category'].lower()} profile set in {region['name']}, {region['country']}, with sourced regional resource observations and explicit gaps.", "explore") + body + foot()
+    return head(f"{product['name']} — nxus", f"Illustrative {product['category'].lower()} profile set in {region['name']}, {region['country']}, with sourced regional resource observations and explicit gaps.", "explore") + body + foot()
 
 
 def main() -> int:
@@ -542,7 +546,7 @@ def main() -> int:
     }
     (ASSETS / "lens-data.js").write_text(
         "// Generated by scripts/build_lens.py from data/lens/*.json. Do not edit by hand.\n"
-        "window.NXUS_LENS = " + json.dumps(bundle, indent=2, ensure_ascii=False) + ";\n",
+        "window.nxus_LENS = " + json.dumps(bundle, indent=2, ensure_ascii=False) + ";\n",
         encoding="utf-8",
     )
     print(f"relationships: {len(relationships)}")

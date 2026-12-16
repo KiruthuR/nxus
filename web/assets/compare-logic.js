@@ -1,8 +1,8 @@
-/* Comparability rules for Nxus Product Lens.
-   Shared by the browser (window.NXUS_COMPARE) and by Node tests. */
+/* Comparability rules for nxus.
+   Shared by the browser (window.nxus_COMPARE) and by Node tests. */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory();
-  else root.NXUS_COMPARE = factory();
+  else root.nxus_COMPARE = factory();
 })(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
 

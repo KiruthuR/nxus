@@ -5,7 +5,7 @@
    must stay identical to nxus/data/scenario.json. All values are synthetic and
    illustrative; there is no field data, pilot or cooperative behind them.
 
-   Works as a browser global (window.NXUS.scenario) and under Node
+   Works as a browser global (window.nxus.scenario) and under Node
    (require("./scenario.js")).
 
    Units: money is illustrative USD; water is m3 per hectare; carbon is net
@@ -14,7 +14,7 @@
 */
 (function (root, factory) {
   if (typeof module === "object" && module.exports) module.exports = factory();
-  else (root.NXUS = root.NXUS || {}), (root.NXUS.scenario = factory());
+  else (root.nxus = root.nxus || {}), (root.nxus.scenario = factory());
 })(typeof self !== "undefined" ? self : this, function () {
   "use strict";
 

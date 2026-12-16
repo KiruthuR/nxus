@@ -1070,7 +1070,7 @@ h4 {
 }
 
 /* ------------------------------------------------------------------ */
-/* Nxus research instrument: live model, visible assumptions          */
+/* nxus research instrument: live model, visible assumptions          */
 /* ------------------------------------------------------------------ */
 
 :root {
@@ -1201,7 +1201,7 @@ main {
   display: block;
   margin-bottom: var(--space-3);
   color: var(--accent);
-  content: "NXUS / BROWSER REFERENCE MODEL";
+  content: "nxus / BROWSER REFERENCE MODEL";
   font-family: var(--font-mono);
   font-size: 0.68rem;
   letter-spacing: 0.14em;
@@ -1563,7 +1563,7 @@ h1 {
 
 /* Public simulator additions: explicit source, authority and distribution UI. */
 .intro::before {
-  content: "NXUS / PUBLIC RESOURCE-AND-ALLOCATION SIMULATOR";
+  content: "nxus / PUBLIC RESOURCE-AND-ALLOCATION SIMULATOR";
 }
 
 .eyebrow,

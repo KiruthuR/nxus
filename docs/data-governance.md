@@ -1,6 +1,6 @@
-# Product Lens — data governance
+# nxus — data governance
 
-Product Lens uses public regional statistics for illustrative product profiles. It does not yet hold any personal, farm-level or supplier data. This document sets out the principles that govern what is shown now and what would be required before real producer data is added.
+nxus uses public regional statistics for illustrative product profiles. It does not yet hold any personal, farm-level or supplier data. This document sets out the principles that govern what is shown now and what would be required before real producer data is added.
 
 ## Data used in this release
 

@@ -25,7 +25,7 @@
    basis, so the reported marginal value is one valid value rather than the
    unique truth.
 
-   Works as a browser global (window.NXUS.lp) and under Node
+   Works as a browser global (window.nxus.lp) and under Node
    (require("./lp.js")).
 
    Reference: build brief section 8. The model is deliberately plain: no
@@ -33,7 +33,7 @@
 */
 (function (root, factory) {
   if (typeof module === "object" && module.exports) module.exports = factory();
-  else (root.NXUS = root.NXUS || {}), (root.NXUS.lp = factory());
+  else (root.nxus = root.nxus || {}), (root.nxus.lp = factory());
 })(typeof self !== "undefined" ? self : this, function () {
   "use strict";
 

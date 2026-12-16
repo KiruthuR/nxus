@@ -2,9 +2,9 @@
 
 Synthetic video example · reference implementation notes · version 0.2 · 13 December 2026
 
-> **Scope:** this is a synthetic agricultural example retained for the Valuation Lab. It is not
-> the Product Lens evidence base, the public simulator's scenario, or evidence about a real
-> producer, field or outcome. The public simulator is at `web/app/`; the Product Lens data model
+> **Scope:** this is a synthetic agricultural example retained for the valuation layer. It is not
+> the nxus evidence base, the public simulator's scenario, or evidence about a real
+> producer, field or outcome. The public simulator is at `web/app/`; the nxus data model
 > is described in [`evidence-model.md`](evidence-model.md) and [`data-model.md`](data-model.md).
 
 This document describes the model in [`engine/`](../engine/shadow_price.py): a linear program,

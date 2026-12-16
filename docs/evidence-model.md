@@ -1,4 +1,4 @@
-# Product Lens — evidence model
+# nxus — evidence model
 
 This document explains **what the evidence is, how it is classified, when two values can be compared, and how gaps are handled**. The website page `web/methodology.html` is the public version of this document.
 
@@ -82,10 +82,10 @@ A missing observation is recorded as an observation with `evidence_status: "unkn
 
 ## 7. Research events and feedback
 
-Product Lens records a small set of research events (product viewed, resource/source opened, comparison started/changed/completed, product opened, outbound link clicked, feedback submitted) in **session storage only**. No cookies, no third-party scripts, no network calls. A visitor may export the session record or their feedback as a JSON download; nothing is sent to a server automatically. Stated preferences are not treated as evidence of purchasing behaviour.
+nxus records a small set of research events (product viewed, resource/source opened, comparison started/changed/completed, product opened, outbound link clicked, feedback submitted) in **session storage only**. No cookies, no third-party scripts, no network calls. A visitor may export the session record or their feedback as a JSON download; nothing is sent to a server automatically. Stated preferences are not treated as evidence of purchasing behaviour.
 
 ## 8. What would change this model
 
 - Adding a real supplier or farm-level dataset would require a new evidence class and governance (consent, scope, verification). It is not in this release.
 - Adding another indicator or dimension means adding a record and its source, not changing the UI by hand.
-- For the separate research model of resource valuation, see `docs/02-model.md` and the Valuation Lab page (`web/lab.html`).
+- For the value model behind the valuation layer, see `docs/02-model.md` and the valuation page (`web/valuation.html`).

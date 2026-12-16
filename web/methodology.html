@@ -3,9 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Methodology and evidence — Nxus Product Lens</title>
-  <meta name="description" content="How Product Lens classifies evidence, compares indicators only where they are comparable, records provenance, and treats missing data.">
+  <title>Methodology — nxus</title>
+  <meta name="description" content="How nxus classifies evidence, compares indicators, and is developing product assessment and valuation — with sources, limitations and current-stage disclosures.">
   <meta name="theme-color" content="#f7f5f0">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Methodology — nxus">
+  <meta property="og:description" content="How nxus classifies evidence, compares indicators, and is developing product assessment and valuation — with sources, limitations and current-stage disclosures.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b5e4f'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='21' font-weight='600' fill='%23f7f5f0' text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="assets/tokens.css">
   <link rel="stylesheet" href="assets/lens.css">
@@ -17,187 +20,195 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="topbar">
   <div class="wrap topbar__inner">
-    <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus <span class="brand__sub">Product Lens</span></a>
+    <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus <span class="brand__sub">open economic intelligence</span></a>
     <nav class="nav" aria-label="Primary">
+      <a href="platform.html">Platform</a>
       <a href="explore.html">Explore</a>
-      <a href="compare.html">Compare</a>
       <a href="for-business.html">For business</a>
       <a href="methodology.html" aria-current="page">Methodology</a>
+      <a href="valuation.html">Valuation</a>
       <a href="about.html">About</a>
     </nav>
+    <a class="navcta" href="contact.html">Start a pilot</a>
   </div>
 </header>
 <main id="main">
+
   <header class="page-head">
     <div class="wrap">
-      <p class="eyebrow">Product Lens · Methodology</p>
-      <h1>What the evidence says, and what it does not.</h1>
-      <p class="lede">Product Lens is an evidence-first explorer. This page explains what we look at, how we classify evidence, when we compare two values, where our sources come from, and how gaps are handled.</p>
+      <p class="eyebrow">Methodology</p>
+      <h1>Evidence, assessment, valuation — and what is still being built.</h1>
+      <p class="lede">nxus is developing an evidence and assessment system for products. This page explains how the current demonstrator classifies evidence, compares indicators and uses a valuation model — and how the assessment and valuation layers being developed will work.</p>
     </div>
   </header>
 
   <section class="section">
     <div class="wrap narrow">
-      <p class="eyebrow">Scope</p>
-      <h2 class="section-title">What Product Lens does — and does not do.</h2>
+      <p class="eyebrow">Current stage</p>
+      <h2 class="section-title">What the demonstrator does, and what is in development.</h2>
       <div class="grid-2">
         <div class="panel">
-          <h3>It does</h3>
+          <h3><span class="pill pill--now">Working today</span> In the demonstrator</h3>
           <ul class="clean-list">
-            <li>Show four resource dimensions for an illustrative product: water, soil, land and ecosystems, production resilience.</li>
-            <li>Attach an evidence status, source, scope, period and limitation to every observation.</li>
-            <li>Show missing information explicitly, as a gap.</li>
-            <li>Compare indicators only when unit, source, geographic scope and reporting year match.</li>
-            <li>Keep the underlying data, generator and tests open.</li>
+            <li>Three illustrative product profiles across coffee, cotton and cocoa.</li>
+            <li>Four resource dimensions: water, soil, land and ecosystems, production resilience.</li>
+            <li>16 observations with evidence status, provenance, scope, period, method and limitations.</li>
+            <li>Comparison only where indicators are genuinely like-for-like.</li>
+            <li>A synthetic shadow-price simulator and open linear value model.</li>
           </ul>
         </div>
         <div class="panel">
-          <h3>It does not</h3>
+          <h3><span class="pill pill--build">In development</span> In development / <span class="pill pill--design">Designed / proposed</span> proposed</h3>
           <ul class="clean-list">
-            <li>Score, rank or certify products.</li>
-            <li>Measure the environmental performance of a particular farm or product.</li>
-            <li>Estimate a price, valuation or environmental cost.</li>
-            <li>Claim that a regional statistic is a product footprint.</li>
-            <li>Use unverified producer claims as if they were measurements.</li>
+            <li>Product-level and producer-level measurement with consent.</li>
+            <li>Dimension-specific assessment scores, benchmarking and assessment records.</li>
+            <li>Environmental cost estimation and resource-adjusted valuation.</li>
+            <li>QR-linked product identity and the commercial assessment workflow.</li>
+            <li>Participatory review of metrics and valuation authority.</li>
           </ul>
         </div>
       </div>
+      <p class="callout" style="margin-top:1.2rem"><strong>Current data boundary.</strong> The current demonstrator uses sourced regional indicators for illustrative (fictional) product profiles. It does not yet contain product-level measurements, supplier data or assessed scores. We state this on every relevant page.</p>
     </div>
   </section>
 
   <section class="section section--tint">
-    <div class="wrap">
-      <p class="eyebrow">The four dimensions</p>
-      <h2 class="section-title">What each dimension examines.</h2>
+    <div class="wrap narrow">
+      <p class="eyebrow">Evidence classification</p>
+      <h2 class="section-title">Evidence status describes the evidence, not the product's performance.</h2>
       <div class="table-wrap">
         <table class="table">
-          <thead><tr><th scope="col">Dimension</th><th scope="col">Current indicator</th><th scope="col">What it asks</th><th scope="col">What it cannot tell you</th></tr></thead>
+          <thead><tr><th scope="col">Label</th><th scope="col">Meaning</th><th scope="col">Example in the demonstrator</th></tr></thead>
           <tbody>
-            <tr><td><strong>Water</strong></td><td>Level of water stress (national %) — World Bank WDI</td><td>Freshwater pressure in the country where a product is made.</td><td>How much water this product used, or whether the producer uses it efficiently.</td></tr>
-            <tr><td><strong>Soil</strong></td><td>Soil organic carbon (g/kg), 0–5 cm — SoilGrids modelled estimate at a point</td><td>Topsoil organic carbon context for a place.</td><td>Whether this product's farming improved or degraded the soil, or other aspects of soil health.</td></tr>
-            <tr><td><strong>Land and ecosystems</strong></td><td>Forest area and agricultural land (national % of land area) — World Bank WDI</td><td>Land-cover context of the country of production.</td><td>The land footprint of this product, or biodiversity and habitat loss linked to it.</td></tr>
-            <tr><td><strong>Production resilience</strong></td><td>Irrigated agricultural land (national % of agricultural land) — World Bank WDI</td><td>Structural context: how much agriculture is reported as irrigated.</td><td>Whether this product, farm or region will be resilient to climate shocks.</td></tr>
+            <tr><td><span class="badge badge--verified">Verified source</span></td><td>A documented dataset or source reviewed and cited by nxus, with scope, period and limitations.</td><td>World Bank water-stress indicator for Ethiopia, 2022; SoilGrids modelled soil organic carbon point, Gujarat.</td></tr>
+            <tr><td><span class="badge badge--reported">Reported claim</span></td><td>Supplied by a producer, supplier or brand; not independently verified.</td><td>The illustrative cocoa brand's shade-grown claim; no method, audit or certificate supplied.</td></tr>
+            <tr><td><span class="badge badge--illustrative">Illustrative</span></td><td>Synthetic or fictional information used to demonstrate the method.</td><td>The three product profiles themselves — brands and products are fictional.</td></tr>
+            <tr><td><span class="badge badge--unknown">Not known</span></td><td>No reviewed observation included. Shown as an explicit gap.</td><td>Soil organic carbon for Ethiopia and Ghana.</td></tr>
           </tbody>
         </table>
       </div>
+      <p class="small" style="margin-top:0.8rem">For product-level data being developed, we will add explicit classes for direct measurement, remote-sensing estimate and modelled estimate. The same discipline applies: the status describes the evidence, not a verdict.</p>
     </div>
   </section>
 
   <section class="section">
     <div class="wrap narrow">
-      <p class="eyebrow">Evidence classification</p>
-      <h2 class="section-title">Four labels. They describe the evidence, not the product.</h2>
-      <p>A green or brown label is not a verdict. The label says how the information reached us and how much we can stand behind it. Evidence status is never converted into a score.</p>
-      <div class="table-wrap">
-        <table class="table">
-          <thead><tr><th scope="col">Label</th><th scope="col">Meaning</th><th scope="col">Example in this release</th></tr></thead>
-          <tbody>
-            <tr><td><span class="badge badge--verified">Verified source</span></td><td>Supported by a documented dataset or source that we have reviewed, cited and dated.</td><td>World Bank water-stress indicator for Ethiopia, 2022; SoilGrids modelled soil organic carbon point in Gujarat.</td></tr>
-            <tr><td><span class="badge badge--reported">Reported claim</span></td><td>Supplied by a producer, supplier or brand but not independently verified.</td><td>The illustrative cocoa brand states that its cocoa is shade-grown; no method, audit or certificate was supplied.</td></tr>
-            <tr><td><span class="badge badge--illustrative">Illustrative</span></td><td>Synthetic or fictional information used to demonstrate the method.</td><td>The three product profiles themselves — brands and products are fictional.</td></tr>
-            <tr><td><span class="badge badge--unknown">Not known</span></td><td>No observation has been included. Shown as an explicit gap.</td><td>Soil organic carbon for Ethiopia and Ghana.</td></tr>
-          </tbody>
-        </table>
-      </div>
+      <p class="eyebrow">Measurement and provenance</p>
+      <h2 class="section-title">What every observation carries.</h2>
+      <p>Each observation in <code>data/lens/observations.json</code> carries: the indicator and value, unit, geographic scope, reporting period, evidence status, a source record (organisation, title, URL, access date, method) and a stated limitation. On every product page, the method, scope and limitations open from the observation itself.</p>
+      <p><strong>Current measurements are regional, not farm-level.</strong> The World Bank indicators are national statistics; the SoilGrids value is a modelled point estimate at one coordinate. They are context for production, not measurements of a product's footprint. Product-level measurement — soil sampling, remote sensing, cooperative records and traceable supply-chain data — is being designed with data partners and consent.</p>
     </div>
   </section>
 
   <section class="section section--tint">
     <div class="wrap narrow">
       <p class="eyebrow">Comparability</p>
-      <h2 class="section-title">When we put two numbers side by side.</h2>
+      <h2 class="section-title">When two numbers can be placed side by side.</h2>
       <p>Two observations are shown as directly comparable only when all of these hold:</p>
       <ol class="tick-list">
-        <li><strong>The same indicator</strong> (the same metric, not merely the same dimension).</li>
-        <li><strong>The same unit</strong> and the same observation type (quantitative).</li>
+        <li><strong>The same indicator</strong> (metric), not merely the same dimension.</li>
+        <li><strong>The same unit</strong> and observation type (quantitative).</li>
         <li><strong>The same source and method</strong>, and both are verified sources.</li>
-        <li><strong>The same geographic scope</strong> — for example both country-level, not a country against a point estimate.</li>
+        <li><strong>The same geographic scope</strong> (e.g. both country-level, not a country against a point estimate).</li>
         <li><strong>The same reporting year.</strong></li>
       </ol>
-      <p style="margin-top:1.2rem">Where any condition fails, the comparison says why. For example, irrigated agricultural land is reported for 2020 for Ethiopia and 2024 for India and Ghana, so Ethiopia is not compared directly with the other two on that row. Soil has a reviewed estimate only for cotton, so it is not compared across products at all. A producer claim is never compared numerically with a sourced statistic.</p>
+      <p style="margin-top:1rem">For example, irrigated agricultural land is reported for 2020 for Ethiopia and 2024 for India and Ghana, so Ethiopia is not compared directly on that row. Soil has a reviewed estimate only for cotton, so it is not compared across products at all.</p>
+      <p class="small">These rules are implemented in <code>web/assets/compare-logic.js</code> and tested by 13 automated checks. Refusing an invalid comparison is a feature.</p>
     </div>
   </section>
 
   <section class="section">
     <div class="wrap narrow">
-      <p class="eyebrow">Provenance and gaps</p>
-      <h2 class="section-title">What every observation carries.</h2>
-      <p>Each observation in the data carries: the indicator and value, its unit, the geographic scope, the reporting period, the evidence status, a source record (organisation, title, URL, access date, method) and a stated limitation. Full provenance is visible on every product page under “Source, method and limitations”.</p>
-      <div class="callout">
-        <strong>Missing information is never counted as good or poor performance.</strong> A soil dimension with no reviewed observation is shown as a gap. It is not a zero, not a pass and not a warning. Absence of evidence is not evidence of absence — it is a reason to ask a better question.
-      </div>
+      <p class="eyebrow">Assessment</p>
+      <h2 class="section-title">Scoring, done carefully, is part of the plan.</h2>
+      <p>nxus Assessment is being designed to produce product environmental profiles and producer-level assessments with:</p>
+      <ul class="clean-list">
+        <li><strong>Dimension-specific indicators</strong> — water, soil, land and ecosystems, resilience — rather than one opaque composite.</li>
+        <li><strong>Evidence confidence and uncertainty</strong> displayed with the result.</li>
+        <li><strong>Benchmarking and comparison</strong> only against relevant alternatives (same category, comparable data basis).</li>
+        <li><strong>Assessment records</strong> that show the inputs, methods, assumptions and version.</li>
+      </ul>
+      <p>Where an aggregate is needed, the underlying metrics, weights and evidence must remain visible and contestable. nxus does not currently publish a score or rank; that capability is in development and will be tested with partners before release. Certification and assurance are expected to be delivered with independent accredited bodies, not by nxus alone.</p>
+    </div>
+  </section>
+
+  <section class="section section--tint">
+    <div class="wrap narrow">
+      <p class="eyebrow">Valuation</p>
+      <h2 class="section-title">What a shadow price is — and what it is not.</h2>
+      <p>nxus Valuation uses constrained optimisation to estimate the marginal value of relaxing a limit. The current synthetic simulator shows the calculation: an optimal mix of two activities, the energy limit binding at 3.6 MVU per kWh, and two explicit allocation rules. MVU is a modelled comparison unit, not money.</p>
+      <p>Four concepts stay distinct: <strong>market price</strong>, <strong>estimated environmental cost</strong>, <strong>modelled economic value</strong> and <strong>shadow price</strong>. A modelled value is not automatically a market price or the intrinsic monetary value of nature. Environmental cost estimation and resource-adjusted product valuation are in development; valuations will be published with assumptions, evidence and uncertainty.</p>
+      <p><a href="valuation.html">Read the valuation page →</a></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">Governance and participation</p>
+      <h2 class="section-title">The people a model represents should have a role in shaping it.</h2>
+      <p>nxus's design principles: producer data is held under scoped consent; observations carry provenance; evidence status is explicit; gaps are shown; methods and weights are public and contestable; missing data is never treated as good or poor performance; participants can challenge a valuation through a stated route. These are commitments for the system being built, not a claim that all governance exists today.</p>
     </div>
   </section>
 
   <section class="section section--tint">
     <div class="wrap">
       <p class="eyebrow">Sources</p>
-      <h2 class="section-title">Where the regional indicators come from.</h2>
+      <h2 class="section-title">Where the current regional indicators come from.</h2>
       <div class="table-wrap">
         <table class="table">
           <thead><tr><th scope="col">Source</th><th scope="col">What we took</th><th scope="col">Accessed</th></tr></thead>
           <tbody>
-            <tr><td><a href="https://data.worldbank.org/indicator/ER.H2O.FWST.ZS" rel="noopener noreferrer">World Bank, World Development Indicators — Level of water stress (ER.H2O.FWST.ZS)</a></td><td>National water stress, 2022, for Ethiopia, India and Ghana.</td><td>16 Dec 2026</td></tr>
-            <tr><td><a href="https://data.worldbank.org/indicator/AG.LND.FRST.ZS" rel="noopener noreferrer">World Bank, WDI — Forest area (% of land area) (AG.LND.FRST.ZS)</a></td><td>National forest share, 2024, for Ethiopia, India and Ghana.</td><td>16 Dec 2026</td></tr>
-            <tr><td><a href="https://data.worldbank.org/indicator/AG.LND.AGRI.ZS" rel="noopener noreferrer">World Bank, WDI — Agricultural land (% of land area) (AG.LND.AGRI.ZS)</a></td><td>National agricultural land share, 2024, for Ethiopia, India and Ghana.</td><td>16 Dec 2026</td></tr>
-            <tr><td><a href="https://data.worldbank.org/indicator/AG.LND.IRIG.AG.ZS" rel="noopener noreferrer">World Bank, WDI — Agricultural irrigated land (% of total agricultural land) (AG.LND.IRIG.AG.ZS)</a></td><td>National irrigated share: Ethiopia 2020; India 2024; Ghana 2024.</td><td>16 Dec 2026</td></tr>
-            <tr><td><a href="https://soilgrids.org" rel="noopener noreferrer">ISRIC — World Soil Information, SoilGrids 2.0</a> (Poggio et al., 2021, <a href="https://doi.org/10.5194/soil-7-217-2021" rel="noopener noreferrer">SOIL 7, 217–240</a>)</td><td>Modelled mean soil organic carbon, 0–5 cm, at 22.30°N, 71.50°E, Gujarat: 76 dg/kg, converted to 7.6 g/kg.</td><td>16 Dec 2026</td></tr>
-            <tr><td>No reviewed source</td><td>Used for explicit gaps (soil, Ethiopia and Ghana).</td><td>—</td></tr>
-            <tr><td>Illustrative producer claim</td><td>One producer-reported shade-grown claim (fictional cocoa brand); shown as reported, not verified.</td><td>—</td></tr>
+            <tr><td><a href="https://data.worldbank.org/indicator/ER.H2O.FWST.ZS" rel="noopener noreferrer">World Bank WDI — Level of water stress (ER.H2O.FWST.ZS)</a></td><td>National water stress, 2022 (Ethiopia, India, Ghana).</td><td>16 Dec 2026</td></tr>
+            <tr><td><a href="https://data.worldbank.org/indicator/AG.LND.FRST.ZS" rel="noopener noreferrer">World Bank WDI — Forest area (AG.LND.FRST.ZS)</a></td><td>National forest share, 2024.</td><td>16 Dec 2026</td></tr>
+            <tr><td><a href="https://data.worldbank.org/indicator/AG.LND.AGRI.ZS" rel="noopener noreferrer">World Bank WDI — Agricultural land (AG.LND.AGRI.ZS)</a></td><td>National agricultural land share, 2024.</td><td>16 Dec 2026</td></tr>
+            <tr><td><a href="https://data.worldbank.org/indicator/AG.LND.IRIG.AG.ZS" rel="noopener noreferrer">World Bank WDI — Agricultural irrigated land (AG.LND.IRIG.AG.ZS)</a></td><td>National irrigated share: Ethiopia 2020; India 2024; Ghana 2024.</td><td>16 Dec 2026</td></tr>
+            <tr><td><a href="https://soilgrids.org" rel="noopener noreferrer">ISRIC — World Soil Information, SoilGrids 2.0</a> (Poggio et al., 2021, <a href="https://doi.org/10.5194/soil-7-217-2021" rel="noopener noreferrer">SOIL 7, 217–240</a>)</td><td>Modelled mean soil organic carbon, 0–5 cm, 22.30°N 71.50°E, Gujarat: 76 dg/kg → 7.6 g/kg.</td><td>16 Dec 2026</td></tr>
+            <tr><td>No reviewed source / illustrative producer claim</td><td>Explicit gaps (soil: Ethiopia, Ghana); one reported shade-grown claim (fictional brand).</td><td>—</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="small" style="margin-top:1rem">World Bank indicators are compiled by the World Bank from national reporting. SoilGrids is a global digital soil model; its documentation reports that variation explained by the models is between 30% and 70%, which is one reason the soil value is labelled as a modelled point estimate and not a farm measurement.</p>
+      <p class="small" style="margin-top:1rem">World Bank indicators are compiled from national reporting. SoilGrids is a global digital soil model; its documentation reports variation explained of 30–70% for soil layers. Source data remains subject to the originating organisations' terms and attribution.</p>
     </div>
   </section>
 
   <section class="section">
     <div class="wrap narrow">
       <p class="eyebrow">Limitations</p>
-      <h2 class="section-title">What this release cannot support.</h2>
+      <h2 class="section-title">What the current release cannot support.</h2>
       <ul class="clean-list">
-        <li><strong>Regional, not farm-level.</strong> The sourced indicators describe countries; the soil value describes one modelled point. Neither is a measurement of this product.</li>
-        <li><strong>Fictional products.</strong> Brands and products are illustrative; real names were deliberately avoided.</li>
-        <li><strong>Three products, one moment.</strong> The evidence base is small and specific; it demonstrates the method, not a category-wide picture.</li>
-        <li><strong>No outcome evidence yet.</strong> We do not yet know whether this information changes what people think, choose or ask for. The feedback and event capture are there to begin testing that.</li>
-        <li><strong>No valuation, score or certification.</strong> These are excluded by design in this MVP.</li>
+        <li><strong>Illustrative products.</strong> The three profiles are fictional; no real brand, farm, certification or measurement is represented.</li>
+        <li><strong>Regional, not product-level.</strong> Sourced statistics describe countries; the soil value is a modelled point. They are not measurements of a product.</li>
+        <li><strong>No assessment score yet.</strong> Scoring and benchmarking are in development; no published ranking exists.</li>
+        <li><strong>Valuation is a synthetic research prototype.</strong> No product has been valued; the monetary unit (MVU) is not money.</li>
+        <li><strong>No users, pilots or customers yet.</strong> Evidence that the platform changes a decision is what the first pilot is for.</li>
       </ul>
-    </div>
-  </section>
-
-  <section class="section section--tint">
-    <div class="wrap narrow">
-      <p class="eyebrow">Research data and updates</p>
-      <h2 class="section-title">How this was built, and how it changes.</h2>
-      <p>The product, region, dimension, observation, source and relationship records live as JSON in <code>data/lens/</code>. Pages and the comparison data are generated from them with <code>python scripts/build_lens.py</code>; tests validate the data and the comparability rules.</p>
-      <p><strong>Research events stay in your browser.</strong> Product views, opened sources and comparison events are stored in session storage only — no cookies, no network calls, no third-party analytics. You can export the session record if you choose. Feedback is generated locally as a JSON download and nothing is sent to a server.</p>
-      <p><button type="button" class="btn btn--ghost btn--small" data-export-session>Download session record</button></p>
-      <p class="small">The separate research model on how resource limits can become marginal values is in the <a href="lab.html">Valuation Lab</a>. It is not used to score or value products in Product Lens.</p>
+      <p class="small" style="margin-top:1rem">Research events and feedback stay in the browser; nothing is sent to a server automatically. <button type="button" class="btn btn--ghost btn--small" data-export-session>Download session record</button></p>
     </div>
   </section>
 </main>
 <footer class="footer">
   <div class="wrap footer__grid">
     <div class="footer__brand">
-      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus <span class="brand__sub">Product Lens</span></a>
-      <p>An evidence-first way to see the resources behind everyday goods — and to see what is still unknown.</p>
-      <p class="footer__status">Illustrative product profiles · sourced regional indicators · no scores, no rankings</p>
+      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus <span class="brand__sub">open economic intelligence</span></a>
+      <p>Open economic intelligence for the value behind every product.</p>
+      <p class="footer__status">Current demonstrator: evidence and comparison. Product-level assessment, valuation and QR-linked identity are in development.</p>
     </div>
     <div class="footer__col">
-      <h2>Product Lens</h2>
+      <h2>Platform</h2>
       <ul>
-        <li><a href="explore.html">Explore the products</a></li>
-        <li><a href="compare.html">Compare what is known</a></li>
-        <li><a href="for-business.html">For business</a></li>
-        <li><a href="methodology.html">Methodology and evidence</a></li>
-        <li><a href="about.html">About Nxus</a></li>
+        <li><a href="platform.html">Platform overview</a></li>
+        <li><a href="explore.html">Explore the demonstrator</a></li>
+        <li><a href="compare.html">Compare evidence</a></li>
+        <li><a href="valuation.html">Valuation</a></li>
+        <li><a href="methodology.html">Methodology</a></li>
       </ul>
     </div>
     <div class="footer__col">
-      <h2>Research</h2>
+      <h2>Company</h2>
       <ul>
-        <li><a href="lab.html">Valuation Lab</a></li>
-        <li><a href="app/">Public resource simulator</a></li>
+        <li><a href="for-business.html">For business</a></li>
+        <li><a href="contact.html">Contact and pilots</a></li>
+        <li><a href="about.html">About nxus</a></li>
         <li><a href="deck.html">Pitch deck</a></li>
         <li><a href="https://github.com/KiruthuR/nxus" rel="noopener noreferrer">Repository</a></li>
       </ul>
@@ -207,13 +218,13 @@
       <ul>
         <li><a href="mailto:mrkiruthu@gmail.com">mrkiruthu@gmail.com</a></li>
         <li><a href="https://www.linkedin.com/in/ryan-kiruthu/" rel="noopener noreferrer">LinkedIn</a></li>
-        <li>Nairobi, Kenya</li>
+        <li>Nairobi, Kenya · UTC+3</li>
       </ul>
     </div>
   </div>
   <div class="wrap footer__bottom">
-    <p>© 2026 Nxus. Code MIT; documentation and data CC BY 4.0. No external fonts, trackers or third-party scripts.</p>
-    <p>Product profiles are illustrative. Regional observations are sourced, dated and labelled; missing data is shown as missing.</p>
+    <p>© 2026 nxus. Code MIT; documentation and data CC BY 4.0. No external fonts, trackers or third-party scripts.</p>
+    <p>Current demonstrator: illustrative product profiles and sourced public indicators. Assessment, valuation and exchange capabilities are in development or proposed unless stated otherwise.</p>
   </div>
 </footer>
 </body>

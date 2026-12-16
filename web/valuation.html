@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Valuation — nxus</title>
+  <meta name="description" content="nxus Valuation: shadow pricing and resource valuation, with the synthetic simulator, in-development environmental cost estimation, and clear distinctions between market price, environmental cost, modelled value and shadow price.">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Valuation — nxus">
+  <meta property="og:description" content="nxus Valuation: shadow pricing and resource valuation, with the synthetic simulator, in-development environmental cost estimation, and clear distinctions between market price, environmental cost, modelled value and shadow price.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b5e4f'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='21' font-weight='600' fill='%23f7f5f0' text-anchor='middle'%3En%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/tokens.css">
+  <link rel="stylesheet" href="assets/lens.css">
+  <script src="assets/lens-data.js" defer></script>
+  <script src="assets/compare-logic.js" defer></script>
+  <script src="assets/lens.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus <span class="brand__sub">open economic intelligence</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="platform.html">Platform</a>
+      <a href="explore.html">Explore</a>
+      <a href="for-business.html">For business</a>
+      <a href="methodology.html">Methodology</a>
+      <a href="valuation.html" aria-current="page">Valuation</a>
+      <a href="about.html">About</a>
+    </nav>
+    <a class="navcta" href="contact.html">Start a pilot</a>
+  </div>
+</header>
+<main id="main">
+
+  <header class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">Valuation · Layer 3 of the platform</p>
+      <h1>What a resource limit is worth — and what that does not mean.</h1>
+      <p class="lede">nxus Valuation connects environmental and productive measurement to economic analysis. Its current prototype is a synthetic shadow-price simulator; product-level environmental cost and resource-adjusted valuation are in development.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">The idea</p>
+      <h2 class="section-title">A shadow price is the marginal value of relaxing a constraint.</h2>
+      <p>Production takes place inside limits: energy, water, land and more. The nxus value model describes activities, their benefits and their resource use, then maximises value subject to those limits using a linear program. The shadow price of a limit is the change in the modelled optimum if the limit is relaxed by one unit:</p>
+      <p class="formula">λ = ( V(b + ε·eᵣ) − V(b) ) / ε</p>
+      <p>It is an estimate from a model under stated assumptions, not a market price and not the intrinsic value of a resource. Change the objective, limits or assumptions and the value changes — which is why the simulator shows the inputs and the arithmetic.</p>
+    </div>
+  </section>
+
+  <section class="section section--tint">
+    <div class="wrap narrow">
+      <p class="eyebrow">Working prototype</p>
+      <h2 class="section-title">The synthetic simulator.</h2>
+      <p>The public simulator runs a small one-period scenario with two digital-service activities, an energy limit (300 kWh) and a water limit (180 L). It finds an optimum of 100 basic-service units and 20 high-compute units (1,360 MVU), with energy binding at 3.6 MVU per kWh and water carrying headroom (0 MVU per litre). It then applies two declared allocation rules (80/20 and 50/50) to the same total. MVU is a modelled comparison unit for the example, not money.</p>
+      <p><a class="btn" href="app/">Open the synthetic simulator</a> <a class="btn btn--ghost" href="https://github.com/KiruthuR/nxus/blob/main/docs/02-model.md" rel="noopener noreferrer">Read the model documentation</a></p>
+      <p class="small">The simulator and its data are synthetic and clearly labelled. The model has been tested against brute-force optimisation on 200 random problems and remains available as open-source code.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">In development</p>
+      <h2 class="section-title">From a synthetic limit to product-level environmental valuation.</h2>
+      <p>Three connected capabilities are being designed:</p>
+      <ul class="clean-list">
+        <li><strong>Environmental cost estimation</strong> — translating resource use and ecological pressure into an estimated cost range, with the method and uncertainty shown.</li>
+        <li><strong>Resource-adjusted valuation</strong> — exploring how a product's assessment could reflect the scarcity or condition of the resources on which it depends.</li>
+        <li><strong>Distributional analysis</strong> — showing who benefits and who bears cost under alternative valuation and allocation assumptions.</li>
+      </ul>
+      <p>These require product-level and producer-level data, partner validation and sensitivity testing. They are not yet applied to any real product. The first tests will feed into the assessment layer and the QR-linked product identity.</p>
+      <p><a class="btn btn--ghost" href="platform.html">See the whole architecture</a></p>
+    </div>
+  </section>
+
+  <section class="section section--tint">
+    <div class="wrap narrow">
+      <p class="eyebrow">Four things that stay distinct</p>
+      <h2 class="section-title">Market price, environmental cost, modelled value, shadow price.</h2>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Concept</th><th scope="col">What it is</th><th scope="col">What it is not</th></tr></thead>
+          <tbody>
+            <tr><td>Market price</td><td>What a buyer and seller agree for a product.</td><td>Not a measure of ecological cost or value.</td></tr>
+            <tr><td>Estimated environmental cost</td><td>A modelled estimate of ecological cost or impact, with assumptions and uncertainty.</td><td>Not an actual bill, tax or market price.</td></tr>
+            <tr><td>Modelled economic value</td><td>A value produced by a defined model, such as the simulator's MVU.</td><td>Not money, revenue or intrinsic worth.</td></tr>
+            <tr><td>Shadow price</td><td>The marginal value of relaxing a specific constraint in a model.</td><td>Not the price of the resource in a market.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small" style="margin-top:1rem">These distinctions will remain visible wherever nxus presents a value: in the assessment, the product identity and any exchange mechanism.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <p class="eyebrow">Boundaries</p>
+      <h2 class="section-title">What nxus does not do — yet.</h2>
+      <ul class="clean-list">
+        <li>No live currency, token, wallet, payment or settlement exists.</li>
+        <li>No product has been valued; the simulator is synthetic.</li>
+        <li>No real users, customers or partners have validated the method.</li>
+        <li>No valuation is used to score or rank products in the current demonstrator.</li>
+      </ul>
+      <p style="margin-top:1.2rem"><a class="btn btn--ghost" href="methodology.html">Read the methodology</a> <a class="btn btn--ghost" href="contact.html">Discuss a pilot</a></p>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>nxus <span class="brand__sub">open economic intelligence</span></a>
+      <p>Open economic intelligence for the value behind every product.</p>
+      <p class="footer__status">Current demonstrator: evidence and comparison. Product-level assessment, valuation and QR-linked identity are in development.</p>
+    </div>
+    <div class="footer__col">
+      <h2>Platform</h2>
+      <ul>
+        <li><a href="platform.html">Platform overview</a></li>
+        <li><a href="explore.html">Explore the demonstrator</a></li>
+        <li><a href="compare.html">Compare evidence</a></li>
+        <li><a href="valuation.html">Valuation</a></li>
+        <li><a href="methodology.html">Methodology</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h2>Company</h2>
+      <ul>
+        <li><a href="for-business.html">For business</a></li>
+        <li><a href="contact.html">Contact and pilots</a></li>
+        <li><a href="about.html">About nxus</a></li>
+        <li><a href="deck.html">Pitch deck</a></li>
+        <li><a href="https://github.com/KiruthuR/nxus" rel="noopener noreferrer">Repository</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="mailto:mrkiruthu@gmail.com">mrkiruthu@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/ryan-kiruthu/" rel="noopener noreferrer">LinkedIn</a></li>
+        <li>Nairobi, Kenya · UTC+3</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <p>© 2026 nxus. Code MIT; documentation and data CC BY 4.0. No external fonts, trackers or third-party scripts.</p>
+    <p>Current demonstrator: illustrative product profiles and sourced public indicators. Assessment, valuation and exchange capabilities are in development or proposed unless stated otherwise.</p>
+  </div>
+</footer>
+</body>
+</html>

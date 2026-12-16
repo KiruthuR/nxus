@@ -1,58 +1,74 @@
-# Product Lens — limitations and open questions
+# nxus — limitations and open questions
 
-This release is honest about what it cannot support. If a claim on the site is not backed by the data or code, the correction belongs here first.
+This release is honest about what the current demonstrator cannot support and what is still being built. The limits below describe **the current stage**, not the limits of the company.
 
-## 1. The products are fictional
+## 1. Current demonstrator is an evidence and comparison layer
 
-The three profiles — Highland Roast (Buna Ridge Coffee), Field Cotton Tee (Plain Loom Apparel) and Dark Chocolate 70% (Cacao Meridian) — are invented. They are placed in real regions for illustration. There are no real brands, producers, farms, suppliers, certifications or prices, and no reader should infer anything about a real product from them.
+What works today: three illustrative product profiles, four resource dimensions, 16 observations with evidence status and provenance, a comparison with explicit comparability rules, local feedback capture, and a synthetic shadow-price simulator.
 
-## 2. Regional indicators are not product measurements
+What is not yet implemented:
+- Product-level and producer-level measurements.
+- Assessment scores, benchmarking and assessment records.
+- Environmental cost estimation and resource-adjusted valuation for products.
+- QR-linked product identity (only a clearly labelled concept page exists).
+- Exchange, allocation or governance mechanisms.
+- Any account, database or supplier workflow.
 
-Water stress, forest area, agricultural land and irrigated land are **national** indicators. They describe the country where a product is positioned, not a farm and not the product's footprint. The soil value is a **modelled point estimate** at one coordinate in Gujarat, not a sample from a field and not a regional average. Every product page says this beside each observation, but a careless reader could still over-read it — which is why the wording is repeated.
+## 2. Products are fictional
 
-## 3. Small and uneven evidence base
+Highland Roast (Buna Ridge Coffee), Field Cotton Tee (Plain Loom Apparel) and Dark Chocolate 70% (Cacao Meridian) are illustrative. Regions (Yirgacheffe, Gujarat, Ashanti) are real and used as approximate positioning. No real brand, producer, farm, certification or price is represented.
 
-- Three products, one point in time (accessed 16 December 2026).
-- Soil has a reviewed value for one profile only; the other two are gaps.
-- One producer claim is fictional and included to demonstrate the REPORTED class. It is not evidence about real cocoa.
-- National statistics mask large within-country variation (for example between regions, farms or seasons).
+## 3. Indicators are regional, not product-level
+
+The World Bank indicators are national statistics; the SoilGrids value is a modelled point estimate at one coordinate in Gujarat. They are context for production, not measurements of a product's water use, soil condition or land footprint. Product-level measurement is the next build.
+
+## 4. Small and uneven evidence base
+
+- Three products, one access date (16 December 2026).
+- Soil reviewed only for cotton; the other two are gaps.
+- One producer claim is fictional and included to demonstrate the reported evidence class.
+- National statistics mask large within-country variation.
 - One indicator per dimension is thin: water stress is not water use; irrigation share is not resilience; forest share is not biodiversity.
 
-## 4. SoilGrids uncertainty
+## 5. SoilGrids uncertainty
 
-SoilGrids 2.0 is a global model; its documentation reports variation explained of 30–70% for soil layers. The value is stored in dg/kg and converted to g/kg (76 → 7.6). It is a modelled estimate, not a measurement, and it is presented with that caveat.
+SoilGrids 2.0 is a global model; its documentation reports variation explained of 30–70% for soil layers. The value is stored in dg/kg and converted to g/kg (76 → 7.6). It is a modelled estimate, not a measurement.
 
-## 5. No users, partners or pilot yet
+## 6. Assessment and valuation are in development
 
-There are no users, pilot partners, customers or funders. No evidence yet that Product Lens changes what people think, choose or ask for. The feedback form and local session events exist to begin testing that; stated preferences are not purchasing behaviour.
+Scoring, ranking, benchmarking and valuation are intended capabilities, not current features. The design commitments: dimension-specific indicators rather than an opaque composite; confidence and uncertainty shown; methods public and contestable; no market price confused with environmental cost or shadow price; certification delivered with independent accredited bodies, not by nxus alone. No product has been scored or valued. The simulator is synthetic; MVU is not money.
 
-## 6. No scores, rankings, certification or valuation — by design
+## 7. No users, customers, pilots or partners yet
 
-Product Lens does not score or rank products, audit suppliers, certify sustainability, estimate a price or value, or recommend a purchase. It deliberately refuses to compress evidence into a single number. The Valuation Lab's synthetic model is a separate research track and is not used here.
+No evidence yet that the platform changes a decision. The customer discovery, pilot and feedback mechanisms are there to test that. No revenue exists.
 
-## 7. Comparability is deliberately strict
+## 8. Comparability is deliberately strict
 
-Comparison rows are only placed side by side where indicator, unit, type, source, scope and year match. This means many rows show “cannot compare”, which may frustrate a reader expecting a league table. That is the intended behaviour: a comparison that hides its incomparabilities would be worse than none.
+Comparison shows numbers side by side only where indicator, unit, type, source, scope and year match. Many rows will say "cannot compare". That is intended: a hidden incomparability is worse than a visible refusal.
 
-## 8. Research data capture is local only
+## 9. Research data capture is local only
 
-Session events and feedback stay in the browser until a visitor chooses to download and share them. This means aggregate research data is not automatic. It was chosen to avoid third-party analytics and silent tracking. A visitor using a browser with session storage disabled will not have events recorded; the page still works.
+Session events and feedback stay in the browser until a visitor chooses to download and share them; there is no server persistence. This avoids third-party trackers but means aggregate research data is not automatic.
 
-## 9. No server, no database
+## 10. Market and financial figures are hypotheses
 
-The site is static; there is no API, account, login or persistence. Supplier data or a real product catalogue would need a backend, consent and governance; that is future work.
+Regulatory dates are sourced and dated; market estimates come from third parties and vary by definition; customer counts, willingness to pay, pricing and TAM/SAM/SOM are assumptions to validate. They are not forecasts or achieved results. Pricing hypotheses are held in the internal business plan and not published as a rate card.
 
-## 10. What would change the design
+## 11. Legal and regulatory uncertainty
 
-- A credible, higher-coverage soil data source for more regions.
-- A partner able to supply product-level or farm-level data with consent.
-- User research showing which dimensions are understood and which are noise.
-- Evidence that a business decision — sourcing, communication or supplier question — actually changes because of the evidence.
+This is not legal advice. The EUDR, ESPR/DPP, CSRD and CSDDD summaries are planning summaries; the legal texts and national implementation must be checked with counsel before commercial commitments. Certification/accreditation requirements depend on independent bodies and jurisdictions.
+
+## 12. Single-founder capacity
+
+nxus currently has one founder. Delivery, sales, data partnerships and technical work compete for that time. Hiring and specialist expertise are part of the 12-month plan but are not yet funded or hired.
 
 ## Open questions
 
-1. Which of the four dimensions do readers find meaningful, and which are confusing?
-2. Can a reader reliably tell a verified source from a reported claim and an explicit gap?
-3. Does the evidence change what someone says or asks for, and if so how?
-4. What would make a commercial partner take a first conversation, and what decision would it serve?
-5. What is the right scope for farm-level data — and who governs it?
+1. Which customer will pay first, and for which decision? (Hypothesis: an export-facing coffee exporter or EU buyer needing due-diligence evidence.)
+2. What data can be obtained with consent at acceptable cost, and who owns it?
+3. Does the assessment method survive external scrutiny and comparison?
+4. Which dimension matters most to buyers: water, soil, land or resilience?
+5. Does the evidence change a decision, and if so which one?
+6. What is the right governance for producer participation and contestability?
+7. How do valuation estimates remain honest when evidence is incomplete?
+8. When should independent certification/assurance partners be engaged?

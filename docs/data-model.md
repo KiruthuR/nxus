@@ -1,8 +1,8 @@
-# Product Lens — data model and update guide
+# nxus — data model and update guide
 
 ## Design
 
-One validated JSON dataset in `data/lens/` powers every Product Lens page and the comparison UI. The pages are generated from it; nothing product-specific is hard-coded into more than one place. The model follows the entities requested for the MVP.
+One validated JSON dataset in `data/lens/` powers every nxus page and the comparison UI. The pages are generated from it; nothing product-specific is hard-coded into more than one place. The model follows the entities requested for the MVP.
 
 | Entity | File | Purpose |
 |---|---|---|

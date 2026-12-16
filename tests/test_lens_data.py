@@ -1,4 +1,4 @@
-"""Product Lens data and page integrity tests.
+"""nxus data and page integrity tests.
 
 Run from the repository root (nxus/):
     python tests/test_lens_data.py
@@ -139,7 +139,7 @@ def test_retrieved_values_are_unchanged() -> None:
 
 
 def test_generated_pages_exist_and_are_current() -> None:
-    for name in ["index.html", "explore.html", "compare.html", "for-business.html", "methodology.html", "about.html", "lab.html", "deck.html"]:
+    for name in ["index.html", "explore.html", "compare.html", "for-business.html", "methodology.html", "about.html", "platform.html", "valuation.html", "contact.html", "passport-coffee.html", "lab.html", "deck.html"]:
         assert (WEB / name).exists(), name
     for slug in PRODUCTS:
         page = (WEB / f"product-{slug}.html").read_text(encoding="utf-8")
@@ -153,6 +153,35 @@ def test_generated_pages_exist_and_are_current() -> None:
     for name in ["Highland Roast", "Field Cotton Tee", "Dark Chocolate 70%"]:
         assert name in explore, name
     assert (WEB / "assets" / "lens-data.js").exists()
+    home = (WEB / "index.html").read_text(encoding="utf-8")
+    for phrase in ["nxus Data", "nxus Assessment", "nxus Valuation", "nxus Exchange"]:
+        assert phrase in home, phrase
+    deck = (WEB / "deck.html").read_text(encoding="utf-8")
+    assert deck.count('class="slide') >= 11, "deck should have at least twelve slides"
+
+
+def test_brand_is_always_lowercase() -> None:
+    import re
+    web_paths = list(WEB.rglob("*.html")) + list(WEB.rglob("*.css")) + list(WEB.rglob("*.js"))
+    doc_paths = [ROOT / "README.md", ROOT / "CONTRIBUTING.md"] + list((ROOT / "docs").glob("*.md"))
+    for path in web_paths + doc_paths:
+        if "tests" in path.parts:
+            continue
+        text = path.read_text(encoding="utf-8", errors="ignore")
+        bad = re.findall(r"Nxus|NXUS|NxUS", text)
+        assert not bad, f"capitalised brand in {path.relative_to(ROOT)}: {bad[:3]}"
+    # The retired "Product Lens" name may appear only in historical decision records.
+    for path in web_paths + [ROOT / "README.md"]:
+        if "tests" in path.parts:
+            continue
+        assert "Product Lens" not in path.read_text(encoding="utf-8", errors="ignore"), path.relative_to(ROOT)
+
+
+def test_no_funder_or_application_mentions_in_public_files() -> None:
+    paths = list(WEB.rglob("*.html")) + [ROOT / "README.md"] + list((ROOT / "docs").glob("*.md"))
+    for path in paths:
+        text = path.read_text(encoding="utf-8", errors="ignore").lower()
+        assert "mozilla" not in text, f"unexpected funder mention in {path.relative_to(ROOT)}"
 
 
 def main() -> int:

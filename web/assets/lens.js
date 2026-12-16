@@ -1,4 +1,4 @@
-/* Nxus Product Lens — progressive enhancement for compare, feedback and
+/* nxus — progressive enhancement for compare, feedback and
    session-local research events. No network calls; nothing leaves the browser. */
 (function () {
   'use strict';
@@ -23,7 +23,7 @@
     } catch (e) { /* storage unavailable: continue without recording */ }
   }
 
-  window.NXUS_LENS_RESEARCH = { record: record, events: readEvents };
+  window.nxus_LENS_RESEARCH = { record: record, events: readEvents };
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -54,8 +54,8 @@
     var selA = document.getElementById('product-a');
     var selB = document.getElementById('product-b');
     var out = document.getElementById('compare-output');
-    if (!selA || !selB || !out || !data || !window.NXUS_COMPARE) return;
-    var C = window.NXUS_COMPARE;
+    if (!selA || !selB || !out || !data || !window.nxus_COMPARE) return;
+    var C = window.nxus_COMPARE;
     var products = data.products.slice().sort(function (x, y) { return x.order - y.order; });
     var regions = {};
     data.regions.forEach(function (r) { regions[r.id] = r; });
@@ -169,8 +169,46 @@
     });
   }
 
+  function initEnquiry() {
+    var form = document.querySelector('form.js-enquiry');
+    if (!form) return;
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      function val(id) {
+        var el = document.getElementById(id);
+        return el ? String(el.value || '').trim() : '';
+      }
+      var subject = 'nxus pilot enquiry — ' + (val('enq-interest') || 'general');
+      var lines = [
+        'Role: ' + val('enq-role'),
+        'Organisation: ' + (val('enq-org') || '(not given)'),
+        'Name: ' + (val('enq-name') || '(not given)'),
+        'Interest: ' + val('enq-interest'),
+        'Product line(s): ' + (val('enq-product') || '(not given)'),
+        'Region / origin: ' + (val('enq-region') || '(not given)'),
+        '',
+        'Decision we are trying to make:',
+        val('enq-decision'),
+        '',
+        'Sent from the nxus website contact form.'
+      ];
+      var body = lines.join('\n');
+      var href = 'mailto:mrkiruthu@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      var link = form.querySelector('.js-enquiry-mailto');
+      if (link) link.href = href;
+      var preview = document.getElementById('enq-preview');
+      if (preview) preview.value = 'To: mrkiruthu@gmail.com\nSubject: ' + subject + '\n\n' + body;
+      var status = form.querySelector('.form-status');
+      var result = form.querySelector('.form-result');
+      if (status) status.textContent = 'Your message is ready. Open it in your email app, review it, and send it yourself.';
+      if (result) result.hidden = false;
+      record('pilot_enquiry_prepared', { interest: val('enq-interest'), role: val('enq-role') });
+      if (link) link.focus();
+    });
+  }
+
   function init() {
-    var data = window.NXUS_LENS;
+    var data = window.nxus_LENS;
     var page = location.pathname.split('/').pop() || 'index.html';
     if (page.indexOf('product-') === 0) {
       record('product_viewed', { slug: page.replace(/^product-/, '').replace(/\.html$/, '') });
@@ -193,6 +231,7 @@
     });
     if (page === 'compare.html') initCompare(data);
     initFeedback(data);
+    initEnquiry();
     initExport();
   }
 

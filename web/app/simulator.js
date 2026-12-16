@@ -115,8 +115,8 @@
   }
 
   function start() {
-    var scenario = root.NXUS.publicScenario;
-    var lp = root.NXUS.lp;
+    var scenario = root.nxus.publicScenario;
+    var lp = root.nxus.lp;
     if (!scenario || !lp) {
       var error = document.getElementById("simulator-error");
       if (error) error.hidden = false;
@@ -314,15 +314,15 @@
     render();
   }
 
-  root.NXUS = root.NXUS || {};
-  root.NXUS.simulator = {
+  root.nxus = root.nxus || {};
+  root.nxus.simulator = {
     buildProblem: buildProblem,
     evaluate: evaluate,
     defaultLimits: defaultLimits
   };
 
   if (typeof module === "object" && module.exports) {
-    module.exports = root.NXUS.simulator;
+    module.exports = root.nxus.simulator;
   } else if (typeof document !== "undefined") {
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
     else start();

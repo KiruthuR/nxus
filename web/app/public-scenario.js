@@ -2,7 +2,7 @@
    This is a worked model, not a measured digital-service operation. */
 (function (root, factory) {
   if (typeof module === "object" && module.exports) module.exports = factory();
-  else (root.NXUS = root.NXUS || {}), (root.NXUS.publicScenario = factory());
+  else (root.nxus = root.nxus || {}), (root.nxus.publicScenario = factory());
 })(typeof self !== "undefined" ? self : this, function () {
   "use strict";
 

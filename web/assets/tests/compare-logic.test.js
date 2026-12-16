@@ -1,4 +1,4 @@
-/* Tests for Product Lens comparability rules.
+/* Tests for nxus comparability rules.
    Run from the repository root (nxus/):
        node web/assets/tests/compare-logic.test.js
    Reads data/lens/*.json directly so the test does not depend on a browser. */

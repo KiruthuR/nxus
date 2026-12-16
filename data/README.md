@@ -2,9 +2,9 @@
 
 This folder has two different kinds of data. Keep them distinct in your head.
 
-## 1. Product Lens data — `data/lens/` (real sources + illustrative products)
+## 1. Demonstrator data — `data/lens/` (real sources + illustrative products)
 
-The Product Lens explorer is powered by `data/lens/*.json`:
+The nxus demonstrator is powered by `data/lens/*.json`:
 
 | File | What it contains |
 |---|---|
@@ -29,9 +29,9 @@ python tests/test_lens_data.py
 node web/assets/tests/compare-logic.test.js
 ```
 
-## 2. Valuation Lab data — synthetic scenario and fixtures
+## 2. Valuation layer data — synthetic scenario and fixtures
 
-Everything else in this folder is synthetic and belongs to the separate **Valuation Lab** (the public resource simulator at `web/app/` and the Python engine). It is not used by Product Lens.
+Everything else in this folder is synthetic and belongs to the **valuation layer** (the simulator at `web/app/` and the Python value model). It is not used in the demonstrator's evidence pages.
 
 | Path | What it is |
 |---|---|
@@ -44,4 +44,4 @@ The simulator values are model outputs, not measurements of any real service, re
 
 ## Licence
 
-Documentation and original data in this repository are CC BY 4.0; code is MIT. Sourced third-party statistics keep their own attribution and terms. Product Lens profiles are illustrative and may be reused with that label intact.
+Documentation and original data in this repository are CC BY 4.0; code is MIT. Sourced third-party statistics keep their own attribution and terms. nxus profiles are illustrative and may be reused with that label intact.
