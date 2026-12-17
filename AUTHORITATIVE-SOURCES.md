@@ -27,7 +27,7 @@
 - The local folder `C:\Users\HomePC\Documents\deepseek-harness\default-workspace\nxus` is **not canonical**. It is an older, pre-Product-Lens snapshot without git history. Preserve it as historical reference.
 - The public website is built from `main`. A preview branch is never authoritative until it is merged.
 - `experience/economic-system-explorer` was merged into `main` through PR #1 on 16 December 2026 (merge commit `04e0360`). It is now part of canonical `main` and adds a system explorer at `/experience.html`, a research framework at `/research.html`, and `web/assets/experience.css` and `web/assets/experience.js`. The upstream version uses a separate visual system, imports Google Fonts and uses the brand name with an initial capital in places. The preview preserves its content and interaction logic but corrects those conflicts: the explorer is restyled into the Field/Instrument system, its typography is local, and the brand is lowercase. The research framework content is incorporated into the Field research page.
-- `experience/interactive-treatise` remains unmerged and is not authoritative.
+- `experience/interactive-treatise` (PR #2) was closed as superseded on 17 December 2026. The branch remains for history and is not authoritative.
 - The `preview/field-compass` branch was merged into `main` on 17 December 2026 after founder approval. Its contents are canonical in `main`, and the branch remains for history. It includes the 25 pending review and East Africa changes and PR #1 from `04e0360`; the merged explorer is at `/experience.html`, the Field coffee record at `/coffee-record.html`, and the research framework at `/research.html`.
 
 ## 3. Founder-approved source decisions
@@ -43,6 +43,7 @@
 | AUTH-07 | Publication requires the explicit word "publish"; the founder asked for a preview before publication. | 17 Dec 2026 |
 | AUTH-08 | Preserve and restyle the system explorer that was merged through PR #1; keep the Field coffee record at its own route. | 17 Dec 2026 |
 | AUTH-09 | Publish the approved Field preview to `main`. | 17 Dec 2026 |
+| AUTH-10 | Close PR #2 (`experience/interactive-treatise`) as superseded; keep the branch for history. | 17 Dec 2026 |
 
 ## 4. Documents and locations
 
@@ -83,7 +84,7 @@
 
 - **Stakeholder-right scope.** The earlier working-copy governance page is producer-first, non-transferable and excludes consumers. The later mandatory concept note includes producers, supply-chain participants, commercial customers, consumers and research/institutional participants, and leaves fungibility/transferability open. This preview uses the later note for the proposition and public explanation. The old page is retained only for history and redirects to the stakeholder-rights page.
 - **Compass vocabulary.** Earlier pages use Data, Assessment, Valuation and Exchange. The current public framing uses Source, Weigh, Navigate and Exchange, with the older names retained only where referring to the treatise or the historical product architecture.
-- **Merged explorer, resolved and published in `main`.** PR #1 merged `experience/economic-system-explorer` into `main` at 16 December 2026, 23:43 UTC (commit `04e0360`) while the Field preview was being built. The Field preview was merged with current `main`, approved and published at `1be2ff2`. Following the founder's direction, the system explorer and its research framework are preserved: `/experience.html` is restyled into Field/Instrument, `/research.html` incorporates the research framework content, and the Field coffee record moves to `/coffee-record.html`. The published version removes the upstream Google Fonts import, corrects brand casing and uses the Compass vocabulary. The upstream branch's own files remain available in history. The other branch, `experience/interactive-treatise`, remains unmerged.
+- **Merged explorer, resolved and published in `main`.** PR #1 merged `experience/economic-system-explorer` into `main` at 16 December 2026, 23:43 UTC (commit `04e0360`) while the Field preview was being built. The Field preview was merged with current `main`, approved and published at `1be2ff2`. Following the founder's direction, the system explorer and its research framework are preserved: `/experience.html` is restyled into Field/Instrument, `/research.html` incorporates the research framework content, and the Field coffee record moves to `/coffee-record.html`. The published version removes the upstream Google Fonts import, corrects brand casing and uses the Compass vocabulary. The upstream branch's own files remain available in history. The other branch, `experience/interactive-treatise`, was closed as superseded (PR #2) on 17 December 2026 and remains unmerged.
 - **Old local root.** The folder `default-workspace/nxus` is not the repository; it is an archive.
 - **Scenario checksum.** The canonical root and working line have identical parsed scenario values but different byte hashes. Fixture integrity is unchanged. See `docs/data-governance.md` and the protected-assets inventory from the Phase 1 audit.
 

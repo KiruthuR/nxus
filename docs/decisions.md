@@ -185,3 +185,7 @@ The Field preview was merged with current `main` after PR #1 added `experience/e
 The founder approved publication after reviewing the integrated preview. The preview branch was fast-forwarded into `main` at `1be2ff2`; the live Vercel deployment follows `main`. This followed the merge of PR #1 and the preservation and restyling of the system explorer. The authoritative-sources register records the canonical commit and the publication.
 *Why:* founder approval of the preview; the project's publication rule was satisfied by explicit approval after the preview.
 
+**D-46 · PR #2 was closed as superseded.** · 17 Dec 2026
+The founder directed that PR #2 (`experience/interactive-treatise`) be closed rather than merged. The PR was based on the pre-PR #1 main (`6762132`), conflicted with the published Field site, and would rewrite nine public routes to an older single-page dark-green experience with older vocabulary and no treatise or stakeholder-rights route. Its interaction ideas are represented in the published Field site. The PR was closed with a short superseded comment; the branch was preserved for history. The closure is recorded in the authoritative-sources register (AUTH-10).
+*Why:* founder decision; the branch predates and conflicts with the approved and published Field implementation.
+
