@@ -2,13 +2,14 @@
 
 **Purpose.** This file is the single index of authoritative sources for the nxus project. It records which version, document and branch governs a decision. Where sources conflict, the conflict is recorded rather than silently resolved.
 
-**Last verified:** 17 December 2026 (the preview was approved and published)  
+**Last verified:** 17 December 2026 (client-facing revision under preview)  
 **Canonical repository:** https://github.com/KiruthuR/nxus  
 **Canonical branch:** `main`  
-**Canonical commit at last verification:** `1be2ff2ee655ea1b72e032a0f3f77b041f556f50`  
+**Canonical commit at last verification:** `bf8db480ae15197e129072f444c3611020f0516a`  
 **Preview branch:** `preview/field-compass` (merged into `main`; retained for history)
+**Current preview branch:** `preview/client-first` (not canonical until merged)
 
-**Canonical movement:** PR #1 merged `experience/economic-system-explorer` into `main` at 16 December 2026, 23:43 UTC (commit `04e0360`) while the Field preview was being built. The Field preview was cut from `6762132`, merged with `04e0360`, and then approved and published to `main` at `1be2ff2` on 17 December 2026. The merged system explorer and research framework are preserved and restyled in the Field design (AUTH-08 and AUTH-09). This register update is committed after that content commit.
+**Canonical movement:** PR #1 merged `experience/economic-system-explorer` into `main` at 16 December 2026, 23:43 UTC (commit `04e0360`) while the Field preview was being built. The Field preview was cut from `6762132`, merged with `04e0360`, and then approved and published to `main` at `1be2ff2` on 17 December 2026. The merged system explorer and research framework are preserved and restyled in the Field design (AUTH-08 and AUTH-09). A further client-facing revision is under preview on `preview/client-first`; it applies the founder's public-content standard (AUTH-11) and is not canonical until merged. This register update is committed after that content commit.
 
 ## 1. Authority order
 
@@ -44,6 +45,7 @@
 | AUTH-08 | Preserve and restyle the system explorer that was merged through PR #1; keep the Field coffee record at its own route. | 17 Dec 2026 |
 | AUTH-09 | Publish the approved Field preview to `main`. | 17 Dec 2026 |
 | AUTH-10 | Close PR #2 (`experience/interactive-treatise`) as superseded; keep the branch for history. | 17 Dec 2026 |
+| AUTH-11 | Adopt the client-facing website content standard: research secondary, no prominent negative-capability statements, proportionate contextual disclosure. | 17 Dec 2026 |
 
 ## 4. Documents and locations
 
@@ -60,6 +62,7 @@
 | Evidence rules | `docs/evidence-model.md`, `docs/data-governance.md`, `docs/limitations.md` | Data and evidence constraints |
 | East Africa context | `docs/east-africa-context.md` | Regional legal and institutional evidence |
 | Design system | `web/assets/field.css`, `web/assets/tokens.css`, `web/assets/lens.css` | Presentation code; cannot override data truth |
+| Client-facing content standard | `docs/website-content-standard.md` | Controls the public site's content, disclosure and navigation; internal limitations remain in the project record |
 | Public site | `web/*.html` | Public experience generated from `main` |
 
 ## 5. Conflict rules

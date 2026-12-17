@@ -37,7 +37,7 @@ ACTIVE = {
 
 NEW_PAGES = {
     "index.html", "platform.html", "for-business.html",
-    "stakeholder-rights.html", "research.html", "reconsidering-value.html",
+    "stakeholder-rights.html", "research.html", "about.html", "methodology.html", "valuation.html", "reconsidering-value.html",
     "experience.html", "coffee-record.html", "governance.html",
 }
 

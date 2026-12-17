@@ -374,13 +374,14 @@ h3 { letter-spacing: -0.015em; }
 .field-route {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 1.8rem;
   border-top: 1px solid var(--field-rule-strong);
   margin-top: 2.2rem;
 }
-.field-route__item { position: relative; padding: 1.1rem 1.2rem 1.3rem 0; border-right: 1px solid var(--field-rule); }
-.field-route__item:last-child { border-right: 0; }
+.field-route__item { position: relative; padding: 1.1rem 0 1.3rem; }
 .field-route__item::before { content: ""; position: absolute; top: -4px; left: 0; width: 7px; height: 7px; border-radius: 50%; background: var(--field-rust); }
 .field-route__item .num { display: flex; justify-content: space-between; gap: 0.6rem; color: var(--field-rust); font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.07em; text-transform: uppercase; }
+.field-route__item .num span:last-child { color: var(--field-muted); }
 .field-route__item h3 { margin: 0.5rem 0 0.2rem; font-size: clamp(1.4rem, 2vw, 2rem); }
 .field-route__item p { margin: 0; color: var(--field-ink-soft); font-size: 0.84rem; max-width: 250px; }
 
@@ -549,8 +550,7 @@ h3 { letter-spacing: -0.015em; }
   .field-hero__grid, .field-two, .field-three, .field-reading-grid { grid-template-columns: 1fr; }
   .field-wallpaper { width: 76vw; opacity: 0.45; right: -18vw; }
   .field-route { grid-template-columns: 1fr 1fr; }
-  .field-route__item:nth-child(2) { border-right: 0; }
-  .field-route__item:nth-child(n+3) { border-top: 1px solid var(--field-rule); }
+  .field-route__item::before { display: none; }
   .field-toc { position: static; }
   .field-margin-note { display: none; }
   .field-reading-grid { gap: 1.4rem; }
@@ -559,7 +559,6 @@ h3 { letter-spacing: -0.015em; }
   .field-hero h1 { font-size: clamp(3.2rem, 16vw, 4.7rem); }
   .field-route { grid-template-columns: 1fr; }
   .field-route__item { border-right: 0 !important; }
-  .field-route__item:nth-child(n+2) { border-top: 1px solid var(--field-rule); }
   .field-plate figcaption { display: block; }
   .brand__sub { display: none; }
   .theme-toggle__label { display: none; }

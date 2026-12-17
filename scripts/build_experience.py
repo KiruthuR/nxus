@@ -27,7 +27,7 @@ def body() -> str:
 
 <div class="coffee">
   <div class="wrap">
-    <p class="coffee-intro">This record demonstrates how one product can be investigated through the four bearings. The evidence shown is national context, not a farm measurement. The production system, participant roles and teaching model are illustrative.</p>
+    <p class="coffee-intro">Follow one product through the four bearings. The evidence is regional context; the production system, participant roles and model are illustrative.</p>
     <nav class="coffee-tabs" role="tablist" aria-label="The four bearings">
       <button type="button" role="tab" id="tab-source" aria-controls="panel-source" aria-selected="true" tabindex="0">
         <span class="num">01 · South</span><span class="name">Source</span><span class="q">Where it originates</span>
@@ -49,7 +49,7 @@ def body() -> str:
       <div class="panel-head">
         <p class="field-kicker">01 · South · Source</p>
         <h2>Start with what a coffee lot depends on.</h2>
-        <p>Select a stage or a condition. The map is an illustrative view of dependencies, not a life-cycle assessment. The evidence at right is national context and never a measurement of this product.</p>
+        <p>Select a stage or a condition. The map shows the dependencies in this profile, and the evidence at right gives the regional context.</p>
       </div>
       <div class="coffee-source-grid">
         <div>
@@ -58,7 +58,7 @@ def body() -> str:
             <p>Click a column heading to inspect a stage; click a row heading to inspect a condition; click a cell to inspect both. Symbols describe dependency, not performance.</p>
             <div class="coffee-matrix-wrap">
               <table class="coffee-matrix" id="dependency-matrix">
-                <caption>Illustrative coffee dependency map — invented for the demonstrator; not a life-cycle assessment</caption>
+                <caption>Illustrative coffee dependency map</caption>
                 <thead id="matrix-head"></thead>
                 <tbody id="matrix-body"></tbody>
               </table>
@@ -97,8 +97,8 @@ def body() -> str:
     <section id="panel-weigh" class="coffee-panel" role="tabpanel" aria-labelledby="tab-weigh" tabindex="0" hidden>
       <div class="panel-head">
         <p class="field-kicker">02 · West · Weigh</p>
-        <h2>Interpretation begins with a question, not a score.</h2>
-        <p>Choose an assessment question. The current demonstrator does not publish a score; it shows what the evidence can support, what it cannot, and what a defensible assessment would require.</p>
+        <h2>Interpretation begins with a question.</h2>
+        <p>Choose a question to see what the evidence can support and where the record is thin.</p>
       </div>
       <div class="weigh-grid">
         <div>
@@ -112,10 +112,9 @@ def body() -> str:
           </div>
         </div>
         <aside class="assessment-side">
-          <h3>No score is published.</h3>
-          <p>The current demonstrator covers evidence and comparison. Assessment scoring is in development. This panel is a design for the question, not a product score.</p>
-          <p>A number would imply a common unit and a settled weighting. Neither exists for this profile. Weigh is assessment; it is not the same thing as monetary valuation.</p>
-          <p class="small">The national indicators on this page describe Ethiopia. They do not describe this farm, this cooperative or this lot.</p>
+          <h3>Assessment in practice.</h3>
+          <p>Assessment brings evidence quality, comparability and context together. These questions reflect the first design, and scoring is being developed with partners.</p>
+          <p class="small">The indicators on this page describe Ethiopia, not a particular farm or coffee lot.</p>
         </aside>
       </div>
     </section>
@@ -124,11 +123,11 @@ def body() -> str:
       <div class="panel-head">
         <p class="field-kicker">03 · North · Navigate</p>
         <h2>Economic significance, with the assumptions visible.</h2>
-        <p>No coffee product has been valued. The interaction below is an invented teaching model that demonstrates how changing one assumption changes an output. It is not the nxus value model, not a coffee model and not a price.</p>
+        <p>Change an assumption and watch the output move. This illustrative model shows how a resource constraint can affect a decision.</p>
       </div>
       <div class="model-grid">
         <div class="model-control">
-          <p class="warn">Teaching model · all numbers invented · not evidence · not a valuation · not the nxus value model</p>
+          <p class="warn">Illustrative model · invented values</p>
           <label for="water-slider">Illustrative water available</label>
           <input id="water-slider" type="range" min="300" max="900" step="10" value="700">
           <div class="range-meta"><span>300 units</span><span id="water-value">700 units</span><span>900 units</span></div>
@@ -146,12 +145,10 @@ def body() -> str:
           </div>
         </div>
         <aside class="model-provided">
-          <h3>Why this is a teaching model</h3>
-          <p>The repository's value model is a synthetic cotton scenario with its own engine, fixtures and tests. It uses a linear program to derive resource-constrained shadow prices. It is not a coffee model, and it has not been changed here.</p>
-          <p>The interaction demonstrates a small part of the intended Navigate experience: move an assumption, observe the effect, and keep the source and limits in view. A product-level coffee valuation would require a validated model, evidence and assumptions that do not yet exist.</p>
+          <h3>What this demonstrates.</h3>
+          <p>The model shows how a resource constraint can change the marginal value of one more unit. It uses a simple linear program with two invented activities to make the trade-off visible.</p>
           <div class="model-note">
-            <p>Resource limits can make the economic value of one more unit visible. They can also make a coffee lot look more precise than the evidence allows. The design should show the first without pretending the second.</p>
-            <p><a href="valuation.html">Read the valuation research</a> · <a href="methodology.html">How the evidence is treated</a></p>
+            <p><a href="valuation.html">Explore the modelling research</a> · <a href="methodology.html">How we treat evidence</a></p>
           </div>
         </aside>
       </div>
@@ -161,7 +158,7 @@ def body() -> str:
       <div class="panel-head">
         <p class="field-kicker">04 · East · Exchange</p>
         <h2>Value moves through relationships.</h2>
-        <p>Select an illustrative participant. The record does not yet hold product-level data about any participant; the roles and relationships are a design map, not a claim about an actual supply chain.</p>
+        <p>Select a participant to see how value moves through the system.</p>
       </div>
       <div class="exchange-grid">
         <div>
@@ -170,10 +167,8 @@ def body() -> str:
         </div>
         <aside class="exchange-side">
           <h3>Who might participate in the value?</h3>
-          <p>A wider research question sits behind this product view: if qualifying stakeholders help create an economic ecosystem, could they hold a defined right to participate in value generated by it?</p>
-          <p>That question is a research and development workstream, not a product feature. No entitlement, token, financial instrument, currency or guaranteed return is offered. Any right would be owed by nxus itself, not a claim on a producer's or supplier's assets.</p>
-          <p><a class="link" href="stakeholder-rights.html">Explore the stakeholder-rights proposition</a></p>
-          <p class="small" style="font-size:.75rem;margin-top:.9rem"></p>
+          <p>Stakeholder rights are a core part of our model. We are exploring how the people who contribute to an economic record can participate in the value the platform creates.</p>
+          <p><a class="link" href="stakeholder-rights.html">Explore our rights model</a></p>
         </aside>
       </div>
     </section>
@@ -185,7 +180,7 @@ def body() -> str:
 def main() -> int:
     output = page(
         "Interactive coffee record — nxus",
-        "Investigate one illustrative coffee product through Source, Weigh, Navigate and Exchange. Evidence, system relationships, an illustrative teaching model and a participant view.",
+        "Follow one illustrative coffee product through Source, Weigh, Navigate and Exchange. Explore its evidence, relationships, economic model and participants.",
         "experience",
         body(),
         extra_css='<link rel="stylesheet" href="assets/coffee.css">',

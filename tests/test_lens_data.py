@@ -153,20 +153,25 @@ def test_generated_pages_exist_and_are_current() -> None:
     for name in ["Highland Roast", "Field Cotton Tee", "Dark Chocolate 70%"]:
         assert name in explore, name
     assert (WEB / "assets" / "lens-data.js").exists()
+
     home = (WEB / "index.html").read_text(encoding="utf-8")
-    for phrase in ["The field is part of the", "public-benefit", "Stakeholder rights", "Source", "Weigh", "Navigate", "Exchange"]:
+    for phrase in ["The field is part of the", "A price tells you what a product costs", "See what sits behind the product", "Know what you are sourcing", "The people who create the value should share in it"]:
         assert phrase in home, phrase
     assert "stakeholder-rights.html" in home
     assert "experience.html" in home and "coffee-record.html" in home
+
     platform = (WEB / "platform.html").read_text(encoding="utf-8")
-    for phrase in ["Source", "Weigh", "Navigate", "Exchange", "not a ladder"]:
+    for phrase in ["Source", "Weigh", "Navigate", "Exchange", "Four connected bearings"]:
         assert phrase in platform, phrase
+
     research = (WEB / "research.html").read_text(encoding="utf-8")
-    for phrase in ["Reconsidering Value", "Stakeholder rights", "East Africa", "Questions under investigation", "Distinctive research themes", "The immediate task remains practical"]:
+    for phrase in ["Reconsidering Value", "Stakeholder rights", "East Africa", "Questions under investigation", "Distinctive research themes", "The immediate task remains practical", "Navigate"]:
         assert phrase in research, phrase
+
     stakeholder = (WEB / "stakeholder-rights.html").read_text(encoding="utf-8")
-    for phrase in ["public-benefit business", "core component", "No right is currently issued", "consumer"]:
+    for phrase in ["public-benefit business", "core part", "No right is currently issued", "Why rights are central", "Designed with integrity"]:
         assert phrase.lower() in stakeholder.lower(), phrase
+
     treatise = (WEB / "reconsidering-value.html").read_text(encoding="utf-8")
     assert "Reconsidering Value" in treatise and "2,876 words" in treatise
     experience = (WEB / "experience.html").read_text(encoding="utf-8")
@@ -176,31 +181,60 @@ def test_generated_pages_exist_and_are_current() -> None:
     assert "Highland Roast" in coffee and "coffee.js" in coffee and "Source" in coffee
     assert (ROOT / "AUTHORITATIVE-SOURCES.md").exists()
     assert (ROOT / "docs" / "sources" / "nxus-reconsidering-value.docx").exists()
+    assert (ROOT / "docs" / "website-content-standard.md").exists()
+    assert (ROOT / "docs" / "archive" / "pitch-deck.html").exists()
+    assert (ROOT / "docs" / "archive" / "product-passport-concept.html").exists()
+
     for css in ["field.css", "coffee.css", "experience.css"]:
         text = (WEB / "assets" / css).read_text(encoding="utf-8")
         assert "@import" not in text
         assert "fonts.googleapis" not in text
+
     deck = (WEB / "deck.html").read_text(encoding="utf-8")
-    assert deck.count('class="slide') >= 11, "deck should have at least twelve slides"
+    assert "http-equiv=\"refresh\"" in deck and "about.html" in deck
+    passport = (WEB / "passport-coffee.html").read_text(encoding="utf-8")
+    assert "http-equiv=\"refresh\"" in passport and "explore.html" in passport
+
     gov = (WEB / "governance.html").read_text(encoding="utf-8")
     assert "stakeholder-rights.html" in gov
     assert "http-equiv=\"refresh\"" in gov
-    assert "Contestability" in stakeholder
-    assert "Data protection, law and interoperability" in (WEB / "methodology.html").read_text(encoding="utf-8")
+
     business = (WEB / "for-business.html").read_text(encoding="utf-8")
     assert "plot or plot-group geolocation" in business
     assert "What you hold on day 90" in business
     assert "Kenyan coffee cooperative" in business
+
     methodology = (WEB / "methodology.html").read_text(encoding="utf-8")
-    assert "Attribution, assurance and time" in methodology
-    assert "four dimensions do not answer" in methodology.lower()
-    assert "Data protection, law and interoperability" in methodology
-    home = (WEB / "index.html").read_text(encoding="utf-8")
+    for phrase in ["How we treat evidence", "Evidence labels", "Comparable means comparable", "Data protection", "Scoped consent and national law"]:
+        assert phrase in methodology, phrase
+
     assert "Nairobi" in home
-    assert "The first field pilot is planned in Kenya" in home
-    assert "TAM: not estimated" in deck
-    assert "Kenya first" in deck
     assert (ROOT / "docs" / "east-africa-context.md").exists()
+
+
+def test_public_site_has_no_prominent_negative_capability_statements() -> None:
+    blocked = [
+        "What nxus does not do",
+        "No live currency",
+        "No product has been valued",
+        "No coffee product has been valued",
+        "No real users",
+        "No valuation is used to score or rank",
+        "Valuation is not part of the first Kenyan coffee pilot",
+        "No entitlement is valued",
+        "No assessment score yet",
+        "No score is published",
+        "The pilot is not yet underway",
+        "No customers, pilots or partners",
+        "Not yet:",
+        "No entitlement is offered",
+    ]
+    for path in list(WEB.rglob("*.html")):
+        if "tests" in path.parts:
+            continue
+        text = path.read_text(encoding="utf-8", errors="ignore").lower()
+        for phrase in blocked:
+            assert phrase.lower() not in text, f"{path.relative_to(ROOT)} contains {phrase!r}"
 
 
 def test_brand_is_always_lowercase() -> None:

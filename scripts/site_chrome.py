@@ -10,11 +10,8 @@ import html
 NAV_ITEMS = [
     ("platform.html", "Platform", "platform"),
     ("explore.html", "Explore", "explore"),
-    ("experience.html", "Experience", "experience"),
     ("for-business.html", "For business", "business"),
-    ("stakeholder-rights.html", "Stakeholder rights", "rights"),
-    ("research.html", "Research", "research"),
-    ("methodology.html", "Methodology", "methodology"),
+    ("stakeholder-rights.html", "Rights", "rights"),
     ("about.html", "About", "about"),
 ]
 
@@ -91,44 +88,38 @@ def footer() -> str:
   <div class="wrap footer__grid">
     <div class="footer__brand">
       <a class="brand" href="index.html" aria-label="nxus home">{COMPASS_MARK}<span>nxus</span></a>
-      <p>Economic intelligence for the conditions behind products, beginning in East Africa. A public-benefit business designed around participation in the value it creates.</p>
-      <p class="footer__status">Current demonstrator: evidence and comparison for three illustrative product profiles. Assessment, product-level valuation, the interactive record and the stakeholder-right framework are in development or proposed.</p>
+      <p>Economic intelligence for the conditions behind products, beginning in East Africa.</p>
     </div>
     <div class="footer__col">
-      <h2>Platform</h2>
+      <h2>Explore</h2>
       <ul>
-        <li><a href="platform.html">Platform overview</a></li>
-        <li><a href="explore.html">Explore the evidence</a></li>
-        <li><a href="experience.html">Economic system explorer</a></li>
-        <li><a href="coffee-record.html">Interactive coffee record</a></li>
-        <li><a href="compare.html">Compare evidence</a></li>
-        <li><a href="methodology.html">Methodology</a></li>
-        <li><a href="valuation.html">Navigate (valuation research)</a></li>
-      </ul>
-    </div>
-    <div class="footer__col">
-      <h2>Research</h2>
-      <ul>
-        <li><a href="research.html">Research programme</a></li>
-        <li><a href="reconsidering-value.html">Reconsidering Value</a></li>
-        <li><a href="stakeholder-rights.html">Stakeholder rights</a></li>
-        <li><a href="https://github.com/KiruthuR/nxus/blob/main/docs/east-africa-context.md" rel="noopener noreferrer">East Africa context</a></li>
+        <li><a href="explore.html">Product library</a></li>
+        <li><a href="experience.html">System explorer</a></li>
+        <li><a href="coffee-record.html">Coffee record</a></li>
+        <li><a href="compare.html">Compare products</a></li>
       </ul>
     </div>
     <div class="footer__col">
       <h2>Company</h2>
       <ul>
         <li><a href="for-business.html">For business</a></li>
+        <li><a href="stakeholder-rights.html">Rights</a></li>
         <li><a href="about.html">About nxus</a></li>
         <li><a href="contact.html">Contact and pilots</a></li>
-        <li><a href="deck.html">Pitch deck</a></li>
         <li><a href="https://github.com/KiruthuR/nxus" rel="noopener noreferrer">Repository</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h2>Research</h2>
+      <ul>
+        <li><a href="research.html">Research programme</a></li>
+        <li><a href="methodology.html">Methodology</a></li>
+        <li><a href="reconsidering-value.html">Reconsidering Value</a></li>
       </ul>
     </div>
   </div>
   <div class="wrap footer__bottom">
     <p>© 2026 nxus. Code MIT; documentation and data CC BY 4.0. Local fonts and assets; no third-party trackers.</p>
-    <p>Current demonstrator: illustrative product profiles and sourced public indicators. Assessment, valuation, interactive records and stakeholder rights are in development or proposed unless stated otherwise.</p>
   </div>
 </footer>
 </body>

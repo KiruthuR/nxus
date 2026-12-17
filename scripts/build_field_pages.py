@@ -39,17 +39,16 @@ def home_body() -> str:
       <div>
         <p class="eyebrow">Economic intelligence · Nairobi, Kenya</p>
         <h1>The field is part of the <em>price.</em></h1>
-        <p class="lede">nxus develops economic intelligence for the conditions behind products, beginning in East Africa. We make evidence usable, assessment transparent and economic relationships legible.</p>
+        <p class="lede">A price tells you what a product costs. It does not show what makes it possible. nxus helps businesses understand the land, water, resources, labour and production systems behind their products, and use that evidence to make better decisions.</p>
         <div class="hero__actions">
           <a class="btn" href="explore.html">Explore the evidence</a>
           <a class="btn btn--ghost" href="for-business.html">For business</a>
         </div>
-        <p class="hero__note">Current demonstrator: evidence and comparison for three illustrative product profiles, with sourced public indicators and explicit gaps. Assessment, product-level valuation, the interactive record and the stakeholder-right framework are in development or proposed.</p>
       </div>
       <aside class="field-side-note">
-        <span>Field note 01</span>
-        <strong>The first application is coffee.</strong>
-        <p>The current demonstrator includes an illustrative Ethiopian coffee profile. The first field pilot is planned in Kenya, with the stakeholders who make a product record credible.</p>
+        <span>Start with coffee</span>
+        <strong>From the field to the decision.</strong>
+        <p>Our demonstrator opens three everyday products to their origins, production conditions and evidence.</p>
       </aside>
     </div>
   </div>
@@ -58,38 +57,38 @@ def home_body() -> str:
 <div class="wrap">
   <figure class="field-plate">
     <img src="assets/field-plate.svg" alt="Original illustration of terraced fields, trees and a long horizon in an East African coffee landscape." width="1400" height="540" loading="lazy">
-    <figcaption><span>Original illustration. No photograph, farm or supplier is depicted.</span><span>The Field · nxus</span></figcaption>
+    <figcaption><span>Original illustration.</span><span>The Field · nxus</span></figcaption>
   </figure>
 </div>
 
-<section class="section" aria-labelledby="compass-title">
+<section class="section" aria-labelledby="explore-title">
   <div class="wrap">
-    <p class="field-kicker">The Compass</p>
-    <h2 class="section-title" id="compass-title">Four bearings. One connected system.</h2>
-    <p class="section-intro">The Compass is nxus's analytical architecture. It connects the origin of value, the assessment of evidence, the navigation of economic significance and the exchange through which value circulates.</p>
-    <div class="field-route">
-      <div class="field-route__item">
-        <div class="num"><span>01</span><span>South</span></div>
-        <h3>Source</h3>
-        <p>Origins, productive conditions and evidence: land, water, materials, labour and the systems that make production possible.</p>
+    <p class="field-kicker">Explore</p>
+    <h2 class="section-title" id="explore-title">See what sits behind the product.</h2>
+    <p class="section-intro">Start with three everyday products, or follow the conditions and relationships that connect production to the market.</p>
+    <div class="field-three">
+      <div><h3>Product library</h3><p>Illustrative profiles for coffee, cotton and cocoa, with sourced regional evidence, clear gaps and comparison.</p><p><a href="explore.html">Browse products</a></p></div>
+      <div><h3>System explorer</h3><p>Follow a product through land, production, processing, trade, markets and information.</p><p><a href="experience.html">Open the explorer</a></p></div>
+      <div><h3>Coffee record</h3><p>Go deeper into one coffee profile with its conditions, evidence and economic relationships.</p><p><a href="coffee-record.html">Open the record</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="business-title">
+  <div class="wrap">
+    <div class="field-two">
+      <div>
+        <p class="field-kicker">For business</p>
+        <h2 class="section-title" id="business-title">Know what you are sourcing.</h2>
+        <p class="section-intro">nxus gives sourcing, reporting and finance teams a clearer view of the conditions behind a product, so decisions rest on evidence rather than assumption.</p>
+        <p><a class="btn" href="for-business.html">Explore the business proposition</a></p>
       </div>
-      <div class="field-route__item">
-        <div class="num"><span>02</span><span>West</span></div>
-        <h3>Weigh</h3>
-        <p>Interpretation, comparison and uncertainty. Assessment, not monetary valuation.</p>
-      </div>
-      <div class="field-route__item">
-        <div class="num"><span>03</span><span>North</span></div>
-        <h3>Navigate</h3>
-        <p>Economic significance under stated assumptions: constraints, models, scenarios and shadow prices.</p>
-      </div>
-      <div class="field-route__item">
-        <div class="num"><span>04</span><span>East</span></div>
-        <h3>Exchange</h3>
-        <p>Trade, finance, rights, participation and the circulation of value.</p>
+      <div class="field-stack">
+        <div><h3>Supplier and origin context</h3><p>Understand the ecological and productive conditions behind a product line.</p></div>
+        <div><h3>Assessment and reporting</h3><p>Compare like with like and present the basis, method and confidence of the evidence.</p></div>
+        <div><h3>Finance and risk</h3><p>Give lenders and insurers a clearer account of the conditions behind production.</p></div>
       </div>
     </div>
-    <p class="small" style="margin-top:1.5rem"><a href="platform.html">Explore the platform</a> · <a href="experience.html">Open the system explorer</a> · <a href="coffee-record.html">Open the coffee record</a></p>
   </div>
 </section>
 
@@ -97,54 +96,18 @@ def home_body() -> str:
   <div class="wrap">
     <p class="field-kicker">A public-benefit business</p>
     <h2 id="participation-title">The people who create the value should share in it.</h2>
-    <div class="field-two" style="margin-top:2.2rem">
+    <div class="field-two" style="margin-top:2rem">
       <div>
         <p>nxus is designed as a public-benefit business. Its commercial model and public purpose are connected: nxus earns by making the conditions behind products legible, and the people who make that intelligence credible are intended to share in the value it creates.</p>
       </div>
       <div>
         <p>Stakeholder rights are a core component of this model and a distinguishing part of our proposition. They establish a defined basis for participation: who qualifies, what they contribute, what they may receive and how decisions are governed.</p>
-        <p>The framework is in development; no right is currently issued.</p>
-        <div class="field-actions"><a class="btn" href="stakeholder-rights.html">Read the proposition</a></div>
+        <div class="field-actions"><a class="btn" href="stakeholder-rights.html">Explore our model</a></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section" aria-labelledby="business-title">
-  <div class="wrap">
-    <div class="field-two">
-      <div>
-        <p class="field-kicker">For business</p>
-        <h2 class="section-title" id="business-title">Economic intelligence for the decisions that follow the price.</h2>
-        <p class="section-intro">nxus supports sourcing, reporting and finance decisions with structured evidence and transparent assessment. The first commercial engagement is a focused Kenyan coffee pilot.</p>
-        <p><a class="btn" href="for-business.html">Explore the business proposition</a></p>
-      </div>
-      <div class="field-stack">
-        <div><h3>Sourcing and supplier context</h3><p>Establish what can be known about origin, production conditions, resource dependencies and the evidence behind a supplier or product line.</p></div>
-        <div><h3>Assessment and reporting</h3><p>Compare like with like where the basis is shared, with criteria, method and uncertainty visible. Present the record your team can defend.</p></div>
-        <div><h3>Finance and risk</h3><p>Give lenders, insurers and decision-makers a clearer account of the ecological and productive conditions behind production.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section section--tint" aria-labelledby="research-title">
-  <div class="wrap">
-    <div class="field-two">
-      <div>
-        <p class="field-kicker">Research</p>
-        <h2 class="section-title" id="research-title">The questions behind the platform.</h2>
-        <p class="section-intro">nxus combines a commercial product with a public research programme. The work examines how evidence, assessment, valuation and exchange can become more credible, contestable and participatory.</p>
-        <p><a class="btn btn--ghost" href="research.html">Explore the research programme</a></p>
-      </div>
-      <div class="field-stack">
-        <div><h3>Reconsidering Value</h3><p>A public treatise on economic information, assessment, modeling and participation in exchange.</p><p><a href="reconsidering-value.html">Read the treatise</a></p></div>
-        <div><h3>Stakeholder rights</h3><p>A core component of the business model and a distinguishing part of the proposition.</p><p><a href="stakeholder-rights.html">Read the proposition</a></p></div>
-        <div><h3>East Africa as the starting context</h3><p>Kenya first, the EAC next, with AfCFTA as the longer horizon. The first pilot is planned in Kenya.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
 """
 
 
@@ -153,73 +116,69 @@ def platform_body() -> str:
 <header class="page-head">
   <div class="wrap">
     <p class="eyebrow">Platform</p>
-    <h1>Four bearings. One connected system.</h1>
-    <p class="lede">The Compass is the analytical architecture behind nxus. It connects origins and evidence, assessment, economic significance and exchange. The four bearings inform one another; they are not a mandatory sequence.</p>
+    <h1>Know the conditions behind the product.</h1>
+    <p class="lede">nxus connects evidence about origin, production, resources and trade with the decisions a business makes. The Compass is the framework behind that work.</p>
   </div>
 </header>
 
 <section class="section" aria-labelledby="bearings">
   <div class="wrap">
-    <p class="field-kicker" id="bearings">The four bearings</p>
-    <div class="field-two" style="padding:1.5rem 0;border-top:1px solid var(--field-rule)">
-      <div><p class="field-kicker">01 · South</p><h2>Source</h2></div>
-      <div><p>Source establishes the origins and conditions of economic activity: land, water, materials, labour, infrastructure and the evidence that describes them. It asks who contributed, what was contributed, where, and what can be known about it.</p><p class="small"><strong>Central question.</strong> Where does economic activity originate, and what can we know about its foundations?</p></div>
+    <p class="field-kicker" id="bearings">How nxus works</p>
+    <h2 class="section-title">Four connected bearings.</h2>
+    <p class="section-intro">Each bearing answers a different question. Together they connect what makes a product possible to how its value is understood and shared.</p>
+    <div class="field-route">
+      <div class="field-route__item">
+        <div class="num"><span>01</span><span>South</span></div>
+        <h3>Source</h3>
+        <p>See where a product comes from and the conditions behind it.</p>
+      </div>
+      <div class="field-route__item">
+        <div class="num"><span>02</span><span>West</span></div>
+        <h3>Weigh</h3>
+        <p>Compare evidence with criteria, context and uncertainty visible.</p>
+      </div>
+      <div class="field-route__item">
+        <div class="num"><span>03</span><span>North</span></div>
+        <h3>Navigate</h3>
+        <p>Understand how constraints and assumptions shape a decision.</p>
+      </div>
+      <div class="field-route__item">
+        <div class="num"><span>04</span><span>East</span></div>
+        <h3>Exchange</h3>
+        <p>Explore how value, rights and participation flow through a supply chain.</p>
+      </div>
     </div>
-    <div class="field-two" style="padding:1.5rem 0;border-top:1px solid var(--field-rule)">
-      <div><p class="field-kicker">02 · West</p><h2>Weigh</h2></div>
-      <div><p>Weigh interprets the evidence. It establishes criteria, assesses comparability, records uncertainty and shows where an observation cannot support a conclusion. It produces assessment; it is not monetary valuation.</p><p class="small"><strong>Central question.</strong> How should we interpret and assess what we know?</p></div>
-    </div>
-    <div class="field-two" style="padding:1.5rem 0;border-top:1px solid var(--field-rule)">
-      <div><p class="field-kicker">03 · North</p><h2>Navigate</h2></div>
-      <div><p>Navigate examines economic significance under stated assumptions: constraints, models, scenarios and shadow prices. A model is a representation under assumptions; it is not a price or an entitlement.</p><p class="small"><strong>Central question.</strong> How can we navigate the economic significance of the conditions behind products?</p></div>
-    </div>
-    <div class="field-two" style="padding:1.5rem 0;border-top:1px solid var(--field-rule);border-bottom:1px solid var(--field-rule)">
-      <div><p class="field-kicker">04 · East</p><h2>Exchange</h2></div>
-      <div><p>Exchange addresses how value circulates: trade, finance, rights, governance, participation and the distribution of benefits. It is where the stakeholder-right proposition is being designed.</p><p class="small"><strong>Central question.</strong> How does economic value circulate, and how do people participate in its creation and distribution?</p></div>
+    <p class="small" style="margin-top:1.5rem"><a href="experience.html">See the system explorer</a> · <a href="methodology.html">How we treat evidence</a></p>
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="decisions">
+  <div class="wrap">
+    <div class="field-two">
+      <div>
+        <p class="field-kicker">Built for decisions</p>
+        <h2 class="section-title" id="decisions">Useful from the first supplier conversation.</h2>
+        <p class="section-intro">nxus turns scattered evidence about a product into something a commercial team can use with confidence.</p>
+        <p><a class="btn" href="for-business.html">Explore the business proposition</a></p>
+      </div>
+      <div class="field-stack">
+        <div><h3>Supplier and origin context</h3><p>Understand the ecological and productive conditions behind a product line.</p></div>
+        <div><h3>Reporting and claims</h3><p>Show the evidence, its limits and the method behind a statement.</p></div>
+        <div><h3>Finance and risk</h3><p>Give lenders and insurers a clearer account of the conditions behind production.</p></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="section section--tint" aria-labelledby="working">
+<section class="section" aria-labelledby="evidence">
   <div class="wrap">
-    <p class="field-kicker">Working architecture</p>
-    <h2 class="section-title" id="working">The bearings are connected, not a ladder.</h2>
-    <div class="field-two" style="margin-top:1.5rem">
-      <div>
-        <p>Evidence changes assessment. Assessment changes the questions put to a model. Exchange generates new records, obligations and points of contestation that return to Source. The architecture is iterative, and the relationships between the bearings remain part of the research.</p>
-      </div>
-      <div>
-        <ul class="clean-list">
-          <li><strong>Source</strong> supplies the record of conditions and contributions.</li>
-          <li><strong>Weigh</strong> assesses what the record can support.</li>
-          <li><strong>Navigate</strong> explores economic significance under assumptions.</li>
-          <li><strong>Exchange</strong> concerns circulation, rights and participation.</li>
-        </ul>
-      </div>
+    <p class="field-kicker">See it working</p>
+    <h2 class="section-title" id="evidence">Start with the evidence.</h2>
+    <div class="field-three">
+      <div><h3>Product library</h3><p>Illustrative profiles for coffee, cotton and cocoa with sourced regional evidence and comparison.</p><p><a href="explore.html">Browse products</a></p></div>
+      <div><h3>System explorer</h3><p>Follow a product through six stages of its production and exchange system.</p><p><a href="experience.html">Open the explorer</a></p></div>
+      <div><h3>Coffee record</h3><p>Go deeper into one coffee profile, its conditions and its economic relationships.</p><p><a href="coffee-record.html">Open the record</a></p></div>
     </div>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="status">
-  <div class="wrap">
-    <p class="field-kicker">Current position</p>
-    <h2 class="section-title" id="status">What exists, and what is being built.</h2>
-    <div class="field-table-wrap">
-      <table class="field-table">
-        <caption class="visually-hidden">Current capability and development status</caption>
-        <thead><tr><th scope="col">Capability</th><th scope="col">Status</th><th scope="col">Position</th></tr></thead>
-        <tbody>
-          <tr><td>Evidence and comparison</td><td>Current demonstrator</td><td>Three illustrative product profiles with sourced national indicators, explicit gaps and comparability rules.</td></tr>
-          <tr><td>Economic system explorer</td><td>Working prototype</td><td>An interactive map of six stages for coffee, cotton and cocoa, with illustrative profiles and evidence limits.</td></tr>
-          <tr><td>Interactive coffee record</td><td>Working prototype</td><td>A stage and condition map, an evidence inspector, an illustrative teaching model and a participant view.</td></tr>
-          <tr><td>Assessment</td><td>In development</td><td>Assessment questions and evidence limits are being designed; no score is published.</td></tr>
-          <tr><td>Product-level valuation</td><td>Research</td><td>The synthetic value simulator is separate; no product has been valued.</td></tr>
-          <tr><td>Stakeholder rights</td><td>Research and development</td><td>The framework is being designed; no right is currently issued.</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="small" style="margin-top:1rem">The first field pilot is planned in Kenya. The current product profiles are illustrative and do not represent an operating customer, supplier or partnership.</p>
-    <p><a class="btn" href="explore.html">Explore the evidence</a> <a class="btn btn--ghost" href="experience.html">Open the system explorer</a> <a class="btn btn--ghost" href="coffee-record.html">Open the coffee record</a> <a class="btn btn--ghost" href="research.html">Research</a></p>
   </div>
 </section>
 """
@@ -230,8 +189,8 @@ def business_body() -> str:
 <header class="page-head">
   <div class="wrap">
     <p class="eyebrow">For business</p>
-    <h1>Economic intelligence for the decisions that follow the price.</h1>
-    <p class="lede">nxus provides structured evidence and transparent assessment for sourcing, reporting and finance decisions. The first commercial engagement is a focused Kenyan coffee pilot.</p>
+    <h1>See what sits behind your product.</h1>
+    <p class="lede">nxus gives sourcing, reporting and finance teams structured evidence about origin, production conditions and risk, beginning with coffee.</p>
   </div>
 </header>
 
@@ -241,13 +200,38 @@ def business_body() -> str:
     <h2 class="section-title">Understand the conditions behind what you source, finance or describe.</h2>
     <div class="field-three" style="margin-top:1.6rem">
       <div><h3>Sourcing and supplier context</h3><p>Establish what can be known about origin, production conditions, resource dependencies and the evidence behind a product line or supplier.</p></div>
-      <div><h3>Assessment and reporting</h3><p>Compare products and suppliers only where the basis is shared. Criteria, evidence status, method and uncertainty remain visible.</p></div>
+      <div><h3>Assessment and reporting</h3><p>Compare products and suppliers where the basis is shared. Criteria, evidence status, method and uncertainty remain visible.</p></div>
       <div><h3>Finance and risk</h3><p>Give lenders, insurers and commercial teams a clearer account of the ecological and productive conditions behind production.</p></div>
     </div>
   </div>
 </section>
 
-<section class="section section--tint" aria-labelledby="proposition">
+<section class="section section--tint" aria-labelledby="pilot">
+  <div class="wrap">
+    <p class="field-kicker" id="pilot">First engagement</p>
+    <h2 class="section-title">A focused 90-day Kenyan coffee pilot.</h2>
+    <div class="field-two" style="margin-top:1.4rem">
+      <div>
+        <p>Our proposed pilot works with one Kenyan coffee cooperative or exporter, one product line and one commercial decision, alongside a Kenyan buyer or lender.</p>
+        <p>Where an EU-bound buyer requires it, the scope includes the relevant due-diligence fields: plot or plot-group geolocation, land-use change against the 31 December 2020 cut-off, legality and chain of custody.</p>
+        <p>We are now selecting the first Kenyan coffee partner for this engagement.</p>
+      </div>
+      <div>
+        <h3>What you hold on day 90</h3>
+        <ul class="tick-list">
+          <li>A scoped evidence record for one product line and region, with source, status and gaps.</li>
+          <li>A production-context assessment where the data supports it.</li>
+          <li>A product dossier and prototype evidence page.</li>
+          <li>A clear statement of evidence scope and any outstanding gaps.</li>
+          <li>A route to challenge the record through the published contestability process.</li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:1.4rem"><a class="btn" href="contact.html">Discuss a pilot</a></p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="proposition">
   <div class="wrap">
     <div class="field-two">
       <div>
@@ -256,44 +240,11 @@ def business_body() -> str:
       </div>
       <div>
         <p>nxus is being designed as a public-benefit business. Its commercial model and public purpose are connected: nxus earns by making the conditions behind products legible, and the people who make that intelligence credible are intended to share in the value it creates.</p>
-        <p>Stakeholder rights are a core component of this model and a distinguishing part of our offer. They give producers, supply-chain participants, customers and research contributors a defined basis for participation rather than leaving their contribution to discretionary arrangements.</p>
-        <p><a class="btn btn--ghost" href="stakeholder-rights.html">Read the stakeholder-rights proposition</a></p>
+        <p>Stakeholder rights are a core component of this model and a distinguishing part of our offer. They give producers, supply-chain participants, customers and research contributors a defined basis for participation.</p>
+        <p><a class="btn btn--ghost" href="stakeholder-rights.html">Read our model</a></p>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="pilot">
-  <div class="wrap">
-    <p class="field-kicker" id="pilot">First engagement</p>
-    <h2 class="section-title">A focused 90-day Kenyan coffee pilot.</h2>
-    <div class="field-two" style="margin-top:1.4rem">
-      <div>
-        <p>The first pilot is being designed around one Kenyan coffee cooperative or exporter, one product line and one commercial decision, with a Kenyan buyer or lender. The evidence scope starts with what the producer and the counterparty need to decide.</p>
-        <p>Where an EU-bound buyer requires it, the pilot includes the relevant due-diligence fields: plot or plot-group geolocation, land-use change against the 31 December 2020 cut-off, legality and chain of custody. Those fields are added only for the relevant transaction; they are not the default framework for every pilot.</p>
-      </div>
-      <div>
-        <h3>What you hold on day 90</h3>
-        <ul class="tick-list">
-          <li>A scoped evidence record for one product line and region, with source, status and gaps.</li>
-          <li>A production-context assessment where the data supports it.</li>
-          <li>A product dossier and prototype evidence page.</li>
-          <li>A written statement of what has not been verified and does not constitute certification.</li>
-          <li>A route to challenge the record through the published contestability process.</li>
-        </ul>
-      </div>
-    </div>
-    <div class="field-callout"><strong>Current position.</strong> The pilot is not yet underway. nxus is seeking a Kenyan coffee cooperative or exporter, a Kenyan buyer or lender, and cooperatives for consultation on the stakeholder-right framework. No customers, pilots or partnerships are claimed.</div>
-    <p><a class="btn" href="contact.html">Discuss a pilot</a></p>
-  </div>
-</section>
-
-<section class="section section--tint" aria-labelledby="boundaries">
-  <div class="wrap narrow">
-    <p class="field-kicker" id="boundaries">Boundaries</p>
-    <h2 class="section-title">Evidence infrastructure, not a certification body.</h2>
-    <p>nxus structures evidence and assessment. It does not perform audits, issue legal opinions, certify products or replace a buyer's due diligence. Independent assurance and legal review are separate functions and would be secured with appropriate partners before any such claim is made.</p>
-    <p class="small">The current demonstrator covers evidence and comparison. Product-level measurement, assessment scoring, valuation and stakeholder rights are in development or proposed unless stated otherwise.</p>
+    <p class="field-page-note" style="margin-top:2rem">nxus provides evidence and assessment, not certification or legal due diligence. Proposed pilot scope is subject to agreed project terms.</p>
   </div>
 </section>
 """
@@ -307,65 +258,44 @@ def stakeholder_rights_body() -> str:
     return """
 <header class="page-head">
   <div class="wrap">
-    <p class="eyebrow">Research · Exchange · Core component of the business</p>
+    <p class="eyebrow">A public-benefit business</p>
     <h1>The people who create the value should share in it.</h1>
-    <p class="lede">nxus is designing a stakeholder right as a core part of its business model: a defined basis through which qualifying contributors can participate in the value created by the platform.</p>
+    <p class="lede">Stakeholder rights are a core part of our model: a defined basis for the people who contribute to an economic record to participate in the value their contribution helps create.</p>
   </div>
 </header>
 
 <section class="section">
   <div class="wrap narrow field-article">
-    <p class="field-callout"><strong>Status.</strong> The framework is in development. No right is currently issued or offered.</p>
-
-    <h2>A public-benefit business with a commercial model built on participation.</h2>
+    <h2>A commercial model built on participation.</h2>
     <p>nxus is designed as a public-benefit business. Its commercial model and public purpose are connected: nxus earns by making the conditions behind products legible, and the people who make that intelligence credible are intended to share in the value it creates.</p>
-    <p>Stakeholder rights are a core component of this model and a distinguishing part of our proposition. They establish a defined basis for participation: who qualifies, what they contribute, what they may receive and how decisions are governed. This is not a peripheral commitment or a loyalty scheme. It is how nxus intends to build an economic intelligence business whose value grows with the stakeholders who make its evidence credible.</p>
+    <p>Stakeholder rights are how we intend to make that participation real. They define who qualifies, what they contribute, what they may receive and how decisions are governed.</p>
 
-    <h2>Why this is core to the business</h2>
-    <div class="field-stack">
+    <h2>Why rights are central.</h2>
+    <div class="field-three">
       <div><h3>Better evidence</h3><p>The people closest to production hold knowledge that public data cannot supply. A defined right gives contributors a reason to provide, correct and defend the record.</p></div>
-      <div><h3>Trust and participation</h3><p>Buyers, lenders and institutions need to know how a record was made and who stands behind it. Participation makes the intelligence more credible and more durable.</p></div>
-      <div><h3>A distinctive commercial position</h3><p>nxus is not designed as another data vendor. Its proposition is an economic intelligence business in which the people who create the value have a defined role in it.</p></div>
-      <div><h3>Public benefit</h3><p>Better information improves decisions across the supply chain. A defined right gives the people who contribute a clearer route to participate in the value created through East African production.</p></div>
+      <div><h3>Trust</h3><p>Buyers, lenders and institutions need to know how a record was made and who stands behind it. Participation makes the intelligence more credible and more durable.</p></div>
+      <div><h3>Shared value</h3><p>nxus is not designed as another data vendor. It is an economic intelligence business in which the people who create the value have a defined role in it.</p></div>
     </div>
 
-    <h2>What the right could include</h2>
-    <p>The research separates four dimensions. They need not be combined into a single right, and the precise form is still being designed.</p>
-    <ul>
-      <li><strong>Recognition</strong> of qualifying contribution, with a defined consequence rather than a symbolic badge.</li>
-      <li><strong>Access</strong> to specified services, intelligence or capabilities.</li>
-      <li><strong>Governance voice</strong> in decisions concerning the operation or evolution of the framework.</li>
-      <li><strong>Participation in value</strong> through a defined mechanism, where the legal and economic analysis supports one.</li>
-    </ul>
+    <h2>Designed with integrity.</h2>
+    <p>The framework will be transparent in eligibility and terms, auditable in its records and open to challenge. Participation must not distort the evidence or assessment that nxus publishes. Any right would be owed by nxus itself, not by a producer, buyer or other participant.</p>
+    <p class="field-page-note">The framework is in development; no right is currently issued.</p>
+  </div>
+</section>
 
-    <h2>Governance and integrity</h2>
-    <p>The framework is intended to be transparent in eligibility and terms, auditable in its records and open to challenge. Participation must not distort the evidence, assessment or valuation that nxus publishes. The right is also being designed to avoid reproducing existing inequalities through its own eligibility or allocation rules.</p>
-    <p>Any right would be owed by nxus itself. It would not automatically confer equity, ownership of a product, a claim on another business's assets or a guaranteed return. The legal and economic character is being developed with counsel and relevant advisers.</p>
-
-    <details class="field-details">
-      <summary>Design framework: stakeholder classes and rights</summary>
-      <p class="small">This is research material, not an offer or a legal classification. No class has an automatic entitlement.</p>
-      <div class="field-table-wrap">
-        <table class="field-table">
-          <caption class="visually-hidden">Preliminary stakeholder classes</caption>
-          <thead><tr><th scope="col">Class</th><th scope="col">Contribution</th><th scope="col">Status</th></tr></thead>
-          <tbody>
-            <tr><td>Producers and primary contributors</td><td>Land, labour, materials, production knowledge and potentially consented data.</td><td>Research; eligibility and evidence standards under design.</td></tr>
-            <tr><td>Supply-chain participants</td><td>Processing, logistics, aggregation, infrastructure and trade access.</td><td>Research; scope and auditability under design.</td></tr>
-            <tr><td>Commercial customers</td><td>Purchase or use of nxus services, decision data and feedback.</td><td>Research; relationship between payment and rights under design.</td></tr>
-            <tr><td>Consumers and end users</td><td>Purchasing activity, feedback and engagement with product information.</td><td>Research; scope remains open.</td></tr>
-            <tr><td>Research and institutional participants</td><td>Knowledge, infrastructure, data, review or other contributions.</td><td>Research; contribution agreements and conflict disclosure required.</td></tr>
-          </tbody>
-        </table>
+<section class="field-participation" aria-labelledby="work-with-us">
+  <div class="wrap">
+    <p class="field-kicker">Work with nxus</p>
+    <h2 id="work-with-us">Build the model with us.</h2>
+    <div class="field-two" style="margin-top:1.8rem">
+      <div>
+        <p>We are talking with producers, cooperatives, buyers and institutions about how participation should work in practice.</p>
+        <div class="field-actions"><a class="btn" href="contact.html">Start a conversation</a></div>
       </div>
-      <p class="small"></p>
-    </details>
-
-    <h2>Current position</h2>
-    <p>The framework is at the research and development stage. Its economic foundation, legal character, eligibility rules, governance and technical representation are unresolved. The legal and economic analysis will be completed before any operational version is offered. No token, currency, payment rail or guaranteed benefit is proposed.</p>
-
-    <h2>Contestability</h2>
-    <p>nxus is committed to a published route through which any evidence record or assessment can be challenged. The route will be available before any assessment is published. It is part of the same commitment to participation: the people who contribute to a record should be able to question how it is used.</p>
+      <div>
+        <p>For the wider argument behind the framework, read the <a href="reconsidering-value.html">public treatise</a> or our <a href="research.html">research programme</a>.</p>
+      </div>
+    </div>
   </div>
 </section>
 """
@@ -375,10 +305,10 @@ def research_body() -> str:
     return """
 <header class="page-head">
   <div class="wrap">
-    <p class="eyebrow">Research programme · In development</p>
+    <p class="eyebrow">Research</p>
     <h1>From economic information to <em>participation in exchange.</em></h1>
-    <p class="lede">nxus is developing a research framework to examine how information about production and ecological conditions can become credible assessments, inform economic decisions and support more meaningful participation in the value created through exchange.</p>
-    <div class="field-meta"><span>Research direction</span><span>Not an operational product</span><span>East African starting point</span></div>
+    <p class="lede">The research programme examines how evidence about production and ecological conditions can become credible assessments, inform economic decisions and support more meaningful participation in the value created through exchange.</p>
+    <div class="field-meta"><span>Research programme</span><span>Public treatise</span><span>East African starting point</span></div>
   </div>
 </header>
 
@@ -455,9 +385,14 @@ def research_body() -> str:
           <p>The methodology records the source, scope, period, method and limitations of every observation. The distinction between established practice, documented evidence and nxus propositions is maintained.</p>
           <p><a href="methodology.html">Read the methodology</a></p>
         </div>
+        <div>
+          <p class="field-kicker">Economic modelling</p>
+          <h3>Navigate</h3>
+          <p>Research on how resource constraints and assumptions shape economic significance.</p>
+          <p><a href="valuation.html">Read the modelling research</a></p>
+        </div>
       </div>
     </div>
-    <p class="field-page-note" style="margin-top:2rem">The research programme is part of a venture in development. It does not represent an operating product, a legal conclusion or a guarantee of any outcome.</p>
   </div>
 </section>
 
@@ -473,12 +408,181 @@ def research_body() -> str:
       <div>
         <p class="field-note" style="color:var(--field-band-ink);opacity:.72">Longer-term question</p>
         <h3 style="color:var(--field-band-ink);font-family:var(--font-display);font-size:1.7rem;font-weight:400;margin:.3rem 0 .6rem">Stakeholder rights</h3>
-        <p>nxus is exploring whether participation in an economic intelligence infrastructure could create defined rights owed by the infrastructure provider itself. No right, token, financial product or holder obligation is currently issued. The legal and economic mechanics remain unresolved.</p>
+        <p>nxus is exploring whether participation in an economic intelligence infrastructure could create defined rights owed by the infrastructure provider itself.</p>
         <div class="field-actions"><a class="btn" href="stakeholder-rights.html">Read the proposition</a></div>
       </div>
     </div>
   </div>
 </section>
+"""
+
+
+def about_body() -> str:
+    return """
+<header class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">About</p>
+    <h1>Economic intelligence for the conditions behind products.</h1>
+    <p class="lede">nxus is a Nairobi-based venture building open economic intelligence infrastructure for East African production systems.</p>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap narrow">
+    <p class="field-kicker">Why nxus exists</p>
+    <h2 class="section-title">A price records an exchange. It does not describe everything production depends on.</h2>
+    <p>Soil, water, labour, knowledge, infrastructure and place shape what a product can become. Those conditions are rarely visible in the transaction, and the value created along a supply chain is not always shared with the people who create it.</p>
+    <p>nxus is building the infrastructure to make those conditions legible: evidence, transparent assessment, economic context and a model for participation.</p>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="wrap">
+    <p class="field-kicker">What we build</p>
+    <h2 class="section-title">Evidence, assessment and participation.</h2>
+    <div class="field-three">
+      <div><h3>Evidence</h3><p>Structured information about origin, resources, production conditions and the people behind a product.</p></div>
+      <div><h3>Assessment</h3><p>Clear criteria and comparison, with method, context and uncertainty visible.</p></div>
+      <div><h3>Participation</h3><p>A public-benefit model in which the people who create value have a defined role in it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap narrow">
+    <p class="field-kicker">Rooted in East Africa</p>
+    <h2 class="section-title">A Kenyan venture, built for the region's institutions and realities.</h2>
+    <p>nxus begins with Kenyan coffee and the institutions around it: cooperatives and county cooperative unions, the Coffee Board of Kenya and the Agriculture and Food Authority, county governments, the Nairobi Coffee Exchange and the Coffee Research Institute.</p>
+    <p>From Kenya, the work can extend into the East African Community and, over the longer term, the African Continental Free Trade Area. The design starts with the region's legal, data and institutional context.</p>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="wrap narrow">
+    <p class="field-kicker">Founder</p>
+    <h2 class="section-title">Ryan Kiruthu</h2>
+    <p>Ryan Kiruthu is a Kenyan lawyer and builder based in Nairobi. He holds an LLB (First Class) from the University of Essex, studied public international law at Stockholm University, and is Project Lead of ATLAS, a continental symposium on AI governance and agentic law. He previously worked with UNCTAD in Geneva on trade logistics.</p>
+    <p><a href="mailto:mrkiruthu@gmail.com">mrkiruthu@gmail.com</a> · <a href="https://www.linkedin.com/in/ryan-kiruthu/" rel="noopener noreferrer">LinkedIn</a> · Nairobi, Kenya</p>
+    <p class="field-actions"><a class="btn" href="for-business.html">Explore the business proposition</a> <a class="btn btn--ghost" href="contact.html">Start a conversation</a></p>
+  </div>
+</section>
+"""
+
+
+def methodology_body() -> str:
+    return """
+<header class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Methodology</p>
+    <h1>How we treat evidence.</h1>
+    <p class="lede">Every observation is presented with its source, scope, date and limits. We distinguish what is measured from what is reported, modelled or missing.</p>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <p class="field-kicker">Evidence labels</p>
+    <h2 class="section-title">What a label means.</h2>
+    <div class="field-four">
+      <div><p class="field-kicker">Verified source</p><h3>Documented evidence</h3><p>Traceable to a dataset or source with its method, date, scope and limitations recorded.</p></div>
+      <div><p class="field-kicker">Reported claim</p><h3>Supplied by a participant</h3><p>A claim from a producer, supplier or brand that has not been independently checked here.</p></div>
+      <div><p class="field-kicker">Illustrative</p><h3>A designed example</h3><p>A fictional product or scenario used to demonstrate how the evidence model works.</p></div>
+      <div><p class="field-kicker">Not known</p><h3>An explicit gap</h3><p>No reviewed observation is available. Missing information is not treated as good or poor performance.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="wrap">
+    <div class="field-two">
+      <div>
+        <p class="field-kicker">Comparison</p>
+        <h2 class="section-title">Comparable means comparable.</h2>
+      </div>
+      <div>
+        <p>Indicators are compared only when the indicator, unit, source, geographic scope and reporting period match. Where they do not, the comparison explains the difference.</p>
+        <p>Evidence status describes the source, not a product's environmental or commercial performance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="field-two">
+      <div>
+        <p class="field-kicker">What the demonstrator uses</p>
+        <h2 class="section-title">Regional context, clearly framed.</h2>
+      </div>
+      <div>
+        <p>The current demonstrator uses public regional indicators for three illustrative products. They describe the conditions in a country or region; they are not measurements of a particular farm or product.</p>
+        <p>The next phase extends the method to product-level evidence with partners and scoped consent.</p>
+        <p><a href="https://github.com/KiruthuR/nxus/blob/main/docs/evidence-model.md" rel="noopener noreferrer">Evidence model</a> · <a href="https://github.com/KiruthuR/nxus/blob/main/docs/data-governance.md" rel="noopener noreferrer">Data governance</a> · <a href="https://github.com/KiruthuR/nxus/blob/main/docs/limitations.md" rel="noopener noreferrer">Limitations</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="wrap narrow">
+    <p class="field-kicker">Data protection</p>
+    <h2 class="section-title">Scoped consent and national law.</h2>
+    <p>Personal data is handled under applicable national law, beginning with Kenya's Data Protection Act 2019 and ODPC guidance. Participation is based on scoped consent, and data is held for the purpose for which it was provided.</p>
+    <p>Any right described in our stakeholder-rights framework would be owed by nxus itself and would be subject to the legal and economic analysis described on that page.</p>
+  </div>
+</section>
+"""
+
+
+def valuation_body() -> str:
+    return """
+<header class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">Research · Navigate</p>
+    <h1>What a constraint can tell us.</h1>
+    <p class="lede">Economic models can show how a limit on land, water or energy changes the value of one more unit of a resource. This is a research strand of nxus's Navigate bearing.</p>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <p class="field-kicker">Four concepts</p>
+    <h2 class="section-title">Keep the questions distinct.</h2>
+    <div class="field-four">
+      <div><p class="field-kicker">Price</p><h3>What an exchange agrees</h3><p>The amount agreed in a transaction, shaped by its market conditions.</p></div>
+      <div><p class="field-kicker">Productive capacity</p><h3>What makes production possible</h3><p>The people, assets, skills, infrastructure and ecological conditions behind output.</p></div>
+      <div><p class="field-kicker">Environmental cost</p><h3>What a method estimates</h3><p>An estimate of environmental effects under a defined method and boundary.</p></div>
+      <div><p class="field-kicker">Shadow price</p><h3>What a constraint implies</h3><p>A modelled marginal value associated with a limit in a defined model.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="wrap">
+    <p class="field-kicker">Explore the model</p>
+    <h2 class="section-title">See how a resource limit changes a decision.</h2>
+    <p>The public simulator shows a synthetic cotton scenario with two activities, resource constraints and allocation rules. It demonstrates the method; it is a research model.</p>
+    <p><a class="btn" href="app/">Open the research simulator</a> <a class="btn btn--ghost" href="https://github.com/KiruthuR/nxus/blob/main/docs/02-model.md" rel="noopener noreferrer">Read the model documentation</a></p>
+    <p class="small">Research model. Outputs are illustrative and do not set a price.</p>
+  </div>
+</section>
+"""
+
+
+def legacy_redirect(title: str, target: str) -> str:
+    return f"""<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <title>{title} — nxus</title>
+  <meta name="robots" content="noindex">
+  <meta http-equiv="refresh" content="0; url={target}">
+  <link rel="canonical" href="{target}">
+</head>
+<body>
+  <p>This page has moved to <a href="{target}">{title}</a>.</p>
+</body>
+</html>
 """
 
 
@@ -505,13 +609,22 @@ def main() -> int:
         "platform.html": ("Platform — nxus", "The nxus Compass: Source, Weigh, Navigate and Exchange as a connected analytical architecture for economic intelligence.", "platform", platform_body()),
         "for-business.html": ("For business — nxus", "Structured evidence and transparent assessment for sourcing, reporting and finance decisions, beginning with a focused Kenyan coffee pilot.", "business", business_body()),
         "stakeholder-rights.html": ("Stakeholder rights — nxus", "nxus is designing a stakeholder right as a core component of its business model and public-benefit proposition.", "rights", stakeholder_rights_body()),
-        "research.html": ("Research framework — nxus", "The research programme behind nxus: questions, themes, stakeholder rights, East Africa context, the public treatise and methodology.", "research", research_body()),
+        "research.html": ("Research — nxus", "The research programme behind nxus: questions, themes, stakeholder rights, East Africa context, the public treatise and methodology.", "research", research_body()),
+        "about.html": ("About — nxus", "nxus is a Nairobi-based venture building open economic intelligence infrastructure for East African production systems.", "about", about_body()),
+        "methodology.html": ("Methodology — nxus", "How nxus treats evidence: labels, comparability, provenance and data protection.", "methodology", methodology_body()),
+        "valuation.html": ("Navigate research — nxus", "Economic modelling research on constraints, productive capacity and value.", "", valuation_body()),
     }
     for name, (title, description, active, body) in pages.items():
         (WEB / name).write_text(page(title, description, active, body), encoding="utf-8")
         print("wrote web/" + name)
     (WEB / "governance.html").write_text(governance_redirect(), encoding="utf-8")
     print("wrote web/governance.html (redirect)")
+    for name, target, title in [
+        ("deck.html", "about.html", "About nxus"),
+        ("passport-coffee.html", "explore.html", "Explore products"),
+    ]:
+        (WEB / name).write_text(legacy_redirect(title, target), encoding="utf-8")
+        print(f"wrote web/{name} (redirect to {target})")
     return 0
 
 

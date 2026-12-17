@@ -1002,7 +1002,7 @@ def build_contact() -> str:
       <div class="grid-2">
         <div class="panel">
           <h3>Commercial pilots</h3>
-          <p>Kenyan and East African exporters, processors, cooperatives, buyers, lenders and insurers. Tell us the product line, the region and the decision you need to make. EU-bound buyers are one segment; we do not assume EU law.</p>
+          <p>Kenyan and East African exporters, processors, cooperatives, buyers, lenders and insurers. Tell us the product line, the region and the decision you need to make.</p>
           <p><a href="mailto:mrkiruthu@gmail.com?subject=nxus%20pilot%20enquiry">Email a pilot enquiry</a></p>
         </div>
         <div class="panel">
@@ -1022,7 +1022,7 @@ def build_contact() -> str:
         </div>
         <div class="panel">
           <h3>General</h3>
-          <p>Questions about the project, the methodology or the valuation prototype. We reply from Nairobi (UTC+3), usually within a few working days.</p>
+          <p>Questions about nxus, the platform or a pilot. We reply from Nairobi (UTC+3), usually within a few working days.</p>
           <p><a href="mailto:mrkiruthu@gmail.com">mrkiruthu@gmail.com</a> · <a href="https://www.linkedin.com/in/ryan-kiruthu/" rel="noopener noreferrer">LinkedIn</a></p>
         </div>
       </div>
@@ -1367,14 +1367,12 @@ def main() -> int:
     builders = {
         "index.html": build_index,
         "platform.html": build_platform,
-        "passport-coffee.html": build_passport,
         "for-business.html": build_business,
         "methodology.html": build_methodology,
         "about.html": build_about,
         "valuation.html": build_valuation,
         "contact.html": build_contact,
         "governance.html": build_governance,
-        "deck.html": build_deck,
     }
     for name, fn in builders.items():
         (WEB / name).write_text(fn(), encoding="utf-8")

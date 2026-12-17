@@ -282,32 +282,24 @@ def render_explore(products, regions, observations, relationships) -> str:
     legend = " ".join(badge(s) for s in ["verified", "reported", "illustrative", "unknown"])
     body = f"""  <header class="page-head">
     <div class="wrap">
-      <p class="eyebrow">nxus · Explore</p>
-      <h1>Three everyday goods, read through the same lens.</h1>
-      <p class="lede">Each profile below is a fictional brand and product placed in a real producing region. The resource observations beside them are published indicators where we could source and cite them. Where we could not, the page says so. The first real pilot is planned in Kenya with a coffee cooperative or exporter; these profiles remain a general demonstrator and include an Ethiopian coffee example.</p>
+      <p class="eyebrow">Explore</p>
+      <h1>See what sits behind the products you use.</h1>
+      <p class="lede">Three illustrative products — coffee, cotton and cocoa — reveal the conditions, resources and relationships behind what we buy. Start with the evidence, or open a product system to explore it.</p>
+      <p><a class="btn" href="experience.html">Open the system explorer</a> <a class="btn btn--ghost" href="coffee-record.html">Open the coffee record</a></p>
     </div>
   </header>
   <section class="section">
     <div class="wrap">
       <div class="explore-note">
-        <p><strong>How to read the cards.</strong> Every profile shows what is known and what is not. A missing observation is shown as missing; it is never counted as good or bad. {legend}</p>
-        <p class="small">Evidence labels describe the source, not the product's environmental performance. Illustrative = fictional product profile; Verified source = documented dataset reviewed by us; Reported = supplied by the producer; Not known = no observation included.</p>
+        <p><strong>Evidence labels.</strong> {legend}</p>
       </div>
       <div class="grid-3">
 {chr(10).join(cards)}
       </div>
     </div>
   </section>
-  <section class="section section--tint">
-    <div class="wrap narrow">
-      <h2 class="section-title">Why these three?</h2>
-      <p>Coffee, cotton and cocoa are different kinds of goods — a drink, a garment and a food — that all depend on land, water and soil. Showing one method across them is the point: nxus is a general way to read the resource conditions behind a product, not a coffee-only idea.</p>
-      <p class="small">The same five fields — product, region, resource dimension, observation, source — can hold any product that depends on land and water. The first three are illustrative examples chosen to show different evidence situations: a complete profile, one with a clear gap, and one with a producer claim beside sourced data.</p>
-      <p><a class="btn btn--ghost btn--small" href="methodology.html">Read the methodology</a></p>
-    </div>
-  </section>
 """
-    return head("Explore the demonstrator — nxus", "Three illustrative everyday products — coffee, cotton and cocoa — with sourced regional resource observations and explicit gaps.", "explore") + body + foot()
+    return head("Explore products — nxus", "Three illustrative everyday products — coffee, cotton and cocoa — with sourced regional resource observations and explicit gaps.", "explore") + body + foot()
 
 
 def source_cell(s: dict | None) -> str:

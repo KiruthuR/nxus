@@ -6,7 +6,7 @@ nxus is a Nairobi-based public-benefit business building economic intelligence i
 
 **Canonical source:** this GitHub repository, branch `main`. The authoritative-sources register is [AUTHORITATIVE-SOURCES.md](AUTHORITATIVE-SOURCES.md). Preview branches are not canonical until merged.
 
-**Stage:** early-stage Kenyan venture with a working demonstrator. The current demonstrator covers evidence and comparison for three illustrative product profiles using sourced public indicators. The economic system explorer and the coffee record are working prototypes. Assessment, product-level valuation and the stakeholder-right framework are in development or proposed. No customers, pilots, cooperatives or partners yet; no Kenyan legal entity, data-controller registration or data-protection impact assessment. See [docs/east-africa-context.md](docs/east-africa-context.md) and [docs/decisions.md](docs/decisions.md).
+**Stage:** early-stage Kenyan venture with a working demonstrator. The public site presents the client proposition, three illustrative product profiles, an economic system explorer and a coffee record. The first commercial engagement is a Kenyan coffee pilot in preparation. The full maturity and risk record is in [docs/limitations.md](docs/limitations.md), [docs/decisions.md](docs/decisions.md) and [docs/east-africa-context.md](docs/east-africa-context.md).
 
 **Live demonstrator:** https://nxus-pi.vercel.app · **Repository:** https://github.com/KiruthuR/nxus
 
@@ -51,16 +51,15 @@ The public demonstrator at `/explore` contains:
 - **Comparison** at `/compare`: numeric indicators are placed side by side only where indicator, unit, observation type, source, scope and reporting year match; refusals are explained.
 - **Economic system explorer** at `/experience`: a six-stage, interactive map of coffee, cotton and cocoa, preserved from the merged upstream product-system explorer and restyled into the Field/Instrument system. Its profiles are illustrative and its evidence limits are explicit.
 - **Interactive coffee record** at `/coffee-record`: stage and condition dependencies, evidence inspection, assessment questions, a clearly labelled teaching model and a participant view.
-- **Local research capture:** feedback and session events remain in the browser; nothing is sent to a server automatically.
 - **A synthetic shadow-price simulator** at `/app/` and an open linear value model in `engine/`, `models/` and `docs/02-model.md`.
 - **Research:** the [research framework](web/research.html), [Reconsidering Value](web/reconsidering-value.html) (Draft 1, 2,876 words) and the [stakeholder-rights proposition](web/stakeholder-rights.html).
 - **Contestability:** the route to challenge a published evidence record or assessment is live and is being carried into the new model.
 
-**Not in the demonstrator:** product-level measurements, supplier data, independent verification, assessment scores, product valuation, QR-linked live identity, an offered right, users, customers or pilots. See the status table on [the platform page](web/platform.html).
+The full capability, evidence and maturity record is in the methodology, the public research pages and the project documentation.
 
 ## Design and identity
 
-The site uses **The Field** as its base identity: warm paper, editorial serif typography, original illustration plates, field notes and measurement marks. **The Instrument** is the dark mode, with basalt and bone surfaces, a restrained instrument palette and the same information architecture. The compass appears as the logo and as a purpose-specific navigation device; it is not used decoratively throughout. The interface uses local open-licence typefaces (Newsreader, Archivo and IBM Plex Mono) and has no external font, CDN or tracker requests. No paid photography is used.
+The site uses **The Field** as its base identity: warm paper, editorial serif typography, original illustration plates, field notes and measurement marks. **The Instrument** is the dark mode, with basalt and bone surfaces, a restrained instrument palette and the same information architecture. The compass appears as the logo and wallpaper motif and is explained through the Platform page; it is not used decoratively throughout. The interface uses local open-licence typefaces (Newsreader, Archivo and IBM Plex Mono) and has no external font, CDN or tracker requests. No paid photography is used.
 
 ## Business model and first go-to-market
 
@@ -75,13 +74,13 @@ nxus/
 ├── AUTHORITATIVE-SOURCES.md   canonical source and conflict register
 ├── README.md · LICENSE · CONTRIBUTING.md · vercel.json
 ├── web/                       static site, no runtime build step
-│   ├── index.html             Field home: proposition, Compass, stakeholder rights, business, research
-│   ├── platform.html          the Compass architecture and current position
+│   ├── index.html             client-facing home: proposition, demonstrations, business, rights
+│   ├── platform.html          what nxus does, four bearings and practical decisions
 │   ├── explore.html           demonstrator catalogue (generated)
 │   ├── product-*.html         three evidence profiles (generated)
 │   ├── experience.html        economic system explorer (Field-styled; preserved from PR #1)
 │   ├── coffee-record.html     interactive coffee record
-│   ├── compare.html           evidence comparison and feedback
+│   ├── compare.html           evidence comparison
 │   ├── for-business.html      commercial proposition and first pilot
 │   ├── research.html          research framework and programme
 │   ├── reconsidering-value.html  full public treatise
@@ -89,12 +88,15 @@ nxus/
 │   ├── governance.html        redirect to stakeholder-rights.html
 │   ├── methodology.html       evidence, assessment, valuation, data protection and attribution
 │   ├── valuation.html         valuation research prototype and synthetic simulator
-│   ├── about.html · contact.html · deck.html · lab.html (redirect)
+│   ├── about.html · contact.html · lab.html (redirect)
+│   ├── deck.html · passport-coffee.html  redirects to archived historical material
 │   ├── assets/                tokens.css · lens.css · field.css · coffee.css · experience.css · theme.js · field.js · coffee.js · experience.js · fonts/
 │   └── app/                   synthetic valuation simulator
 ├── data/lens/                 products, regions, dimensions, observations, relationships, sources
 ├── data/                      synthetic fixtures for the simulator and value model
 ├── docs/sources/              authoritative source copies, including the treatise
+├── docs/archive/              historical partner deck and product-passport concept
+├── docs/website-content-standard.md  client-facing content and disclosure rules
 ├── scripts/                   build_lens.py · build_site.py · fieldify.py · build_field_pages.py · build_treatise.py · build_experience.py · build_system_explorer.py · templates/ · check_links.py
 ├── docs/                      east-africa-context · evidence-model · data-model · market-and-competition · roadmap · limitations · decisions · data-governance · 02-model · research-foundations
 ├── engine/ · models/ · tests/  value model and tests
@@ -120,7 +122,7 @@ python scripts/build_experience.py
 python scripts/build_system_explorer.py
 
 # tests
-python tests/test_lens_data.py                 # 8 tests: data, evidence rules, pages, brand lower-case
+python tests/test_lens_data.py                 # 9 tests: data, evidence rules, pages, brand lower-case, content discipline
 node web/assets/tests/compare-logic.test.js    # 13 checks: comparability rules
 python tests/test_models.py                    # 13 tests
 python engine/tests/test_lp.py                 # 5 tests
@@ -135,6 +137,7 @@ Python uses the standard library only. The site uses no frameworks, remote fonts
 ## Documentation
 
 - [AUTHORITATIVE-SOURCES.md](AUTHORITATIVE-SOURCES.md) — source-of-truth order and conflict register.
+- [docs/website-content-standard.md](docs/website-content-standard.md) — client-facing communication and disclosure rules.
 - [docs/east-africa-context.md](docs/east-africa-context.md) — East African problem, EAC/AfCFTA/AU institutions, Kenya's legal and data-protection environment, trade/logistics/payments and gaps.
 - [docs/market-and-competition.md](docs/market-and-competition.md) — external market access, sizing assumptions, competitor landscape and moat.
 - [docs/roadmap.md](docs/roadmap.md) — the 12-month plan and near-term priorities.
