@@ -30,7 +30,7 @@ ACTIVE = {
     "deck.html": "",
     "compare.html": "explore",
     "passport-coffee.html": "explore",
-    "experience.html": "explore",
+    "experience.html": "experience",
     "governance.html": "rights",
     "lab.html": "",
 }
@@ -38,7 +38,7 @@ ACTIVE = {
 NEW_PAGES = {
     "index.html", "platform.html", "for-business.html",
     "stakeholder-rights.html", "research.html", "reconsidering-value.html",
-    "experience.html", "governance.html",
+    "experience.html", "coffee-record.html", "governance.html",
 }
 
 

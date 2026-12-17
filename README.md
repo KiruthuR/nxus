@@ -6,7 +6,7 @@ nxus is a Nairobi-based public-benefit business building economic intelligence i
 
 **Canonical source:** this GitHub repository, branch `main`. The authoritative-sources register is [AUTHORITATIVE-SOURCES.md](AUTHORITATIVE-SOURCES.md). Preview branches are not canonical until merged.
 
-**Stage:** early-stage Kenyan venture with a working demonstrator. The current demonstrator covers evidence and comparison for three illustrative product profiles using sourced public indicators. Assessment, product-level valuation, the interactive coffee record and the stakeholder-right framework are in development or proposed. No customers, pilots, cooperatives or partners yet; no Kenyan legal entity, data-controller registration or data-protection impact assessment. See [docs/east-africa-context.md](docs/east-africa-context.md) and [docs/decisions.md](docs/decisions.md).
+**Stage:** early-stage Kenyan venture with a working demonstrator. The current demonstrator covers evidence and comparison for three illustrative product profiles using sourced public indicators. The economic system explorer and the coffee record are working prototypes. Assessment, product-level valuation and the stakeholder-right framework are in development or proposed. No customers, pilots, cooperatives or partners yet; no Kenyan legal entity, data-controller registration or data-protection impact assessment. See [docs/east-africa-context.md](docs/east-africa-context.md) and [docs/decisions.md](docs/decisions.md).
 
 **Live demonstrator:** https://nxus-pi.vercel.app · **Repository:** https://github.com/KiruthuR/nxus
 
@@ -49,13 +49,14 @@ The public demonstrator at `/explore` contains:
 - **16 observations** in `data/lens/observations.json`: **13 verified** sourced indicators (World Bank WDI; one ISRIC SoilGrids 2.0 modelled estimate), **1 reported** producer claim and **2 explicit gaps**, all accessed 16 December 2026.
 - **Evidence labels, provenance, limitations and plain-language meaning** beside every observation, with a "what we do not know" section on every profile.
 - **Comparison** at `/compare`: numeric indicators are placed side by side only where indicator, unit, observation type, source, scope and reporting year match; refusals are explained.
-- **Interactive coffee record** at `/experience`: stage and condition dependencies, evidence inspection, assessment questions, a clearly labelled teaching model and a participant view.
+- **Economic system explorer** at `/experience`: a six-stage, interactive map of coffee, cotton and cocoa, preserved from the merged upstream product-system explorer and restyled into the Field/Instrument system. Its profiles are illustrative and its evidence limits are explicit.
+- **Interactive coffee record** at `/coffee-record`: stage and condition dependencies, evidence inspection, assessment questions, a clearly labelled teaching model and a participant view.
 - **Local research capture:** feedback and session events remain in the browser; nothing is sent to a server automatically.
 - **A synthetic shadow-price simulator** at `/app/` and an open linear value model in `engine/`, `models/` and `docs/02-model.md`.
-- **Research:** [Reconsidering Value](web/reconsidering-value.html) (Draft 1, 2,876 words) and the [stakeholder-rights proposition](web/stakeholder-rights.html).
+- **Research:** the [research framework](web/research.html), [Reconsidering Value](web/reconsidering-value.html) (Draft 1, 2,876 words) and the [stakeholder-rights proposition](web/stakeholder-rights.html).
 - **Contestability:** the route to challenge a published evidence record or assessment is live and is being carried into the new model.
 
-**Not in the demonstrator:** product-level measurements, supplier data, independent verification, assessment scores, product valuation, QR-linked live identity, an offered entitlement, users, customers or pilots. See the status table on [the platform page](web/platform.html).
+**Not in the demonstrator:** product-level measurements, supplier data, independent verification, assessment scores, product valuation, QR-linked live identity, an offered right, users, customers or pilots. See the status table on [the platform page](web/platform.html).
 
 ## Design and identity
 
@@ -78,22 +79,23 @@ nxus/
 │   ├── platform.html          the Compass architecture and current position
 │   ├── explore.html           demonstrator catalogue (generated)
 │   ├── product-*.html         three evidence profiles (generated)
-│   ├── experience.html        interactive coffee record
+│   ├── experience.html        economic system explorer (Field-styled; preserved from PR #1)
+│   ├── coffee-record.html     interactive coffee record
 │   ├── compare.html           evidence comparison and feedback
 │   ├── for-business.html      commercial proposition and first pilot
-│   ├── research.html          research programme
+│   ├── research.html          research framework and programme
 │   ├── reconsidering-value.html  full public treatise
 │   ├── stakeholder-rights.html   research and business proposition
 │   ├── governance.html        redirect to stakeholder-rights.html
 │   ├── methodology.html       evidence, assessment, valuation, data protection and attribution
 │   ├── valuation.html         valuation research prototype and synthetic simulator
 │   ├── about.html · contact.html · deck.html · lab.html (redirect)
-│   ├── assets/                tokens.css · lens.css · field.css · coffee.css · theme.js · field.js · coffee.js · fonts/
+│   ├── assets/                tokens.css · lens.css · field.css · coffee.css · experience.css · theme.js · field.js · coffee.js · experience.js · fonts/
 │   └── app/                   synthetic valuation simulator
 ├── data/lens/                 products, regions, dimensions, observations, relationships, sources
 ├── data/                      synthetic fixtures for the simulator and value model
 ├── docs/sources/              authoritative source copies, including the treatise
-├── scripts/                   build_lens.py · build_site.py · fieldify.py · build_field_pages.py · build_treatise.py · build_experience.py · check_links.py
+├── scripts/                   build_lens.py · build_site.py · fieldify.py · build_field_pages.py · build_treatise.py · build_experience.py · build_system_explorer.py · templates/ · check_links.py
 ├── docs/                      east-africa-context · evidence-model · data-model · market-and-competition · roadmap · limitations · decisions · data-governance · 02-model · research-foundations
 ├── engine/ · models/ · tests/  value model and tests
 └── web/assets/tests/          comparability tests
@@ -115,6 +117,7 @@ python scripts/fieldify.py
 python scripts/build_field_pages.py
 python scripts/build_treatise.py
 python scripts/build_experience.py
+python scripts/build_system_explorer.py
 
 # tests
 python tests/test_lens_data.py                 # 8 tests: data, evidence rules, pages, brand lower-case

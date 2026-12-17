@@ -139,7 +139,7 @@ def test_retrieved_values_are_unchanged() -> None:
 
 
 def test_generated_pages_exist_and_are_current() -> None:
-    for name in ["index.html", "explore.html", "compare.html", "for-business.html", "methodology.html", "about.html", "platform.html", "valuation.html", "contact.html", "governance.html", "passport-coffee.html", "lab.html", "deck.html", "research.html", "stakeholder-rights.html", "reconsidering-value.html", "experience.html"]:
+    for name in ["index.html", "explore.html", "compare.html", "for-business.html", "methodology.html", "about.html", "platform.html", "valuation.html", "contact.html", "governance.html", "passport-coffee.html", "lab.html", "deck.html", "research.html", "stakeholder-rights.html", "reconsidering-value.html", "experience.html", "coffee-record.html"]:
         assert (WEB / name).exists(), name
     for slug in PRODUCTS:
         page = (WEB / f"product-{slug}.html").read_text(encoding="utf-8")
@@ -157,11 +157,12 @@ def test_generated_pages_exist_and_are_current() -> None:
     for phrase in ["The field is part of the", "public-benefit", "Stakeholder rights", "Source", "Weigh", "Navigate", "Exchange"]:
         assert phrase in home, phrase
     assert "stakeholder-rights.html" in home
+    assert "experience.html" in home and "coffee-record.html" in home
     platform = (WEB / "platform.html").read_text(encoding="utf-8")
     for phrase in ["Source", "Weigh", "Navigate", "Exchange", "not a ladder"]:
         assert phrase in platform, phrase
     research = (WEB / "research.html").read_text(encoding="utf-8")
-    for phrase in ["Reconsidering Value", "Stakeholder rights", "East Africa"]:
+    for phrase in ["Reconsidering Value", "Stakeholder rights", "East Africa", "Questions under investigation", "Distinctive research themes", "The immediate task remains practical"]:
         assert phrase in research, phrase
     stakeholder = (WEB / "stakeholder-rights.html").read_text(encoding="utf-8")
     for phrase in ["public-benefit business", "core component", "No right is currently issued", "consumer"]:
@@ -169,10 +170,13 @@ def test_generated_pages_exist_and_are_current() -> None:
     treatise = (WEB / "reconsidering-value.html").read_text(encoding="utf-8")
     assert "Reconsidering Value" in treatise and "2,876 words" in treatise
     experience = (WEB / "experience.html").read_text(encoding="utf-8")
-    assert "Highland Roast" in experience and "coffee.js" in experience and "Source" in experience
+    assert "Follow what makes" in experience and "experience.js" in experience and "system-explorer" in experience
+    assert "Nxus" not in experience and "NXUS" not in experience
+    coffee = (WEB / "coffee-record.html").read_text(encoding="utf-8")
+    assert "Highland Roast" in coffee and "coffee.js" in coffee and "Source" in coffee
     assert (ROOT / "AUTHORITATIVE-SOURCES.md").exists()
     assert (ROOT / "docs" / "sources" / "nxus-reconsidering-value.docx").exists()
-    for css in ["field.css", "coffee.css"]:
+    for css in ["field.css", "coffee.css", "experience.css"]:
         text = (WEB / "assets" / css).read_text(encoding="utf-8")
         assert "@import" not in text
         assert "fonts.googleapis" not in text

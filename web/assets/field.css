@@ -422,6 +422,16 @@ h3 { letter-spacing: -0.015em; }
 .field-participation .btn { background: var(--field-band-ink); color: var(--field-band); border-color: var(--field-band-ink); }
 .field-participation .btn:hover { background: transparent; color: var(--field-band-ink); }
 
+
+.field-four { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.4rem; margin-top: 1.4rem; }
+.field-four > div { min-width: 0; border-top: 1px solid var(--field-rule-strong); padding-top: 0.65rem; }
+.field-four h3 { margin: 0.25rem 0 0.35rem; font-size: 1.2rem; line-height: 1.2; }
+.field-four p { margin: 0; color: var(--field-ink-soft); font-size: 0.86rem; }
+.field-four .field-kicker { margin: 0 0 0.12rem; font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--field-rust); }
+.page-head h1 em { color: var(--field-rust); }
+@media (max-width: 1000px) { .field-four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .field-four { grid-template-columns: minmax(0, 1fr); } }
+
 .field-page-note { max-width: 760px; color: var(--field-muted); font-size: 0.86rem; line-height: 1.65; }
 .field-meta { display: flex; flex-wrap: wrap; gap: 0.55rem 1.3rem; margin: 1.1rem 0 0; padding-top: 0.8rem; border-top: 1px solid var(--field-rule); font-family: var(--font-mono); font-size: 0.63rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--field-muted); }
 

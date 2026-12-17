@@ -1,0 +1,131 @@
+/* Economic-system explorer — restyled into the Field/Instrument system.
+   The upstream markup and interaction logic are preserved; this file replaces
+   the original dark-green visual system and its external font import. */
+
+.system-explorer .intro { padding: clamp(3rem, 6vw, 5.5rem) 0 2.3rem; border-bottom: 1px solid var(--field-rule); }
+.system-explorer .intro h1 { font-family: var(--font-display); font-size: clamp(3.2rem, 7.2vw, 7rem); line-height: 0.98; font-weight: 400; letter-spacing: -0.035em; margin: 1.2rem 0 1.2rem; max-width: 980px; }
+.system-explorer .intro h1 em { color: var(--field-rust); font-style: italic; }
+.system-explorer .intro-copy { max-width: 650px; color: var(--field-ink-soft); font-size: 1.06rem; }
+.system-explorer .intro-meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1.8rem; margin-top: 2.2rem; color: var(--field-muted); font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.system-explorer .kicker { color: var(--field-rust); font-family: var(--font-mono); font-size: 0.62rem; letter-spacing: 0.08em; text-transform: uppercase; }
+
+.system-explorer .explorer { padding: 2.4rem 0 3.6rem; background: var(--field-paper-3); border-bottom: 1px solid var(--field-rule); }
+.system-explorer .explorer-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; margin-bottom: 1.8rem; }
+.system-explorer .explorer h2,
+.system-explorer .questions h2,
+.system-explorer .insight-band h2,
+.system-explorer .commercial-cta h2 { font-family: var(--font-display); font-size: clamp(2rem, 3.5vw, 3.3rem); line-height: 1.08; font-weight: 400; letter-spacing: -0.02em; margin: 0.5rem 0 0; }
+.system-explorer .product-switch { display: flex; flex-wrap: wrap; gap: 0.25rem; padding: 0.3rem; background: var(--field-paper-2); border: 1px solid var(--field-rule); }
+.system-explorer .product-choice { appearance: none; border: 0; background: transparent; color: var(--field-ink-soft); padding: 0.55rem 0.8rem; cursor: pointer; font-family: var(--font-body); font-size: 0.82rem; }
+.system-explorer .product-choice span { margin-left: 0.45rem; color: var(--field-muted); font-family: var(--font-mono); font-size: 0.58rem; }
+.system-explorer .product-choice:hover { background: var(--field-paper-3); color: var(--field-ink); }
+.system-explorer .product-choice.active { background: var(--field-tea); color: var(--field-on-accent); }
+.system-explorer .product-choice.active span { color: var(--field-on-accent); opacity: 0.75; }
+
+.system-explorer .system-layout { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(300px, 0.85fr); border: 1px solid var(--field-rule-strong); min-height: 610px; }
+.system-explorer .map-panel { padding: 1.1rem 1.3rem 0.9rem; background: radial-gradient(circle at 50% 45%, var(--field-tea-soft) 0, var(--field-paper-3) 62%, var(--field-paper-2) 100%); min-width: 0; }
+.system-explorer .map-top,
+.system-explorer .map-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.4rem 1rem; color: var(--field-muted); font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.system-explorer .map-top { margin-bottom: 0.4rem; }
+.system-explorer .map-foot { margin-top: 0.25rem; }
+.system-explorer .live-dot::before { content: ""; display: inline-block; width: 0.42rem; height: 0.42rem; margin-right: 0.4rem; border-radius: 50%; background: var(--field-rust); }
+.system-explorer .system-map { display: block; width: 100%; height: auto; min-height: 310px; max-height: 540px; overflow: visible; }
+.system-explorer .connections path { fill: none; stroke: var(--field-rule-strong); stroke-width: 1.4; opacity: 0.9; }
+.system-explorer .connections .outer { stroke-dasharray: 3 8; opacity: 0.6; }
+.system-explorer .node { cursor: pointer; outline: none; }
+.system-explorer .node circle { fill: var(--field-paper-3); stroke: var(--field-rule-strong); stroke-width: 1.4; transition: fill 0.2s ease, stroke 0.2s ease; }
+.system-explorer .node text { fill: var(--field-ink); font-family: var(--font-mono); font-size: 11px; text-anchor: middle; pointer-events: none; }
+.system-explorer .node .node-label { fill: var(--field-muted); font-size: 9px; letter-spacing: 0.08em; }
+.system-explorer .node:hover circle,
+.system-explorer .node:focus circle,
+.system-explorer .node.selected circle { fill: var(--field-tea); stroke: var(--field-tea); }
+.system-explorer .node:hover text:not(.node-label),
+.system-explorer .node:focus text:not(.node-label),
+.system-explorer .node.selected text:not(.node-label) { fill: var(--field-on-accent); }
+.system-explorer .node:hover .node-label,
+.system-explorer .node:focus .node-label,
+.system-explorer .node.selected .node-label { fill: var(--field-ink); }
+.system-explorer .centre circle { fill: var(--field-tea); stroke: none; }
+.system-explorer .centre text { fill: var(--field-on-accent); font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-anchor: middle; }
+.system-explorer .centre .centre-sub { font-size: 8px; opacity: 0.72; }
+
+.system-explorer .detail-panel { display: flex; flex-direction: column; background: var(--field-paper-2); border-left: 1px solid var(--field-rule); padding: 2rem 1.7rem 1.5rem; }
+.system-explorer .detail-index { color: var(--field-rust); font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.07em; text-transform: uppercase; }
+.system-explorer .detail-panel h3 { margin: 0.7rem 0 0.6rem; font-family: var(--font-display); font-size: clamp(1.6rem, 2.4vw, 2.2rem); line-height: 1.1; font-weight: 400; }
+.system-explorer .detail-panel p { margin: 0 0 0.8rem; color: var(--field-ink-soft); font-size: 0.88rem; }
+.system-explorer .detail-rule { height: 1px; background: var(--field-rule); margin: 0.8rem 0 0.9rem; }
+.system-explorer .detail-label { margin-bottom: 0.45rem; color: var(--field-muted); font-family: var(--font-mono); font-size: 0.56rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.system-explorer .detail-panel ul { margin: 0 0 0.7rem; padding-left: 1rem; color: var(--field-ink-soft); font-size: 0.82rem; }
+.system-explorer .detail-panel li { padding: 0.14rem 0; }
+.system-explorer .evidence-state { margin-bottom: 0.9rem; padding: 0.65rem 0.8rem; border-left: 2px solid var(--field-harvest); background: var(--field-paper); color: var(--field-ink-soft); font-size: 0.76rem; line-height: 1.5; }
+.system-explorer .detail-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem; margin-top: auto; padding-top: 0.9rem; border-top: 1px solid var(--field-rule); }
+.system-explorer .detail-footer a { color: var(--field-tea); font-size: 0.72rem; }
+.system-explorer .status { color: var(--field-muted); font-family: var(--font-mono); font-size: 0.54rem; letter-spacing: 0.03em; }
+
+.system-explorer .insight-band { padding: 3rem 0; border-bottom: 1px solid var(--field-rule); }
+.system-explorer .insight-band .wrap { display: grid; grid-template-columns: 110px minmax(0, 1.1fr) minmax(0, 0.8fr); gap: 2rem; align-items: center; }
+.system-explorer .insight-number { color: var(--field-rust); font-family: var(--font-display); font-size: 2.3rem; line-height: 1; }
+.system-explorer .insight-band h2 { max-width: 620px; }
+.system-explorer .insight-band p { color: var(--field-ink-soft); }
+
+.system-explorer .questions { padding: 3.2rem 0 3.8rem; }
+.system-explorer .questions h2 { margin: 0.6rem 0 2rem; max-width: 720px; }
+.system-explorer .question-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--field-rule-strong); }
+.system-explorer .question-grid article { margin-right: 1.2rem; padding: 1.1rem 1.2rem 0.5rem 0; border-right: 1px solid var(--field-rule); }
+.system-explorer .question-grid article:last-child { margin-right: 0; border-right: 0; }
+.system-explorer .question-grid span { display: block; color: var(--field-rust); font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.06em; text-transform: uppercase; }
+.system-explorer .question-grid h3 { margin: 0.7rem 0 0.5rem; font-family: var(--font-display); font-size: 1.35rem; line-height: 1.2; font-weight: 400; }
+.system-explorer .question-grid p { margin: 0; color: var(--field-ink-soft); font-size: 0.82rem; }
+
+.system-explorer .commercial-cta { padding: 3.4rem 0; background: var(--field-band); color: var(--field-band-ink); }
+.system-explorer .commercial-cta .wrap { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(240px, 0.7fr); gap: 4rem; align-items: center; }
+.system-explorer .commercial-cta .kicker { color: var(--field-harvest); }
+.system-explorer .commercial-cta h2 { color: var(--field-band-ink); }
+.system-explorer .commercial-cta p { max-width: 650px; margin: 1rem 0 1.4rem; color: var(--field-band-ink); opacity: 0.8; }
+.system-explorer .button { display: inline-block; padding: 0.72rem 1rem; border: 1px solid var(--field-band-ink); background: var(--field-band-ink); color: var(--field-band); font-family: var(--font-body); font-size: 0.8rem; font-weight: 600; text-decoration: none; }
+.system-explorer .button:hover { background: transparent; color: var(--field-band-ink); }
+.system-explorer .cta-note { display: grid; gap: 0.55rem; padding-left: 1.3rem; border-left: 1px solid rgba(243, 237, 223, 0.32); }
+.system-explorer .cta-note span { color: var(--field-band-ink); opacity: 0.65; font-family: var(--font-mono); font-size: 0.56rem; letter-spacing: 0.05em; text-transform: uppercase; }
+.system-explorer .cta-note strong { color: var(--field-band-ink); font-family: var(--font-display); font-size: 1.7rem; font-weight: 400; }
+.system-explorer .cta-note a { color: var(--field-harvest); font-size: 0.72rem; }
+
+.system-explorer .next-links { padding: 2.4rem 0 3rem; }
+.system-explorer .next-links a { display: grid; grid-template-columns: 3rem minmax(0, 1fr) 2rem; align-items: center; padding: 0.9rem 0; border-bottom: 1px solid var(--field-rule); color: var(--field-ink); text-decoration: none; }
+.system-explorer .next-links a:hover { color: var(--field-rust); }
+.system-explorer .next-links span { color: var(--field-rust); font-family: var(--font-mono); font-size: 0.6rem; }
+.system-explorer .next-links strong { font-family: var(--font-display); font-size: 1.3rem; font-weight: 400; }
+.system-explorer .next-links b { color: var(--field-tea); font-weight: 400; text-align: right; }
+
+.system-explorer #halo stop:first-child { stop-color: var(--field-tea); stop-opacity: 0.14; }
+.system-explorer #halo stop:last-child { stop-color: var(--field-tea); stop-opacity: 0; }
+
+@media (max-width: 1000px) {
+  .system-explorer .system-layout { grid-template-columns: minmax(0, 1fr); }
+  .system-explorer .detail-panel { border-left: 0; border-top: 1px solid var(--field-rule); }
+  .system-explorer .question-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .system-explorer .question-grid article:nth-child(2) { border-right: 0; margin-right: 0; }
+  .system-explorer .question-grid article { padding-right: 0; }
+  .system-explorer .insight-band .wrap { grid-template-columns: 70px minmax(0, 1fr); }
+  .system-explorer .insight-band p { grid-column: 2; }
+  .system-explorer .commercial-cta .wrap { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .system-explorer .cta-note { border-left: 0; border-top: 1px solid rgba(243, 237, 223, 0.32); padding: 1.2rem 0 0; }
+}
+@media (max-width: 700px) {
+  .system-explorer .intro h1 { letter-spacing: -0.02em; }
+  .system-explorer .explorer-head { align-items: flex-start; flex-direction: column; }
+  .system-explorer .product-switch { width: 100%; }
+  .system-explorer .product-choice { flex: 1; padding: 0.5rem 0.35rem; }
+  .system-explorer .map-panel { padding: 0.85rem 0.55rem; }
+  .system-explorer .system-map { min-height: 280px; }
+  .system-explorer .node .node-label { font-size: 8px; }
+  .system-explorer .detail-panel { padding: 1.4rem 1rem 1.1rem; }
+  .system-explorer .insight-band { padding: 2.2rem 0; }
+  .system-explorer .insight-band .wrap { grid-template-columns: minmax(0, 1fr); gap: 0.8rem; }
+  .system-explorer .insight-band p { grid-column: auto; }
+  .system-explorer .questions { padding: 2.3rem 0 2.6rem; }
+  .system-explorer .question-grid { grid-template-columns: minmax(0, 1fr); }
+  .system-explorer .question-grid article { margin: 0; padding: 1rem 0; border-right: 0; border-bottom: 1px solid var(--field-rule); }
+  .system-explorer .question-grid article:last-child { border-bottom: 0; }
+  .system-explorer .commercial-cta { padding: 2.4rem 0; }
+  .system-explorer .next-links a { grid-template-columns: 2.2rem minmax(0, 1fr) 1.2rem; }
+}

@@ -20,7 +20,7 @@ def main() -> int:
     missing: list[str] = []
     checked = 0
     for path in sorted(list(ROOT.rglob("*.html")) + list(ROOT.rglob("*.md"))):
-        if ".git" in path.parts:
+        if ".git" in path.parts or "templates" in path.parts:
             continue
         text = path.read_text(encoding="utf-8", errors="ignore")
         pattern = HTML if path.suffix == ".html" else MD

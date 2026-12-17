@@ -18,6 +18,7 @@ SCRIPTS = [
     "build_field_pages.py",
     "build_treatise.py",
     "build_experience.py",
+    "build_system_explorer.py",
 ]
 
 

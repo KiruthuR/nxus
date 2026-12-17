@@ -21,6 +21,7 @@ def body() -> str:
     <h1>Highland Roast</h1>
     <p class="lede">Buna Ridge Coffee (illustrative) · Yirgacheffe, Ethiopia · roasted coffee. A fictional brand and product placed in a real producing region.</p>
     <div class="field-meta"><span>Illustrative product profile</span><span>Verified national indicators</span><span>Working demonstrator</span></div>
+    <p class="small" style="margin-top:1rem"><a href="experience.html">Open the economic system explorer</a></p>
   </div>
 </header>
 
@@ -183,15 +184,15 @@ def body() -> str:
 
 def main() -> int:
     output = page(
-        "Interacting with the coffee record — nxus",
+        "Interactive coffee record — nxus",
         "Investigate one illustrative coffee product through Source, Weigh, Navigate and Exchange. Evidence, system relationships, an illustrative teaching model and a participant view.",
-        "explore",
+        "experience",
         body(),
         extra_css='<link rel="stylesheet" href="assets/coffee.css">',
         extra_scripts='<script src="assets/coffee.js" defer></script>',
     )
-    (WEB / "experience.html").write_text(output, encoding="utf-8")
-    print("wrote web/experience.html")
+    (WEB / "coffee-record.html").write_text(output, encoding="utf-8")
+    print("wrote web/coffee-record.html")
     return 0
 
 

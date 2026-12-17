@@ -10,6 +10,7 @@ import html
 NAV_ITEMS = [
     ("platform.html", "Platform", "platform"),
     ("explore.html", "Explore", "explore"),
+    ("experience.html", "Experience", "experience"),
     ("for-business.html", "For business", "business"),
     ("stakeholder-rights.html", "Stakeholder rights", "rights"),
     ("research.html", "Research", "research"),
@@ -98,7 +99,8 @@ def footer() -> str:
       <ul>
         <li><a href="platform.html">Platform overview</a></li>
         <li><a href="explore.html">Explore the evidence</a></li>
-        <li><a href="experience.html">Interactive coffee record</a></li>
+        <li><a href="experience.html">Economic system explorer</a></li>
+        <li><a href="coffee-record.html">Interactive coffee record</a></li>
         <li><a href="compare.html">Compare evidence</a></li>
         <li><a href="methodology.html">Methodology</a></li>
         <li><a href="valuation.html">Navigate (valuation research)</a></li>
