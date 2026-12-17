@@ -197,3 +197,7 @@ The founder identified the published site as too bulky, hard to navigate and too
 The old partner deck and product-passport concept are archived under `docs/archive/` and their public routes `deck.html` and `passport-coffee.html` now redirect to About and Explore. They are not part of the client journey and contained development-status language that belongs in the project record. The underlying content remains in the archive and in Git history.
 *Why:* the founder's client-facing standard. These are investor and concept documents, not public client content.
 
+**D-49 · The client-facing website correction is published.** · 17 Dec 2026
+The client-facing revision was verified and published to `main` at `e86cb1b`. It applies D-47 and the website content standard: a five-item navigation, a shorter home, the Compass retained and corrected on Platform, internal-facing research and methodology demoted to secondary links, the prominent negative-capability statements removed, and short contextual disclosures left where needed. The partner deck and product-passport concept were archived and redirected. The website content tests, model tests, simulator tests, comparability checks and link checks pass.
+*Why:* the founder's fundamental correction of the website direction; the live site should present nxus as a confident client-facing venture while keeping the full limitations record internally.
+

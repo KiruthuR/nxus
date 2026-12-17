@@ -2,14 +2,13 @@
 
 **Purpose.** This file is the single index of authoritative sources for the nxus project. It records which version, document and branch governs a decision. Where sources conflict, the conflict is recorded rather than silently resolved.
 
-**Last verified:** 17 December 2026 (client-facing revision under preview)  
+**Last verified:** 17 December 2026 (client-facing revision published)  
 **Canonical repository:** https://github.com/KiruthuR/nxus  
 **Canonical branch:** `main`  
-**Canonical commit at last verification:** `bf8db480ae15197e129072f444c3611020f0516a`  
-**Preview branch:** `preview/field-compass` (merged into `main`; retained for history)
-**Current preview branch:** `preview/client-first` (not canonical until merged)
+**Canonical commit at last verification:** `e86cb1b36fbc9ba85e2b1b6132e0ebc08694ec49`  
+**Preview branches:** `preview/field-compass` and `preview/client-first` (both merged into `main`; retained for history)
 
-**Canonical movement:** PR #1 merged `experience/economic-system-explorer` into `main` at 16 December 2026, 23:43 UTC (commit `04e0360`) while the Field preview was being built. The Field preview was cut from `6762132`, merged with `04e0360`, and then approved and published to `main` at `1be2ff2` on 17 December 2026. The merged system explorer and research framework are preserved and restyled in the Field design (AUTH-08 and AUTH-09). A further client-facing revision is under preview on `preview/client-first`; it applies the founder's public-content standard (AUTH-11) and is not canonical until merged. This register update is committed after that content commit.
+**Canonical movement:** PR #1 merged `experience/economic-system-explorer` into `main` at 16 December 2026, 23:43 UTC (commit `04e0360`) while the Field preview was being built. The Field preview was cut from `6762132`, merged with `04e0360`, and then approved and published to `main` at `1be2ff2` on 17 December 2026. The merged system explorer and research framework are preserved and restyled in the Field design (AUTH-08 and AUTH-09). The client-facing revision at `e86cb1b` applies the founder's public-content standard (AUTH-11) and is published to `main`. This register update is committed after that content commit.
 
 ## 1. Authority order
 
