@@ -2,7 +2,7 @@
 
 Two horizons: what happens before a Fellowship start (if awarded) and the twelve-month plan for June 2027 – May 2028. Targets are **proposed**, not achieved.
 
-**Status update — 29 December 2026:** the Evidence Room product demonstrator is built and published at `/assessment.html`. That moves the assessment/product track ahead of this plan. The binding constraint is now customer discovery and a paid pilot; no customer is signed and no revenue exists. The product scope, co-founder conversation and validation gates are in [docs/reconstruction/README.md](reconstruction/README.md).
+**Status update — 29 December 2026:** the Evidence Room product demonstrator is built and published at `/assessment`. That moves the assessment/product track ahead of this plan. The binding constraint is now customer discovery and a paid pilot; no customer is signed and no revenue exists. The product scope, co-founder conversation and validation gates are in [docs/reconstruction/README.md](reconstruction/README.md).
 
 ## Next 90 days (December 2026 – March 2027)
 

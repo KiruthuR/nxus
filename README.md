@@ -6,9 +6,9 @@ nxus is a Nairobi-based public-benefit business building economic intelligence i
 
 **Canonical source:** this GitHub repository, branch `main`. The authoritative-sources register is [AUTHORITATIVE-SOURCES.md](AUTHORITATIVE-SOURCES.md). Preview branches are not canonical until merged.
 
-**Stage:** early-stage Kenyan venture with a working product demonstrator. The public site presents the client proposition, the [Evidence Room](https://nxus-pi.vercel.app/assessment.html), three illustrative product profiles, an economic system explorer and a coffee record. The first commercial engagement — a paid Kenyan coffee pilot — is being pursued; no customer, paid pilot or partnership is recorded. The full maturity and risk record is in [docs/limitations.md](docs/limitations.md), [docs/decisions.md](docs/decisions.md) and [docs/east-africa-context.md](docs/east-africa-context.md).
+**Stage:** early-stage Kenyan venture with a working product demonstrator. The public site presents the client proposition, the [Evidence Room](https://nxus-pi.vercel.app/assessment), three illustrative product profiles, an economic system explorer and a coffee record. The first commercial engagement — a paid Kenyan coffee pilot — is being pursued; no customer, paid pilot or partnership is recorded. The full maturity and risk record is in [docs/limitations.md](docs/limitations.md), [docs/decisions.md](docs/decisions.md) and [docs/east-africa-context.md](docs/east-africa-context.md).
 
-**Live demonstrator:** https://nxus-pi.vercel.app · **Evidence Room:** https://nxus-pi.vercel.app/assessment.html · **Repository:** https://github.com/KiruthuR/nxus · **Changelog:** [CHANGELOG.md](CHANGELOG.md)
+**Live demonstrator:** https://nxus-pi.vercel.app · **Evidence Room:** https://nxus-pi.vercel.app/assessment · **Repository:** https://github.com/KiruthuR/nxus · **Changelog:** [CHANGELOG.md](CHANGELOG.md)
 
 ---
 

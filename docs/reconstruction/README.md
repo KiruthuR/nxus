@@ -2,14 +2,14 @@
 
 **Date:** 29 December 2026  
 **Version:** Evidence Room 0.1.0  
-**Live product:** https://nxus-pi.vercel.app/assessment.html  
+**Live product:** https://nxus-pi.vercel.app/assessment  
 **Canonical source:** https://github.com/KiruthuR/nxus
 
 This directory records the reconstruction of nxus through the lens of the existing Locsafe project and the implementation of the first working product expression: a browser-side Evidence Room for one Kenyan coffee decision. It is a decision record for the founder and the Locsafe co-founder, not marketing copy.
 
 ## What was built
 
-The Evidence Room is a working product demonstration at [`/assessment.html`](https://nxus-pi.vercel.app/assessment.html). It takes one illustrative Kenyan coffee case and shows how a buyer can move from sources and claims to an assessment and a decision memo.
+The Evidence Room is a working product demonstration at [`/assessment`](https://nxus-pi.vercel.app/assessment). It takes one illustrative Kenyan coffee case and shows how a buyer can move from sources and claims to an assessment and a decision memo.
 
 The case contains:
 

@@ -2,7 +2,7 @@
 
 **29 December 2026 · Evidence Room 0.1.0**
 
-**Live product:** https://nxus-pi.vercel.app/assessment.html  
+**Live product:** https://nxus-pi.vercel.app/assessment  
 **Repository:** https://github.com/KiruthuR/nxus
 
 ## Recommendation
@@ -17,7 +17,7 @@ The first offering is a paid 90-day design partnership. Internal price hypothese
 
 ## What was implemented
 
-The Evidence Room is a no-dependency browser product at `/assessment.html`. It contains:
+The Evidence Room is a no-dependency browser product at `/assessment`. It contains:
 
 - one illustrative Nyeri cooperative, European specialty buyer and sourcing decision;
 - a product record and illustrative custody trail adapted from Locsafe's product-record and event vocabulary;

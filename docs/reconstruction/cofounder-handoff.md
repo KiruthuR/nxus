@@ -4,7 +4,7 @@
 
 **Founder-to-founder handoff**  
 **29 December 2026**  
-**Product:** https://nxus-pi.vercel.app/assessment.html  
+**Product:** https://nxus-pi.vercel.app/assessment  
 **Repository:** https://github.com/KiruthuR/nxus
 
 ## 1. Executive summary
@@ -352,7 +352,7 @@ My proposal is:
 - A customer discovery list, product critique and data/legal path by the end.
 - A written decision at the end: continue to a paid pilot, keep the ventures separate, or stop.
 
-I have included the working product, the strategy and validation record, the technical specification and the deployment record in the repository. The product is live at https://nxus-pi.vercel.app/assessment.html. The source is at https://github.com/KiruthuR/nxus. If you would rather use Locsafe as the foundation, I want to hear the case and see the code with you. If you would rather build something different, I want to hear that too. What I do not want is to pretend we have validation we do not have.
+I have included the working product, the strategy and validation record, the technical specification and the deployment record in the repository. The product is live at https://nxus-pi.vercel.app/assessment. The source is at https://github.com/KiruthuR/nxus. If you would rather use Locsafe as the foundation, I want to hear the case and see the code with you. If you would rather build something different, I want to hear that too. What I do not want is to pretend we have validation we do not have.
 
 ### A short note to you
 

@@ -2,13 +2,15 @@
 
 **Purpose.** This file is the single index of authoritative sources for the nxus project. It records which version, document and branch governs a decision. Where sources conflict, the conflict is recorded rather than silently resolved.
 
-**Last verified:** 17 December 2026 (client-facing revision published)  
+**Last verified:** 29 December 2026 (Evidence Room 0.1.0 published)  
 **Canonical repository:** https://github.com/KiruthuR/nxus  
 **Canonical branch:** `main`  
-**Canonical commit at last verification:** `e86cb1b36fbc9ba85e2b1b6132e0ebc08694ec49`  
-**Preview branches:** `preview/field-compass` and `preview/client-first` (both merged into `main`; retained for history)
+**Canonical commit at last verification:** `a24ee4ee8788e325301acbb438086bdcc429fbbe`  
+**Preview branches:** `preview/field-compass` and `preview/client-first` (both merged into `main`; retained for history); `product/evidence-room` (merged through PR #3; retained for history)
 
 **Canonical movement:** PR #1 merged `experience/economic-system-explorer` into `main` at 16 December 2026, 23:43 UTC (commit `04e0360`) while the Field preview was being built. The Field preview was cut from `6762132`, merged with `04e0360`, and then approved and published to `main` at `1be2ff2` on 17 December 2026. The merged system explorer and research framework are preserved and restyled in the Field design (AUTH-08 and AUTH-09). The client-facing revision at `e86cb1b` applies the founder's public-content standard (AUTH-11) and is published to `main`. This register update is committed after that content commit.
+
+On 29 December 2026, the Evidence Room 0.1.0 implementation (`1924400`) was merged through PR #3 at `a24ee4e` and verified live at https://nxus-pi.vercel.app/assessment. The branch preview built successfully but is login-protected; local build and browser checks were completed before merge. The co-founder handoff, strategy, technical and deployment records are in `docs/reconstruction/`.
 
 ## 1. Authority order
 
@@ -45,6 +47,8 @@
 | AUTH-09 | Publish the approved Field preview to `main`. | 17 Dec 2026 |
 | AUTH-10 | Close PR #2 (`experience/interactive-treatise`) as superseded; keep the branch for history. | 17 Dec 2026 |
 | AUTH-11 | Adopt the client-facing website content standard: research secondary, no prominent negative-capability statements, proportionate contextual disclosure. | 17 Dec 2026 |
+| AUTH-12 | Make the Evidence Room the first working product expression: one illustrative Kenyan coffee buyer decision, with the exporting seller as initial payer hypothesis and no charge to producer-level cooperatives for their own data. Locsafe remains separate; only product-record and event concepts are adapted. | 29 Dec 2026 |
+| AUTH-13 | Publish Evidence Room 0.1.0 to `main` through PR #3 and verify the production product at `/assessment`. The public explanation must keep the illustrative status, the unvalidated commercial position and the permissions/data limits explicit. | 29 Dec 2026 |
 
 ## 4. Documents and locations
 
@@ -55,8 +59,10 @@
 | Experience/design/technical note | Same file, Part II and Ancillary Note II | Controls experience/design/technical integrity |
 | Public treatise | `docs/sources/nxus-reconsidering-value.docx`; web reading page | Public intellectual foundation |
 | Data and evidence | `data/lens/*.json`, `data/*.json` | Canonical evidence data; do not change values for design |
+| Evidence Room case | `data/assessment/kenya-coffee.json` | Synthetic coffee case for the working product; replace only with real data under agreed terms |
 | Model | `engine/`, `models/` | Canonical technical model |
-| Tests | `tests/`, `engine/tests/`, `web/app/tests/`, `web/assets/tests/` | Acceptance checks; preserve the 5/7/13/11 targets and 834857.14 |
+| Tests | `tests/`, `engine/tests/`, `web/app/tests/`, `web/assets/tests/` | Acceptance checks; preserve the 5/7/13/11 targets and 834857.14, plus the 11 Evidence Room checks |
+| Evidence Room reconstruction | `docs/reconstruction/` | Product scope, co-founder handoff, validation, technical and deployment record |
 | Feature and routing decisions | `docs/decisions.md` | Record of decisions; historical records do not override current instructions |
 | Evidence rules | `docs/evidence-model.md`, `docs/data-governance.md`, `docs/limitations.md` | Data and evidence constraints |
 | East Africa context | `docs/east-africa-context.md` | Regional legal and institutional evidence |

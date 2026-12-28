@@ -3,7 +3,7 @@
 **Product:** nxus Evidence Room  
 **Version:** 0.1.0  
 **Date:** 29 December 2026  
-**Live:** https://nxus-pi.vercel.app/assessment.html  
+**Live:** https://nxus-pi.vercel.app/assessment  
 **Status:** Working browser-side demonstrator; not a production customer deployment.
 
 ## 1. Product definition
@@ -244,5 +244,5 @@ The next technical work should follow a customer commitment, not precede it. The
 - Do not add a composite score, price, valuation, certification or claims layer to this product without a new decision record.
 - Keep the no-dependency/no-server posture for the demonstrator until authentication, storage and security are designed.
 - Keep `web/assessment.html` and `web/assets/assessment-data.js` generated; edit the source data or `scripts/build_assessment.py`, then run `build_all.py`.
-- Re-run Python and Node tests and browser checks after changes. The external runtime QA scripts used for the release are in `work/nxus-product-qa` in the working workspace; the repository tests are the durable gate.
+- Re-run Python and Node tests and browser checks after changes. Browser QA was run with a local headless Chrome harness outside the repository; the repository tests are the durable gate.
 - Do not deploy an illustrative page with a real customer name, claim or number. Mark synthetic records plainly.

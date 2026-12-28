@@ -2,7 +2,7 @@
 
 **Date:** 29 December 2026  
 **Status:** Strategy for the first commercial test, not a validated business plan.  
-**Live product:** https://nxus-pi.vercel.app/assessment.html
+**Live product:** https://nxus-pi.vercel.app/assessment
 
 ## 1. The decision
 
