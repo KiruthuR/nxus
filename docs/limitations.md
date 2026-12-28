@@ -4,11 +4,11 @@ This release is honest about what the current demonstrator cannot support and wh
 
 ## 1. Current demonstrator is an evidence and comparison layer
 
-What works today: three illustrative product profiles, four resource dimensions, 16 observations with evidence status and provenance, a comparison with explicit comparability rules, local feedback capture, and a synthetic shadow-price simulator.
+What works today: three illustrative product profiles, four resource dimensions, 16 observations with evidence status and provenance, a comparison with explicit comparability rules, local feedback capture, a synthetic shadow-price simulator, and the browser-side Evidence Room for one illustrative Kenyan coffee decision.
 
 What is not yet implemented:
 - Product-level and producer-level measurements.
-- Assessment scores, benchmarking and assessment records.
+- Assessment scores, benchmarking and independently verified assessment records. The Evidence Room has a transparent criterion-status assessment, but it is a demonstrator with synthetic direct records.
 - Environmental cost estimation and resource-adjusted valuation for products.
 - QR-linked product identity (only a clearly labelled concept page exists).
 - Exchange, allocation or governance mechanisms.
@@ -36,7 +36,7 @@ SoilGrids 2.0 is a global model; its documentation reports variation explained o
 
 ## 6. Assessment and valuation are in development
 
-Scoring, ranking, benchmarking and valuation are intended capabilities, not current features. The design commitments: dimension-specific indicators rather than an opaque composite; confidence and uncertainty shown; methods public and contestable; no market price confused with environmental cost or shadow price; certification delivered with independent accredited bodies, not by nxus alone. No product has been scored or valued. The simulator is synthetic; MVU is not money.
+Scoring, ranking, benchmarking and valuation are intended capabilities, not current features. The Evidence Room introduced a transparent criterion-status assessment for one illustrative coffee case; it is not a score, ranking or valuation and its direct records are synthetic. The design commitments: dimension-specific indicators rather than an opaque composite; confidence and uncertainty shown; methods public and contestable; no market price confused with environmental cost or shadow price; certification delivered with independent accredited bodies, not by nxus alone. No product has been scored or valued. The simulator is synthetic; MVU is not money.
 
 ## 7. No users, customers, pilots or partners yet
 
@@ -44,11 +44,15 @@ No evidence yet that the platform changes a decision. The customer discovery, pi
 
 ## 7a. The first compliance job is not yet met
 
-The EUDR asks for plot-level geolocation, a deforestation-free determination against a 31 December 2020 cut-off, legal production and a due-diligence statement. The demonstrator contains none of these fields, and nxus does not verify or certify. The first pilot starts with these fields, using an independent verifier; until then nxus cannot answer the EUDR question. EUDR traceability and due-diligence platforms are direct competitors for this job; nxus should start from their data or partner rather than claim to replace them.
+The EUDR asks for plot-level geolocation, a deforestation-free determination against a 31 December 2020 cut-off, legal production and a due-diligence statement. The public demonstrations contain none of these verified fields, and nxus does not verify or certify. The first pilot starts with these fields, using an independent verifier; until then nxus cannot answer the EUDR question. EUDR traceability and due-diligence platforms are direct competitors for this job; nxus should start from their data or partner rather than claim to replace them.
 
 ## 7b. Rights and governance are drafts, not a product
 
 No producer entitlement is offered. The contestability route is published but no assessment has been issued. No independent technical review is under contract. Attribution is not fully specified: the default is not to attribute historical degradation to the current farmer, but the rule must be stated before any claim. Time and discounting are not in the model. The legal form, contracting entity, data-processing terms and funding source for any entitlement are unresolved and require counsel.
+
+## 7c. The Evidence Room is a demonstrator, not a customer deployment
+
+The Evidence Room at `/assessment` is a working browser-side product demonstration, not an assessment of a real cooperative, buyer, lot or transaction. The cooperative, buyer, lot, direct records and custody trail are synthetic; the four World Bank indicators and the SAFIC sector estimate are real and cited. It has no accounts, roles, server, database, independent verification, legal review or production security review. Its form lets a user classify an added item as "verified"; that is a user-entered classification, not independent verification. Changes are stored only in the browser's localStorage and are not sent to a server. Locsafe code is not used; only product-record and event concepts were adapted. The product's validation state and proposed next steps are recorded in [docs/reconstruction/README.md](reconstruction/README.md).
 
 ## 8. Comparability is deliberately strict
 

@@ -19,6 +19,7 @@ SCRIPTS = [
     "build_treatise.py",
     "build_experience.py",
     "build_system_explorer.py",
+    "build_assessment.py",
 ]
 
 

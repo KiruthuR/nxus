@@ -1,0 +1,580 @@
+{
+  "meta": {
+    "id": "kenya-coffee-evidence-room",
+    "title": "Kenya coffee evidence room",
+    "version": "0.1.0",
+    "date": "2026-12-29",
+    "illustrative": true,
+    "notice": "Illustrative demonstration. The cooperative, buyer, lot and lot-level records are fictional. The public indicators are real and cited. Evidence status describes how a live case would classify each item; it is not a claim about a real producer.",
+    "commercialNote": "In a live pilot the exporting seller commissions the assessment, the buyer or lender defines the decision, and producers are not charged for access to their own records.",
+    "demonstratorNote": "Working demonstrator 0.1.0. Changes made in this browser are saved locally and are not sent to a server."
+  },
+  "case": {
+    "id": "case-nyeri-2026",
+    "seller": "Nyeri Highlands Coffee Cooperative (illustrative)",
+    "sellerRole": "Export-oriented cooperative",
+    "buyer": "European specialty roaster (illustrative)",
+    "buyerRole": "Prospective buyer",
+    "decision": {
+      "id": "buyer-2027-programme",
+      "type": "Sourcing decision",
+      "question": "Should the buyer include this cooperative in its 2027 EU-bound washed Arabica programme?",
+      "owner": "Buyer sourcing lead (illustrative)",
+      "timing": "Before the 2027 contracting round",
+      "scope": "One cooperative, one coffee product line and one decision."
+    },
+    "product": {
+      "name": "Washed Arabica AA",
+      "lot": "NH-2026-014",
+      "harvest": "2026 main crop",
+      "process": "Washed",
+      "volume": "12,000 kg parchment",
+      "origin": "Nyeri County, Kenya",
+      "supplyChainStages": [
+        "Production",
+        "Wet mill",
+        "Dry mill",
+        "Export"
+      ]
+    },
+    "productRecord": {
+      "productName": "Washed Arabica AA",
+      "productCategory": "Coffee",
+      "batchNumber": "NH-2026-014",
+      "manufacturerName": "Nyeri Highlands Coffee Cooperative (illustrative)",
+      "originCountry": "Kenya",
+      "currentStage": "Exporter",
+      "supplyChainStages": [
+        "Production",
+        "Wet mill",
+        "Dry mill",
+        "Export"
+      ],
+      "certifications": [],
+      "authenticationMethod": "Evidence record, not a digital passport"
+    },
+    "recordTrail": [
+      {
+        "id": "rt-1",
+        "date": "2026-04-18",
+        "type": "delivery",
+        "label": "Member cherry delivered",
+        "place": "Cooperative collection point",
+        "note": "Illustrative custody event"
+      },
+      {
+        "id": "rt-2",
+        "date": "2026-04-19",
+        "type": "processing",
+        "label": "Wet mill intake",
+        "place": "Cooperative wet mill",
+        "note": "Illustrative custody event"
+      },
+      {
+        "id": "rt-3",
+        "date": "2026-06-02",
+        "type": "storage",
+        "label": "Milled coffee stored",
+        "place": "Cooperative warehouse",
+        "note": "Illustrative custody event"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "src-wb-water",
+      "organisation": "World Bank",
+      "title": "Level of water stress: freshwater withdrawal as a proportion of available freshwater resources (ER.H2O.FWST.ZS)",
+      "url": "https://data.worldbank.org/indicator/ER.H2O.FWST.ZS?locations=KE",
+      "publicationDate": "2026-12-16",
+      "accessedAt": "2026-12-29",
+      "type": "Public statistic",
+      "method": "World Development Indicators, Kenya, indicator ER.H2O.FWST.ZS; value retrieved 29 December 2026.",
+      "notes": "National indicator. It is context for production and not a farm-level water-use measurement."
+    },
+    {
+      "id": "src-wb-forest",
+      "organisation": "World Bank",
+      "title": "Forest area (% of land area) (AG.LND.FRST.ZS)",
+      "url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=KE",
+      "publicationDate": "2026-12-16",
+      "accessedAt": "2026-12-29",
+      "type": "Public statistic",
+      "method": "World Development Indicators, Kenya, indicator AG.LND.FRST.ZS; value retrieved 29 December 2026.",
+      "notes": "National indicator. It is context for land and ecosystems and not a product-level land footprint."
+    },
+    {
+      "id": "src-wb-agri",
+      "organisation": "World Bank",
+      "title": "Agricultural land (% of land area) (AG.LND.AGRI.ZS)",
+      "url": "https://data.worldbank.org/indicator/AG.LND.AGRI.ZS?locations=KE",
+      "publicationDate": "2026-12-16",
+      "accessedAt": "2026-12-29",
+      "type": "Public statistic",
+      "method": "World Development Indicators, Kenya, indicator AG.LND.AGRI.ZS; value retrieved 29 December 2026.",
+      "notes": "National indicator. It is context for land use and not a production-unit measurement."
+    },
+    {
+      "id": "src-wb-irrigation",
+      "organisation": "World Bank",
+      "title": "Agricultural irrigated land (% of total agricultural land) (AG.LND.IRIG.AG.ZS)",
+      "url": "https://data.worldbank.org/indicator/AG.LND.IRIG.AG.ZS?locations=KE",
+      "publicationDate": "2026-12-16",
+      "accessedAt": "2026-12-29",
+      "type": "Public statistic",
+      "method": "World Development Indicators, Kenya, indicator AG.LND.IRIG.AG.ZS; value retrieved 29 December 2026.",
+      "notes": "National indicator. It is context for production resilience and not a farm-level measurement."
+    },
+    {
+      "id": "src-safic",
+      "organisation": "SAFIC Kenya Agri Atlas",
+      "title": "Coffee value chain in Kenya",
+      "url": "https://saficagriatlas.strathmore.edu/agristatistics/value-chains/coffee",
+      "publicationDate": "2026-12-28",
+      "accessedAt": "2026-12-29",
+      "type": "Sector data atlas",
+      "method": "Kenya Agri Atlas coffee value-chain page; page reports approximately 35% of the free-on-board price reaching smallholders and 80% of smallholder volume aggregated through cooperative unions.",
+      "notes": "Sector context and an estimate. It is not a price for this lot and not a validated willingness-to-pay measure."
+    },
+    {
+      "id": "src-coop-record",
+      "organisation": "Illustrative cooperative record",
+      "title": "Lot, production and governance records",
+      "url": null,
+      "publicationDate": "2026-12-15",
+      "accessedAt": "2026-12-29",
+      "type": "Self-reported record",
+      "method": "Synthetic record prepared to demonstrate the evidence workflow. It is not a real cooperative record or a verified document.",
+      "notes": "The source is fictional. The evidence status is shown as it would be for a self-reported record."
+    },
+    {
+      "id": "src-demo",
+      "organisation": "Illustrative demonstration record",
+      "title": "Synthetic plot, custody and governance register",
+      "url": null,
+      "publicationDate": "2026-12-15",
+      "accessedAt": "2026-12-29",
+      "type": "Illustrative record",
+      "method": "Synthetic data designed to show the assessment workflow. Coordinates and real identities are omitted.",
+      "notes": "Illustrative entries do not count toward a supported criterion."
+    },
+    {
+      "id": "src-engagement",
+      "organisation": "Illustrative engagement record",
+      "title": "Draft data-sharing and correction terms",
+      "url": null,
+      "publicationDate": "2026-12-15",
+      "accessedAt": "2026-12-29",
+      "type": "Draft record",
+      "method": "Synthetic draft prepared to demonstrate a governance check. It is not signed and has not been reviewed by counsel.",
+      "notes": "The draft is not a legal agreement."
+    },
+    {
+      "id": "src-none",
+      "organisation": "No reviewed source",
+      "title": "Not known",
+      "url": null,
+      "publicationDate": null,
+      "accessedAt": null,
+      "type": "Gap",
+      "method": "No measurement, document or reviewed record is present.",
+      "notes": "A gap is shown as a gap. It is not zero and not a pass."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "origin",
+      "name": "Origin and provenance",
+      "description": "Can the buyer trace this lot to a defined producer, production unit and custody chain?",
+      "evidenceIds": [
+        "ev-lot-origin",
+        "ev-plot-map",
+        "ev-custody"
+      ],
+      "nextEvidence": "Independently verify the production-unit map, lot identity and custody events."
+    },
+    {
+      "id": "production",
+      "name": "Production conditions",
+      "description": "Is there direct evidence about soil, water, shade and management conditions at the production unit?",
+      "evidenceIds": [
+        "ev-soil",
+        "ev-water-source",
+        "ev-shade-cover"
+      ],
+      "nextEvidence": "Sample and analyse soil; verify the water source, recirculation and shade-tree measurements."
+    },
+    {
+      "id": "ecological",
+      "name": "Ecological dependency",
+      "description": "What is known about the ecological conditions that shape production and future capacity?",
+      "evidenceIds": [
+        "ev-water-context",
+        "ev-forest-context",
+        "ev-agri-context",
+        "ev-irrigation-context",
+        "ev-shade-cover"
+      ],
+      "nextEvidence": "Add production-unit water and soil measurements; use the national indicators only as context."
+    },
+    {
+      "id": "compliance",
+      "name": "Compliance readiness",
+      "description": "Is there enough evidence for the buyer's EU-bound due-diligence requirements?",
+      "evidenceIds": [
+        "ev-plot-map",
+        "ev-land-tenure",
+        "ev-eudr"
+      ],
+      "nextEvidence": "Obtain an independent plot-level deforestation-free and legality check for the relevant plots."
+    },
+    {
+      "id": "governance",
+      "name": "Participation and data governance",
+      "description": "Are the data-sharing terms, consent and correction route real and usable?",
+      "evidenceIds": [
+        "ev-consent",
+        "ev-correction"
+      ],
+      "nextEvidence": "Execute signed data terms and test the correction route with the cooperative."
+    },
+    {
+      "id": "commercial",
+      "name": "Commercial context",
+      "description": "Is the lot material and is the buyer's decision sufficiently defined to assess?",
+      "evidenceIds": [
+        "ev-producer-share",
+        "ev-lot-volume"
+      ],
+      "nextEvidence": "Confirm the buyer programme criteria, offtake terms and the lot's commercial materiality."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-water-context",
+      "title": "National water-stress context",
+      "criterionIds": [
+        "ecological"
+      ],
+      "status": "verified",
+      "level": "context",
+      "scope": "Country",
+      "value": 33.23990107,
+      "displayValue": "33.2%",
+      "unit": "% of available freshwater resources",
+      "period": "2022",
+      "geography": "Kenya",
+      "method": "World Bank World Development Indicators, ER.H2O.FWST.ZS; retrieved 29 December 2026.",
+      "sourceId": "src-wb-water",
+      "limitations": "National indicator. It does not measure the water use or water risk of this cooperative, lot or farm.",
+      "whatItMeans": "Country-level context for water stress, not a product measurement."
+    },
+    {
+      "id": "ev-forest-context",
+      "title": "National forest-cover context",
+      "criterionIds": [
+        "ecological"
+      ],
+      "status": "verified",
+      "level": "context",
+      "scope": "Country",
+      "value": 6.62673874122022,
+      "displayValue": "6.6%",
+      "unit": "% of land area",
+      "period": "2024",
+      "geography": "Kenya",
+      "method": "World Bank World Development Indicators, AG.LND.FRST.ZS; retrieved 29 December 2026.",
+      "sourceId": "src-wb-forest",
+      "limitations": "National indicator. It is not a measure of the vegetation, shade or land footprint of this lot.",
+      "whatItMeans": "Country-level context for land and ecosystems, not a product-level observation."
+    },
+    {
+      "id": "ev-agri-context",
+      "title": "National agricultural-land context",
+      "criterionIds": [
+        "ecological"
+      ],
+      "status": "verified",
+      "level": "context",
+      "scope": "Country",
+      "value": 50.0384588899601,
+      "displayValue": "50.0%",
+      "unit": "% of land area",
+      "period": "2024",
+      "geography": "Kenya",
+      "method": "World Bank World Development Indicators, AG.LND.AGRI.ZS; retrieved 29 December 2026.",
+      "sourceId": "src-wb-agri",
+      "limitations": "National indicator. It does not show land use at the production unit.",
+      "whatItMeans": "Country-level context for land use, not a production-unit measurement."
+    },
+    {
+      "id": "ev-irrigation-context",
+      "title": "National irrigation context",
+      "criterionIds": [
+        "ecological"
+      ],
+      "status": "verified",
+      "level": "context",
+      "scope": "Country",
+      "value": 0.991868945316129,
+      "displayValue": "1.0%",
+      "unit": "% of agricultural land",
+      "period": "2024",
+      "geography": "Kenya",
+      "method": "World Bank World Development Indicators, AG.LND.IRIG.AG.ZS; retrieved 29 December 2026.",
+      "sourceId": "src-wb-irrigation",
+      "limitations": "National indicator. It does not show whether this cooperative or production unit irrigates.",
+      "whatItMeans": "Country-level context for production resilience, not a farm-level observation."
+    },
+    {
+      "id": "ev-producer-share",
+      "title": "Smallholder share of the free-on-board price",
+      "criterionIds": [
+        "commercial"
+      ],
+      "status": "reported",
+      "level": "context",
+      "scope": "Sector",
+      "value": 35,
+      "displayValue": "About 35%",
+      "unit": "% of free-on-board price (sector estimate)",
+      "period": "2026",
+      "geography": "Kenya",
+      "method": "SAFIC Kenya Agri Atlas coffee value-chain page; page reports approximately 35% reaching smallholders and 80% of smallholder volume aggregated through cooperative unions.",
+      "sourceId": "src-safic",
+      "limitations": "Sector estimate. It is not a farm gate price, lot price or validated willingness-to-pay measure.",
+      "whatItMeans": "Context for why value distribution matters. It is not evidence of a price for this lot."
+    },
+    {
+      "id": "ev-lot-volume",
+      "title": "Lot volume and harvest",
+      "criterionIds": [
+        "commercial"
+      ],
+      "status": "reported",
+      "level": "direct",
+      "scope": "Lot",
+      "value": 12000,
+      "displayValue": "12,000 kg parchment",
+      "unit": "kg parchment",
+      "period": "2026 main crop",
+      "geography": "Nyeri County, Kenya",
+      "method": "Cooperative lot record; no warehouse or export reconciliation reviewed.",
+      "sourceId": "src-coop-record",
+      "limitations": "Self-reported. Volume, quality and identity have not been independently reconciled.",
+      "whatItMeans": "The lot is material enough to warrant a decision, but the volume is not yet verified."
+    },
+    {
+      "id": "ev-lot-origin",
+      "title": "Lot origin and production-unit mapping",
+      "criterionIds": [
+        "origin"
+      ],
+      "status": "reported",
+      "level": "direct",
+      "scope": "Lot",
+      "value": null,
+      "displayValue": "Lot NH-2026-014; three production units; Nyeri County",
+      "unit": null,
+      "period": "2026 main crop",
+      "geography": "Nyeri County, Kenya",
+      "method": "Cooperative lot record; production-unit mapping not independently reviewed.",
+      "sourceId": "src-coop-record",
+      "limitations": "Self-reported. The buyer cannot yet rely on the origin claim as independently verified.",
+      "whatItMeans": "A clear claim map exists, but it is not yet a verified origin record."
+    },
+    {
+      "id": "ev-plot-map",
+      "title": "Production-unit map",
+      "criterionIds": [
+        "origin",
+        "compliance"
+      ],
+      "status": "illustrative",
+      "level": "direct",
+      "scope": "Production unit",
+      "value": null,
+      "displayValue": "Three demonstration polygons; coordinates omitted",
+      "unit": null,
+      "period": "2026",
+      "geography": "Nyeri County, Kenya",
+      "method": "Synthetic plot register created for this demonstration; no real coordinates or identities are included.",
+      "sourceId": "src-demo",
+      "limitations": "Illustrative only. It does not establish a real location, tenure or deforestation-free status.",
+      "whatItMeans": "A live case would require an accepted plot or plot-group map and independent checks."
+    },
+    {
+      "id": "ev-soil",
+      "title": "Production-unit soil condition",
+      "criterionIds": [
+        "production"
+      ],
+      "status": "unknown",
+      "level": "direct",
+      "scope": "Production unit",
+      "value": null,
+      "displayValue": "No farm-level soil measurement",
+      "unit": null,
+      "period": null,
+      "geography": "Nyeri County, Kenya",
+      "method": "No reviewed sample, laboratory result or method is present.",
+      "sourceId": "src-none",
+      "limitations": "A gap. It is not zero, low risk or a pass.",
+      "whatItMeans": "Soil condition at the production unit is not known from this record."
+    },
+    {
+      "id": "ev-water-source",
+      "title": "Wet-mill water source and recirculation",
+      "criterionIds": [
+        "production"
+      ],
+      "status": "reported",
+      "level": "direct",
+      "scope": "Cooperative",
+      "value": null,
+      "displayValue": "Shared river intake; recirculation system installed in 2025",
+      "unit": null,
+      "period": "2025",
+      "geography": "Nyeri County, Kenya",
+      "method": "Cooperative record; no permit, abstraction log or metered data reviewed.",
+      "sourceId": "src-coop-record",
+      "limitations": "Self-reported. The water source and recirculation claim are not independently verified.",
+      "whatItMeans": "A useful claim to test with permits and measurements, not a verified water assessment."
+    },
+    {
+      "id": "ev-shade-cover",
+      "title": "Shade-tree canopy estimate",
+      "criterionIds": [
+        "production",
+        "ecological"
+      ],
+      "status": "reported",
+      "level": "direct",
+      "scope": "Production unit",
+      "value": 18,
+      "displayValue": "About 18% canopy cover",
+      "unit": "% (unverified estimate)",
+      "period": "2026",
+      "geography": "Nyeri County, Kenya",
+      "method": "Cooperative field note; walk-through estimate, not a standardized canopy or biodiversity measurement.",
+      "sourceId": "src-coop-record",
+      "limitations": "Self-reported and estimated. It is not a measured carbon, biodiversity or yield assessment.",
+      "whatItMeans": "A claim about shade management that needs an agreed measurement method."
+    },
+    {
+      "id": "ev-land-tenure",
+      "title": "Land tenure and legality documents",
+      "criterionIds": [
+        "compliance"
+      ],
+      "status": "reported",
+      "level": "direct",
+      "scope": "Cooperative",
+      "value": null,
+      "displayValue": "Land title and cooperative lease documents listed",
+      "unit": null,
+      "period": "2026",
+      "geography": "Nyeri County, Kenya",
+      "method": "Cooperative document register; documents have not been reviewed by nxus or counsel.",
+      "sourceId": "src-coop-record",
+      "limitations": "Self-reported. Legal title, tenure and production legality have not been verified.",
+      "whatItMeans": "A live due-diligence process would need to review the documents and local law."
+    },
+    {
+      "id": "ev-eudr",
+      "title": "EUDR deforestation-free determination",
+      "criterionIds": [
+        "compliance"
+      ],
+      "status": "unknown",
+      "level": "direct",
+      "scope": "Production unit",
+      "value": null,
+      "displayValue": "No determination on record",
+      "unit": null,
+      "period": null,
+      "geography": "Nyeri County, Kenya",
+      "method": "Requires plot or plot-group geolocation, land-use change against the 31 December 2020 cut-off, legality and chain of custody; independent verification is not recorded.",
+      "sourceId": "src-none",
+      "limitations": "A gap. This is not a legal due-diligence statement or a certification.",
+      "whatItMeans": "The buyer cannot rely on this record for an EUDR determination."
+    },
+    {
+      "id": "ev-custody",
+      "title": "Custody event trail",
+      "criterionIds": [
+        "origin"
+      ],
+      "status": "illustrative",
+      "level": "direct",
+      "scope": "Lot",
+      "value": null,
+      "displayValue": "Three illustrative events: cherry delivery, wet mill, warehouse",
+      "unit": null,
+      "period": "2026",
+      "geography": "Nyeri County, Kenya",
+      "method": "Synthetic event trail adapted from the Locsafe shipment/event vocabulary; no independent audit or chain anchor is present.",
+      "sourceId": "src-demo",
+      "limitations": "Illustrative only. The events are not an independently audited chain of custody.",
+      "whatItMeans": "The shape of a custody record is visible, but the events are not yet evidence a buyer can rely on."
+    },
+    {
+      "id": "ev-consent",
+      "title": "Data-sharing terms and consent",
+      "criterionIds": [
+        "governance"
+      ],
+      "status": "reported",
+      "level": "direct",
+      "scope": "Engagement",
+      "value": null,
+      "displayValue": "Draft terms for a buyer assessment; correction route identified",
+      "unit": null,
+      "period": "2026",
+      "geography": "Kenya",
+      "method": "Illustrative engagement record; the draft is not signed and has not been reviewed by counsel.",
+      "sourceId": "src-engagement",
+      "limitations": "Draft only. Consent, purpose, retention and cross-border terms are not final.",
+      "whatItMeans": "Data participation is being designed, but there is not yet a signed agreement."
+    },
+    {
+      "id": "ev-correction",
+      "title": "Producer correction route",
+      "criterionIds": [
+        "governance"
+      ],
+      "status": "illustrative",
+      "level": "direct",
+      "scope": "Engagement",
+      "value": null,
+      "displayValue": "Correction route documented in the demonstration",
+      "unit": null,
+      "period": "2026",
+      "geography": "Kenya",
+      "method": "Synthetic process record; no live challenge has been tested.",
+      "sourceId": "src-demo",
+      "limitations": "Illustrative only. A live case must test access, response time and escalation.",
+      "whatItMeans": "A correction route is part of the design and would need to be tested in the pilot."
+    }
+  ],
+  "activity": [
+    {
+      "at": "2026-12-15T09:00:00Z",
+      "type": "case.created",
+      "label": "Case opened",
+      "detail": "Buyer sourcing assessment for one coffee product line."
+    },
+    {
+      "at": "2026-12-15T09:15:00Z",
+      "type": "case.scoped",
+      "label": "Decision scoped",
+      "detail": "2027 EU-bound washed Arabica programme."
+    },
+    {
+      "at": "2026-12-16T11:30:00Z",
+      "type": "record.imported",
+      "label": "Cooperative records and public indicators loaded",
+      "detail": "Evidence statuses and source records recorded for review."
+    }
+  ]
+}

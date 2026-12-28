@@ -185,7 +185,7 @@ def test_generated_pages_exist_and_are_current() -> None:
     assert (ROOT / "docs" / "archive" / "pitch-deck.html").exists()
     assert (ROOT / "docs" / "archive" / "product-passport-concept.html").exists()
 
-    for css in ["field.css", "coffee.css", "experience.css"]:
+    for css in ["field.css", "coffee.css", "experience.css", "assessment.css"]:
         text = (WEB / "assets" / css).read_text(encoding="utf-8")
         assert "@import" not in text
         assert "fonts.googleapis" not in text
@@ -210,6 +210,59 @@ def test_generated_pages_exist_and_are_current() -> None:
 
     assert "Nairobi" in home
     assert (ROOT / "docs" / "east-africa-context.md").exists()
+
+
+def test_assessment_case_and_page() -> None:
+    case = json.loads((ROOT / "data" / "assessment" / "kenya-coffee.json").read_text(encoding="utf-8"))
+    assert case["meta"]["illustrative"] is True
+    assert case["case"]["decision"]["question"]
+    assert case["case"]["productRecord"]["batchNumber"] == "NH-2026-014"
+    assert len(case["case"]["recordTrail"]) == 3
+
+    source_ids = {source["id"] for source in case["sources"]}
+    criterion_ids = {criterion["id"] for criterion in case["criteria"]}
+    evidence_ids = {item["id"] for item in case["evidence"]}
+    assert len(evidence_ids) == len(case["evidence"]) == 16
+    assert {"src-none", "src-wb-water", "src-safic"} <= source_ids
+
+    for item in case["evidence"]:
+        assert item["status"] in STATUSES, item["id"]
+        assert item["level"] in {"direct", "context"}, item["id"]
+        assert item["sourceId"] in source_ids, item["id"]
+        assert "limitations" in item and item["limitations"], item["id"]
+        for criterion_id in item["criterionIds"]:
+            assert criterion_id in criterion_ids, (item["id"], criterion_id)
+        if item["status"] == "unknown":
+            assert item["value"] is None, item["id"]
+            assert item["sourceId"] == "src-none", item["id"]
+        if item["status"] == "verified":
+            assert item["sourceId"] != "src-none", item["id"]
+            assert item["method"], item["id"]
+            assert item["value"] is not None, item["id"]
+
+    for criterion in case["criteria"]:
+        assert criterion["nextEvidence"], criterion["id"]
+        for evidence_id in criterion["evidenceIds"]:
+            assert evidence_id in evidence_ids, (criterion["id"], evidence_id)
+
+    page = (WEB / "assessment.html").read_text(encoding="utf-8")
+    for phrase in [
+        "nxus evidence room",
+        "Know what the record supports",
+        "Illustrative demonstration",
+        "Review the ledger",
+        "Decision memo",
+        "assessment-data.js",
+        "assessment-logic.js",
+        "assessment.js",
+        "assessment.css",
+    ]:
+        assert phrase in page, phrase
+    assert "fonts.googleapis" not in page and "cdn." not in page
+    assert (WEB / "assets" / "assessment-data.js").exists()
+    assert "window.nxus_ASSESSMENT" in (WEB / "assets" / "assessment-data.js").read_text(encoding="utf-8")
+    assert "assessment.html" in (WEB / "index.html").read_text(encoding="utf-8")
+    assert "assessment.html" in (WEB / "for-business.html").read_text(encoding="utf-8")
 
 
 def test_public_site_has_no_prominent_negative_capability_statements() -> None:

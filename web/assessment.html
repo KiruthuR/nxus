@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evidence room — nxus</title>
+  <meta name="description" content="A working evidence and assessment space for one Kenyan coffee lot, showing source, status, gaps and the decision the record can support.">
+  <meta name="theme-color" content="#f3eddf">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Evidence room — nxus">
+  <meta property="og:description" content="A working evidence and assessment space for one Kenyan coffee lot, showing source, status, gaps and the decision the record can support.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script src="assets/theme.js"></script>
+  <link rel="stylesheet" href="assets/tokens.css">
+  <link rel="stylesheet" href="assets/lens.css">
+  <link rel="stylesheet" href="assets/field.css">
+  <link rel="stylesheet" href="assets/assessment.css">
+  <script src="assets/lens-data.js" defer></script>
+  <script src="assets/compare-logic.js" defer></script>
+  <script src="assets/lens.js" defer></script>
+  <script src="assets/field.js" defer></script>
+  <script src="assets/assessment-data.js" defer></script><script src="assets/assessment-logic.js" defer></script><script src="assets/assessment.js" defer></script>
+</head>
+<body class="assessment-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="index.html" aria-label="nxus home">
+      <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+  <circle cx="20" cy="20" r="17.4" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-width=".8"/>
+  <path d="M20 3.8V9.8M20 30.2V36.2M3.8 20H9.8M30.2 20H36.2" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M20 9.5L24 20L20 30.5L16 20Z" fill="currentColor" fill-opacity=".9"/>
+  <path d="M20 20L30 16.7L20 23.3L10 26.6Z" fill="none" stroke="currentColor" stroke-width=".8" opacity=".55"/>
+</svg>
+      <span>nxus</span>
+      <span class="brand__sub">open economic intelligence</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false">Menu</button>
+    <nav class="nav" id="primary-nav" aria-label="Primary">
+      <a href="platform.html">Platform</a>
+      <a href="explore.html">Explore</a>
+      <a href="for-business.html" aria-current="page">For business</a>
+      <a href="stakeholder-rights.html">Rights</a>
+      <a href="about.html">About</a>
+    </nav>
+    <div class="topbar__actions">
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to Instrument dark mode" title="Switch to Instrument dark mode">
+        <span class="theme-toggle__icon" aria-hidden="true"></span>
+        <span class="theme-toggle__label">Instrument</span>
+      </button>
+      <a class="navcta" href="contact.html">Discuss a pilot</a>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="assessment-hero">
+  <div class="wrap">
+    <p class="eyebrow">nxus evidence room · illustrative demonstration</p>
+    <h1>Know what the record supports.</h1>
+    <p class="lede">A working evidence and assessment space for one Kenyan coffee lot. Review what is sourced, what is still a claim and what the buyer's decision still requires.</p>
+    <p class="assessment-notice">Illustrative demonstration. The cooperative, buyer, lot and lot-level records are fictional. The public indicators are real and cited. Evidence status describes how a live case would classify each item; it is not a claim about a real producer.</p>
+    
+    <div class="assessment-case-line">
+      <div><span class="assessment-micro">Seller</span><p>Nyeri Highlands Coffee Cooperative (illustrative)</p></div>
+      <div><span class="assessment-micro">Buyer</span><p>European specialty roaster (illustrative)</p></div>
+      <div><span class="assessment-micro">Product</span><p>Washed Arabica AA · lot NH-2026-014</p></div>
+      <div><span class="assessment-micro">Decision</span><p>Sourcing decision</p></div>
+    </div>
+    <div class="assessment-hero-actions">
+      <button class="btn" type="button" data-open-tab="evidence">Review the ledger</button>
+      <button class="btn btn--ghost" type="button" data-open-tab="decision">Read the decision memo</button>
+    </div>
+  </div>
+</section>
+
+<div class="wrap assessment-shell">
+  <div class="assessment-layout">
+    <aside class="assessment-rail" id="assessment-rail" aria-label="Case record">
+      <p class="assessment-loading">Loading the case record…</p>
+    </aside>
+
+    <div class="assessment-main">
+      <div class="assessment-toolbar">
+        <div class="assessment-tabs" role="tablist" aria-label="Evidence room sections">
+          <button class="assessment-tab" type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0" data-tab="overview">Overview</button>
+          <button class="assessment-tab" type="button" role="tab" id="tab-evidence" aria-controls="panel-evidence" aria-selected="false" tabindex="-1" data-tab="evidence">Evidence ledger</button>
+          <button class="assessment-tab" type="button" role="tab" id="tab-assessment" aria-controls="panel-assessment" aria-selected="false" tabindex="-1" data-tab="assessment">Assessment</button>
+          <button class="assessment-tab" type="button" role="tab" id="tab-decision" aria-controls="panel-decision" aria-selected="false" tabindex="-1" data-tab="decision">Decision memo</button>
+          <button class="assessment-tab" type="button" role="tab" id="tab-method" aria-controls="panel-method" aria-selected="false" tabindex="-1" data-tab="method">Method</button>
+        </div>
+        <p class="assessment-save-state" id="assessment-save-state" role="status" aria-live="polite"></p>
+      </div>
+
+      <section class="assessment-panel" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0"></section>
+      <section class="assessment-panel" id="panel-evidence" role="tabpanel" aria-labelledby="tab-evidence" tabindex="0" hidden></section>
+      <section class="assessment-panel" id="panel-assessment" role="tabpanel" aria-labelledby="tab-assessment" tabindex="0" hidden></section>
+      <section class="assessment-panel" id="panel-decision" role="tabpanel" aria-labelledby="tab-decision" tabindex="0" hidden></section>
+      <section class="assessment-panel" id="panel-method" role="tabpanel" aria-labelledby="tab-method" tabindex="0" hidden>
+        
+<div class="assessment-method">
+  <p class="field-kicker">How to read this room</p>
+  <h2 class="assessment-h2">Evidence is classified before it is used.</h2>
+  <p>The room separates what is sourced from what is claimed, what is illustrative and what is not known. It also separates country-level context from direct records about the lot or production unit.</p>
+
+  <div class="assessment-method-grid">
+    <div>
+      <h3>Evidence labels</h3>
+      <p><span class="badge badge--verified">Verified source</span> A documented source or statistic reviewed and cited with scope, period and limitations.</p>
+      <p><span class="badge badge--reported">Reported claim</span> Supplied by a seller, cooperative or buyer but not independently verified.</p>
+      <p><span class="badge badge--illustrative">Illustrative</span> Synthetic demonstration material. It does not count toward a supported criterion.</p>
+      <p><span class="badge badge--unknown">Not known</span> No reviewed source or measurement is present. A gap is not zero and not a pass.</p>
+    </div>
+    <div>
+      <h3>Direct and context</h3>
+      <p><strong>Direct</strong> evidence describes the lot, production unit, cooperative or engagement. <strong>Context</strong> describes a country, region or sector and cannot support a claim about this lot on its own.</p>
+      <h3>The criterion rule</h3>
+      <p>A criterion is <strong>supported</strong> when it has at least one direct verified item. It is <strong>conditional</strong> when it has a direct reported claim but no direct verification. It is <strong>not yet supported</strong> when it has only illustrative or unknown direct items.</p>
+      <p>There is no composite score. The output is a structured position, a decision memo and a list of conditions.</p>
+    </div>
+  </div>
+
+  <div class="assessment-method-notes">
+    <h3>What this demonstration is</h3>
+    <p>This is a working demonstration of the evidence workflow, not a live assessment of a real cooperative, lot or buyer. The cooperative, buyer, product record and direct records are synthetic. The four World Bank indicators and the SAFIC sector estimate are real and linked in the ledger.</p>
+    <p>The room records claims and source status; it does not certify, verify, price or value a product. A live pilot would require signed data terms, appropriate verification and Kenyan counsel review.</p>
+    <p>The browser stores edits only in local storage. Clearing the browser data or pressing <em>Reset demonstration</em> restores the synthetic case.</p>
+  </div>
+
+  <p class="assessment-method-links"><a href="methodology.html">Read the nxus methodology</a> · <a href="for-business.html">See the business proposition</a></p>
+</div>
+      </section>
+    </div>
+  </div>
+
+  <noscript>
+    <p class="assessment-noscript">This evidence room needs JavaScript to show the case and its working controls. The case and method are also described in the product documentation.</p>
+  </noscript>
+
+  <section class="assessment-cta" aria-labelledby="assessment-cta-title">
+    <p class="field-kicker">A focused pilot</p>
+    <h2 id="assessment-cta-title">A record your buyer can use.</h2>
+    <p>One coffee product line, one live decision, one sourced evidence record. Start with a scoped 90-day pilot.</p>
+    <p class="assessment-pilot-note">Pilot model: the exporting seller commissions the assessment; the buyer or lender defines the decision; producer-level cooperatives and individual producers are not charged for access to their own records.</p>
+    <div class="field-actions">
+      <a class="btn" href="contact.html">Discuss a pilot</a>
+      <a class="btn btn--ghost" href="for-business.html">See the business proposition</a>
+    </div>
+  </section>
+</div>
+</main>
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <a class="brand" href="index.html" aria-label="nxus home"><svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+  <circle cx="20" cy="20" r="17.4" fill="none" stroke="currentColor" stroke-width="1.2"/>
+  <circle cx="20" cy="20" r="11" fill="none" stroke="currentColor" stroke-opacity=".3" stroke-width=".8"/>
+  <path d="M20 3.8V9.8M20 30.2V36.2M3.8 20H9.8M30.2 20H36.2" stroke="currentColor" stroke-width="1.2"/>
+  <path d="M20 9.5L24 20L20 30.5L16 20Z" fill="currentColor" fill-opacity=".9"/>
+  <path d="M20 20L30 16.7L20 23.3L10 26.6Z" fill="none" stroke="currentColor" stroke-width=".8" opacity=".55"/>
+</svg><span>nxus</span></a>
+      <p>Economic intelligence for the conditions behind products, beginning in East Africa.</p>
+    </div>
+    <div class="footer__col">
+      <h2>Explore</h2>
+      <ul>
+        <li><a href="assessment.html">Evidence room</a></li>
+        <li><a href="explore.html">Product library</a></li>
+        <li><a href="experience.html">System explorer</a></li>
+        <li><a href="coffee-record.html">Coffee record</a></li>
+        <li><a href="compare.html">Compare products</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h2>Company</h2>
+      <ul>
+        <li><a href="for-business.html">For business</a></li>
+        <li><a href="stakeholder-rights.html">Rights</a></li>
+        <li><a href="about.html">About nxus</a></li>
+        <li><a href="contact.html">Contact and pilots</a></li>
+        <li><a href="https://github.com/KiruthuR/nxus" rel="noopener noreferrer">Repository</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h2>Research</h2>
+      <ul>
+        <li><a href="research.html">Research programme</a></li>
+        <li><a href="methodology.html">Methodology</a></li>
+        <li><a href="reconsidering-value.html">Reconsidering Value</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <p>© 2026 nxus. Code MIT; documentation and data CC BY 4.0. Local fonts and assets; no third-party trackers.</p>
+  </div>
+</footer>
+</body>
+</html>
