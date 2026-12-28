@@ -6,9 +6,9 @@ nxus is a Nairobi-based public-benefit business building economic intelligence i
 
 **Canonical source:** this GitHub repository, branch `main`. The authoritative-sources register is [AUTHORITATIVE-SOURCES.md](AUTHORITATIVE-SOURCES.md). Preview branches are not canonical until merged.
 
-**Stage:** early-stage Kenyan venture with a working demonstrator. The public site presents the client proposition, three illustrative product profiles, an economic system explorer and a coffee record. The first commercial engagement is a Kenyan coffee pilot in preparation. The full maturity and risk record is in [docs/limitations.md](docs/limitations.md), [docs/decisions.md](docs/decisions.md) and [docs/east-africa-context.md](docs/east-africa-context.md).
+**Stage:** early-stage Kenyan venture with a working product demonstrator. The public site presents the client proposition, the [Evidence Room](https://nxus-pi.vercel.app/assessment.html), three illustrative product profiles, an economic system explorer and a coffee record. The first commercial engagement — a paid Kenyan coffee pilot — is being pursued; no customer, paid pilot or partnership is recorded. The full maturity and risk record is in [docs/limitations.md](docs/limitations.md), [docs/decisions.md](docs/decisions.md) and [docs/east-africa-context.md](docs/east-africa-context.md).
 
-**Live demonstrator:** https://nxus-pi.vercel.app · **Repository:** https://github.com/KiruthuR/nxus
+**Live demonstrator:** https://nxus-pi.vercel.app · **Evidence Room:** https://nxus-pi.vercel.app/assessment.html · **Repository:** https://github.com/KiruthuR/nxus · **Changelog:** [CHANGELOG.md](CHANGELOG.md)
 
 ---
 
@@ -42,8 +42,9 @@ No right is currently issued or offered. The framework is at research and develo
 
 ## What works today
 
-The public demonstrator at `/explore` contains:
+The public site contains:
 
+- **Evidence Room** at `/assessment`: a working buyer-decision product for one illustrative Kenyan coffee lot. It has 16 evidence items, six criteria, an editable ledger, a transparent assessment rule, a decision memo, local persistence and JSON export. Four World Bank indicators and one SAFIC sector estimate are real and cited; the cooperative, buyer, lot and direct records are synthetic. See [docs/reconstruction](docs/reconstruction/README.md).
 - **Three illustrative product profiles:** coffee (Highland Roast), cotton apparel (Field Cotton Tee) and cocoa (Dark Chocolate 70%). Brands and products are fictional; they are placed in real producing regions: Yirgacheffe (Ethiopia), Gujarat (India) and Ashanti (Ghana).
 - **Four resource dimensions:** water, soil, land and ecosystems, production resilience.
 - **16 observations** in `data/lens/observations.json`: **13 verified** sourced indicators (World Bank WDI; one ISRIC SoilGrids 2.0 modelled estimate), **1 reported** producer claim and **2 explicit gaps**, all accessed 16 December 2026.
@@ -65,7 +66,7 @@ The site uses **The Field** as its base identity: warm paper, editorial serif ty
 
 Commercial customers — exporters, brands, manufacturers, retailers, importers, lenders and insurers — would pay for product and supplier assessment, data integration, benchmarking, reporting and platform access. Producers are not charged for access to their own data, and participation is not conditional on surrendering data rights. The business model also intends to test a stakeholder-right framework; no right is issued yet.
 
-The first market is **Kenyan coffee**: a Kenyan cooperative or exporter, working with a Kenyan buyer or lender. The first pilot is a fixed-fee, 90-day engagement on one product line and one region. It starts with origin, production context and data-sharing terms; where the buyer is EU-bound it adds the EUDR evidence fields and an independent verifier. It is not a due-diligence statement or a certification. Channels are mobile-first (USSD/SMS, cooperative or field agent, mobile web), with QR later. Pricing hypotheses are being tested and are not published as a rate card.
+The first market is **Kenyan coffee**: a Kenyan cooperative or exporter, working with a Kenyan buyer or lender. The exporting seller is the initial payer hypothesis; the buyer or lender defines the decision; producer-level cooperatives and individual producers are not charged for access to their own records. The first pilot is a fixed-fee, 90-day engagement on one product line and one region. It starts with origin, production context and data-sharing terms; where the buyer is EU-bound it adds the EUDR evidence fields and an independent verifier. It is not a due-diligence statement or a certification. Channels are mobile-first (USSD/SMS, cooperative or field agent, mobile web), with QR later. Pricing hypotheses are being tested and are not published as a rate card.
 
 ## Repository map
 
@@ -80,6 +81,7 @@ nxus/
 │   ├── product-*.html         three evidence profiles (generated)
 │   ├── experience.html        economic system explorer (Field-styled; preserved from PR #1)
 │   ├── coffee-record.html     interactive coffee record
+│   ├── assessment.html        Evidence Room product (generated)
 │   ├── compare.html           evidence comparison
 │   ├── for-business.html      commercial proposition and first pilot
 │   ├── research.html          research framework and programme
@@ -90,17 +92,19 @@ nxus/
 │   ├── valuation.html         valuation research prototype and synthetic simulator
 │   ├── about.html · contact.html · lab.html (redirect)
 │   ├── deck.html · passport-coffee.html  redirects to archived historical material
-│   ├── assets/                tokens.css · lens.css · field.css · coffee.css · experience.css · theme.js · field.js · coffee.js · experience.js · fonts/
+│   ├── assets/                tokens.css · lens.css · field.css · coffee.css · experience.css · assessment.css · theme.js · field.js · coffee.js · experience.js · assessment.js · assessment-logic.js · assessment-data.js · fonts/
 │   └── app/                   synthetic valuation simulator
 ├── data/lens/                 products, regions, dimensions, observations, relationships, sources
+├── data/assessment/           illustrative Kenyan coffee Evidence Room case
 ├── data/                      synthetic fixtures for the simulator and value model
 ├── docs/sources/              authoritative source copies, including the treatise
 ├── docs/archive/              historical partner deck and product-passport concept
+├── docs/reconstruction/       co-founder handoff, strategy, technical and deployment record
 ├── docs/website-content-standard.md  client-facing content and disclosure rules
-├── scripts/                   build_lens.py · build_site.py · fieldify.py · build_field_pages.py · build_treatise.py · build_experience.py · build_system_explorer.py · templates/ · check_links.py
+├── scripts/                   build_lens.py · build_site.py · fieldify.py · build_field_pages.py · build_treatise.py · build_experience.py · build_system_explorer.py · build_assessment.py · templates/ · check_links.py
 ├── docs/                      east-africa-context · evidence-model · data-model · market-and-competition · roadmap · limitations · decisions · data-governance · 02-model · research-foundations
 ├── engine/ · models/ · tests/  value model and tests
-└── web/assets/tests/          comparability tests
+└── web/assets/tests/          comparability and Evidence Room logic tests
 ```
 
 ## Run, build and test
@@ -120,10 +124,12 @@ python scripts/build_field_pages.py
 python scripts/build_treatise.py
 python scripts/build_experience.py
 python scripts/build_system_explorer.py
+python scripts/build_assessment.py
 
 # tests
-python tests/test_lens_data.py                 # 9 tests: data, evidence rules, pages, brand lower-case, content discipline
+python tests/test_lens_data.py                 # 10 tests: data, evidence rules, pages, brand lower-case, content discipline
 node web/assets/tests/compare-logic.test.js    # 13 checks: comparability rules
+node web/assets/tests/assessment-logic.test.js # 11 checks: Evidence Room assessment rules
 python tests/test_models.py                    # 13 tests
 python engine/tests/test_lp.py                 # 5 tests
 python engine/tests/test_engine.py             # 7 tests
@@ -137,6 +143,7 @@ Python uses the standard library only. The site uses no frameworks, remote fonts
 ## Documentation
 
 - [AUTHORITATIVE-SOURCES.md](AUTHORITATIVE-SOURCES.md) — source-of-truth order and conflict register.
+- [docs/reconstruction/README.md](docs/reconstruction/README.md) — what was built, what was decided and where the co-founder conversation starts. Includes the [executive summary](docs/reconstruction/executive-summary.md), [co-founder handoff](docs/reconstruction/cofounder-handoff.md), [strategy and validation](docs/reconstruction/product-strategy-and-validation.md), [technical specification](docs/reconstruction/product-and-technical-specification.md) and [deployment record](docs/reconstruction/deployment-record.md).
 - [docs/website-content-standard.md](docs/website-content-standard.md) — client-facing communication and disclosure rules.
 - [docs/east-africa-context.md](docs/east-africa-context.md) — East African problem, EAC/AfCFTA/AU institutions, Kenya's legal and data-protection environment, trade/logistics/payments and gaps.
 - [docs/market-and-competition.md](docs/market-and-competition.md) — external market access, sizing assumptions, competitor landscape and moat.

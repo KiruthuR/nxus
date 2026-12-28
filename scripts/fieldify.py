@@ -32,6 +32,7 @@ ACTIVE = {
     "passport-coffee.html": "explore",
     "experience.html": "experience",
     "governance.html": "rights",
+    "assessment.html": "business",
     "lab.html": "",
 }
 
@@ -39,6 +40,7 @@ NEW_PAGES = {
     "index.html", "platform.html", "for-business.html",
     "stakeholder-rights.html", "research.html", "about.html", "methodology.html", "valuation.html", "reconsidering-value.html",
     "experience.html", "coffee-record.html", "governance.html",
+    "assessment.html",
 }
 
 

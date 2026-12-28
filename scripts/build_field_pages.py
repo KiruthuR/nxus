@@ -41,7 +41,7 @@ def home_body() -> str:
         <h1>The field is part of the <em>price.</em></h1>
         <p class="lede">A price tells you what a product costs. It does not show what makes it possible. nxus helps businesses understand the land, water, resources, labour and production systems behind their products, and use that evidence to make better decisions.</p>
         <div class="hero__actions">
-          <a class="btn" href="explore.html">Explore the evidence</a>
+          <a class="btn" href="assessment.html">Open the evidence room</a>
           <a class="btn btn--ghost" href="for-business.html">For business</a>
         </div>
       </div>
@@ -81,7 +81,7 @@ def home_body() -> str:
         <p class="field-kicker">For business</p>
         <h2 class="section-title" id="business-title">Know what you are sourcing.</h2>
         <p class="section-intro">nxus gives sourcing, reporting and finance teams a clearer view of the conditions behind a product, so decisions rest on evidence rather than assumption.</p>
-        <p><a class="btn" href="for-business.html">Explore the business proposition</a></p>
+        <p><a class="btn" href="assessment.html">Open the evidence room</a> <a class="btn btn--ghost" href="for-business.html">For business</a></p>
       </div>
       <div class="field-stack">
         <div><h3>Supplier and origin context</h3><p>Understand the ecological and productive conditions behind a product line.</p></div>
@@ -174,7 +174,8 @@ def platform_body() -> str:
   <div class="wrap">
     <p class="field-kicker">See it working</p>
     <h2 class="section-title" id="evidence">Start with the evidence.</h2>
-    <div class="field-three">
+    <div class="field-four">
+      <div><h3>Evidence room</h3><p>Work through one Kenyan coffee lot: source, status, gaps and the decision the record can support.</p><p><a href="assessment.html">Open the evidence room</a></p></div>
       <div><h3>Product library</h3><p>Illustrative profiles for coffee, cotton and cocoa with sourced regional evidence and comparison.</p><p><a href="explore.html">Browse products</a></p></div>
       <div><h3>System explorer</h3><p>Follow a product through six stages of its production and exchange system.</p><p><a href="experience.html">Open the explorer</a></p></div>
       <div><h3>Coffee record</h3><p>Go deeper into one coffee profile, its conditions and its economic relationships.</p><p><a href="coffee-record.html">Open the record</a></p></div>
@@ -191,6 +192,7 @@ def business_body() -> str:
     <p class="eyebrow">For business</p>
     <h1>See what sits behind your product.</h1>
     <p class="lede">nxus gives sourcing, reporting and finance teams structured evidence about origin, production conditions and risk, beginning with coffee.</p>
+    <p class="field-actions"><a class="btn" href="assessment.html">Open the evidence room</a> <a class="btn btn--ghost" href="contact.html">Discuss a pilot</a></p>
   </div>
 </header>
 
@@ -213,6 +215,7 @@ def business_body() -> str:
     <div class="field-two" style="margin-top:1.4rem">
       <div>
         <p>Our proposed pilot works with one Kenyan coffee cooperative or exporter, one product line and one commercial decision, alongside a Kenyan buyer or lender.</p>
+        <p>The exporting seller commissions the assessment; the buyer or lender defines the decision; producer-level cooperatives and individual producers are not charged for access to their own data.</p>
         <p>Where an EU-bound buyer requires it, the scope includes the relevant due-diligence fields: plot or plot-group geolocation, land-use change against the 31 December 2020 cut-off, legality and chain of custody.</p>
         <p>We are now selecting the first Kenyan coffee partner for this engagement.</p>
       </div>
@@ -221,7 +224,7 @@ def business_body() -> str:
         <ul class="tick-list">
           <li>A scoped evidence record for one product line and region, with source, status and gaps.</li>
           <li>A production-context assessment where the data supports it.</li>
-          <li>A product dossier and prototype evidence page.</li>
+          <li>A working evidence-room record, assessment and decision memo.</li>
           <li>A clear statement of evidence scope and any outstanding gaps.</li>
           <li>A route to challenge the record through the published contestability process.</li>
         </ul>
